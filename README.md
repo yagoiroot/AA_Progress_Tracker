@@ -11,7 +11,7 @@ The **[full model catalog](MODELS.md)** contains individual plots for every scor
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-12T18:19:19Z** · **757** scored model variants · **15** headline models · Index **v1**
+Collected **2026-12-12T18:45:36Z** · **757** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 
@@ -102,25 +102,6 @@ Price thresholds use a blended 3:1 input/output ratio. Models with missing size 
 The workflow in [`.github/workflows/update.yml`](.github/workflows/update.yml) runs every day at **14:17 UTC** and can also be run manually with **Run workflow**. It installs Python, collects and validates the scores, updates the CSV, JSON, headline chart, README, and full model catalog, and commits any changes with `github-actions[bot]`.
 
 Scheduled workflows run on the repository's default branch. GitHub can delay scheduled jobs during busy periods and may disable schedules in public repositories after 60 days without repository activity. See [GitHub's schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
-
-## Publish on GitHub
-
-1. Create an empty GitHub repository. A public repository can use GitHub-hosted Actions without consuming private-repository minutes.
-2. From this directory, replace `OWNER/REPOSITORY` with your repository and run:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Start Progress Index tracker"
-   git branch -M main
-   git remote add origin https://github.com/OWNER/REPOSITORY.git
-   git push -u origin main
-   ```
-
-3. In **Settings → Actions → General → Workflow permissions**, select **Read and write permissions** if it is not already selected. The workflow requests only `contents: write`.
-4. Open **Actions → Update Progress Index → Run workflow** to verify the first hosted run.
-
-No Artificial Analysis API key or GitHub personal access token is needed. The workflow uses its built-in `GITHUB_TOKEN`.
 
 ## Run locally
 
