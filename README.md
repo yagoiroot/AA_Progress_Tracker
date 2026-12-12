@@ -2,23 +2,36 @@
 
 A daily, independently maintained log of [Artificial Analysis Progress Index v1](https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index) scores. Data is collected from the public model-page data catalog, with attribution to [Artificial Analysis](https://artificialanalysis.ai/).
 
-![Daily Progress Index leaders by model size class and open-weights status](assets/progress_index.svg)
+![Selected model Progress Index histories](assets/progress_index.svg)
 
-The headline plot tracks the highest-scoring proprietary and open-weights model variant in each Artificial Analysis size class. Proprietary series use solid lines and circles; open-weights series use dashed lines and squares. A category with no classified model is marked `none`. Models without size or weights metadata remain in the full dataset but are excluded from this plot.
+The headline plot tracks the fixed set of 15 model variants listed in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart.
+
+The **[full model catalog](MODELS.md)** contains individual plots for every scored model variant, plus grouped plots by creator, release family, and size class.
 
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-12T02:45:07Z** · **757** scored model variants · Index **v1**
+Collected **2026-12-12T18:19:19Z** · **757** scored model variants · **15** headline models · Index **v1**
 
-#### Current category leaders
+#### Tracked headline models
 
-| Size class | Proprietary leader | Score | Open-weights leader | Score |
-| --- | --- | ---: | --- | ---: |
-| Tiny | No classified model | — | [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | 281.41 |
-| Small | [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | 332.90 | [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | 305.06 |
-| Medium | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 326.31 | [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | 307.67 |
-| Large | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 367.47 | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 337.43 |
+| Model | Creator | Size | Weights | Released | Score |
+| --- | --- | --- | --- | --- | ---: |
+| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | Large | Proprietary | 2026-11-09 | 367.47 |
+| [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | Large | Open weights | 2026-10-23 | 337.43 |
+| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | Meta | Small | Proprietary | 2026-12-08 | 332.90 |
+| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | Medium | Proprietary | 2026-10-07 | 326.31 |
+| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | DeepSeek | Large | Open weights | 2026-09-10 | 318.37 |
+| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | Medium | Open weights | 2026-11-23 | 307.67 |
+| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | Small | Open weights | 2026-12-04 | 305.06 |
+| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | Nanbeige | Tiny | Open weights | 2026-12-10 | 281.41 |
+| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | Google | Large | Proprietary | 2025-06-05 | 245.08 |
+| [o1](https://artificialanalysis.ai/models/o1) | OpenAI | Large | Proprietary | 2024-12-05 | 227.85 |
+| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | OpenAI | Small | Proprietary | 2025-08-07 | 221.48 |
+| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | DeepSeek | Large | Open weights | 2025-01-20 | 208.99 |
+| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | Anthropic | Large | Proprietary | 2024-10-22 | 170.09 |
+| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | OpenAI | Unclassified | Proprietary | 2023-03-14 | 141.54 |
+| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | Google | Tiny | Open weights | 2025-03-12 | 133.11 |
 
 #### Overall top 20
 
@@ -71,7 +84,7 @@ The CSV columns are:
 | `deprecated` | Whether Artificial Analysis marks the model as deprecated |
 | `model_url` | Public model page |
 
-## Size classes used by the headline plot
+## Size classes and weights metadata
 
 The tracker uses Artificial Analysis's own `sizeClass` and `isOpenWeights` metadata directly. It does not infer classifications from model names or recalculate them from prices. Artificial Analysis's size-class definitions are:
 
@@ -82,11 +95,11 @@ The tracker uses Artificial Analysis's own `sizeClass` and `isOpenWeights` metad
 | Medium | Above 40B and up to 150B parameters, or $0.15–$1 per 1M tokens when parameter size is unavailable |
 | Large | Above 150B parameters, or more than $1 per 1M tokens when parameter size is unavailable |
 
-Price thresholds use a blended 3:1 input/output ratio. Models whose source metadata lacks a recognized size class or open-weights flag are omitted from the category leaders but retained in the complete CSV and JSON data.
+Price thresholds use a blended 3:1 input/output ratio. Models with missing size metadata are placed in `Unclassified` groups when release families are split by size for the catalog.
 
 ## Daily automation
 
-The workflow in [`.github/workflows/update.yml`](.github/workflows/update.yml) runs every day at **14:17 UTC** and can also be run manually with **Run workflow**. It installs Python, collects and validates the scores, updates the CSV, JSON, chart, and summary above, and commits any changes with `github-actions[bot]`.
+The workflow in [`.github/workflows/update.yml`](.github/workflows/update.yml) runs every day at **14:17 UTC** and can also be run manually with **Run workflow**. It installs Python, collects and validates the scores, updates the CSV, JSON, headline chart, README, and full model catalog, and commits any changes with `github-actions[bot]`.
 
 Scheduled workflows run on the repository's default branch. GitHub can delay scheduled jobs during busy periods and may disable schedules in public repositories after 60 days without repository activity. See [GitHub's schedule documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="460" viewBox="0 0 1250 460" role="img" aria-labelledby="title description">
+<title id="title">OpenAI — GPT-6.2</title>
+<desc id="description">10 model variants · first observations and subsequent score changes</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">OpenAI — GPT-6.2</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">10 model variants · first observations and subsequent score changes</text>
+<line x1="72" y1="404.00" x2="830" y2="404.00" stroke="#e5e9ed"/>
+<text x="62" y="408.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">329</text>
+<line x1="72" y1="339.20" x2="830" y2="339.20" stroke="#e5e9ed"/>
+<text x="62" y="343.20" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">337</text>
+<line x1="72" y1="274.40" x2="830" y2="274.40" stroke="#e5e9ed"/>
+<text x="62" y="278.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">345</text>
+<line x1="72" y1="209.60" x2="830" y2="209.60" stroke="#e5e9ed"/>
+<text x="62" y="213.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">352</text>
+<line x1="72" y1="144.80" x2="830" y2="144.80" stroke="#e5e9ed"/>
+<text x="62" y="148.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">360</text>
+<line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">368</text>
+<line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
+<line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
+<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<circle cx="451.00" cy="120.81" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-6.2 Astra (Xhigh): 363.087320</title></circle>
+<circle cx="451.00" cy="123.47" r="3.4" fill="#0f9d8a"><title>2026-12-12 — GPT-6.2 Astra (Max): 362.767384</title></circle>
+<circle cx="451.00" cy="138.20" r="3.4" fill="#d97706"><title>2026-12-12 — GPT-6.2 Astra (High): 360.994642</title></circle>
+<circle cx="451.00" cy="184.08" r="3.4" fill="#7c3aed"><title>2026-12-12 — GPT-6.2 Astra (Medium): 355.471436</title></circle>
+<circle cx="451.00" cy="186.18" r="3.4" fill="#dc3c64"><title>2026-12-12 — GPT-6.2 Sol (Max): 355.218722</title></circle>
+<circle cx="451.00" cy="202.99" r="3.4" fill="#2563eb"><title>2026-12-12 — GPT-6.2 Sol (Xhigh): 353.195800</title></circle>
+<circle cx="451.00" cy="209.08" r="3.4" fill="#65a30d"><title>2026-12-12 — GPT-6.2 Sol (High): 352.462414</title></circle>
+<circle cx="451.00" cy="244.45" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-6.2 Sol (Medium): 348.204788</title></circle>
+<circle cx="451.00" cy="298.51" r="3.4" fill="#0891b2"><title>2026-12-12 — GPT-6.2 Astra (Low): 341.697783</title></circle>
+<circle cx="451.00" cy="362.96" r="3.4" fill="#ea580c"><title>2026-12-12 — GPT-6.2 Sol (Low): 333.939853</title></circle>
+<line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
+<text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
+<line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
+<circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Astra (Xhigh) · 363.09</text>
+<line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
+<circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Astra (Max) · 362.77</text>
+<line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
+<circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Astra (High) · 360.99</text>
+<line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Astra (Medium) · 355.47</text>
+<line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
+<circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Sol (Max) · 355.22</text>
+<line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2"/>
+<circle cx="864.50" cy="235.00" r="3.4" fill="#2563eb"></circle>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Sol (Xhigh) · 353.20</text>
+<line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2"/>
+<circle cx="864.50" cy="266.00" r="3.4" fill="#65a30d"></circle>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Sol (High) · 352.46</text>
+<line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
+<circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Sol (Medium) · 348.20</text>
+<line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2"/>
+<circle cx="864.50" cy="328.00" r="3.4" fill="#0891b2"></circle>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Astra (Low) · 341.70</text>
+<line x1="852" y1="359" x2="877" y2="359" stroke="#ea580c" stroke-width="2"/>
+<circle cx="864.50" cy="359.00" r="3.4" fill="#ea580c"></circle>
+<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-6.2 Sol (Low) · 333.94</text>
+<text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="498" viewBox="0 0 1250 498" role="img" aria-labelledby="title description">
+<title id="title">OpenAI — GPT-5</title>
+<desc id="description">12 model variants · first observations and subsequent score changes</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">OpenAI — GPT-5</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">12 model variants · first observations and subsequent score changes</text>
+<line x1="72" y1="442.00" x2="830" y2="442.00" stroke="#e5e9ed"/>
+<text x="62" y="446.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">150</text>
+<line x1="72" y1="369.60" x2="830" y2="369.60" stroke="#e5e9ed"/>
+<text x="62" y="373.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">178</text>
+<line x1="72" y1="297.20" x2="830" y2="297.20" stroke="#e5e9ed"/>
+<text x="62" y="301.20" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">206</text>
+<line x1="72" y1="224.80" x2="830" y2="224.80" stroke="#e5e9ed"/>
+<text x="62" y="228.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">234</text>
+<line x1="72" y1="152.40" x2="830" y2="152.40" stroke="#e5e9ed"/>
+<text x="62" y="156.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">262</text>
+<line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">290</text>
+<line x1="72" y1="80" x2="72" y2="442" stroke="#9ba5ad"/>
+<line x1="72" y1="442" x2="830" y2="442" stroke="#9ba5ad"/>
+<text x="451.00" y="469" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<circle cx="451.00" cy="120.42" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-5 Codex (High): 274.369870</title></circle>
+<circle cx="451.00" cy="129.14" r="3.4" fill="#0f9d8a"><title>2026-12-12 — GPT-5 (High): 270.996848</title></circle>
+<circle cx="451.00" cy="147.44" r="3.4" fill="#d97706"><title>2026-12-12 — GPT-5 (Medium): 263.919089</title></circle>
+<circle cx="451.00" cy="180.88" r="3.4" fill="#7c3aed"><title>2026-12-12 — GPT-5 (Low): 250.985607</title></circle>
+<circle cx="451.00" cy="181.50" r="3.4" fill="#dc3c64"><title>2026-12-12 — GPT-5 mini (High): 250.746924</title></circle>
+<circle cx="451.00" cy="185.86" r="3.4" fill="#2563eb"><title>2026-12-12 — GPT-5 mini (Medium): 249.060517</title></circle>
+<circle cx="451.00" cy="246.35" r="3.4" fill="#65a30d"><title>2026-12-12 — GPT-5 nano (High): 225.667159</title></circle>
+<circle cx="451.00" cy="257.17" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5 nano (Medium): 221.481539</title></circle>
+<circle cx="451.00" cy="284.24" r="3.4" fill="#0891b2"><title>2026-12-12 — GPT-5 (ChatGPT): 211.011823</title></circle>
+<circle cx="451.00" cy="307.04" r="3.4" fill="#ea580c"><title>2026-12-12 — GPT-5 mini (Minimal): 202.195216</title></circle>
+<circle cx="451.00" cy="327.45" r="3.4" fill="#4f46e5"><title>2026-12-12 — GPT-5 (Minimal): 194.301285</title></circle>
+<circle cx="451.00" cy="400.19" r="3.4" fill="#059669"><title>2026-12-12 — GPT-5 nano (Minimal): 166.168985</title></circle>
+<line x1="830" y1="80" x2="830" y2="442" stroke="#e5e9ed"/>
+<text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
+<line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
+<circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 Codex (High) · 274.37</text>
+<line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
+<circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 (High) · 271.00</text>
+<line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
+<circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 (Medium) · 263.92</text>
+<line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 (Low) · 250.99</text>
+<line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
+<circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 mini (High) · 250.75</text>
+<line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2"/>
+<circle cx="864.50" cy="235.00" r="3.4" fill="#2563eb"></circle>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 mini (Medium) · 249.06</text>
+<line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2"/>
+<circle cx="864.50" cy="266.00" r="3.4" fill="#65a30d"></circle>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 nano (High) · 225.67</text>
+<line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
+<circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 nano (Medium) · 221.48</text>
+<line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2"/>
+<circle cx="864.50" cy="328.00" r="3.4" fill="#0891b2"></circle>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 (ChatGPT) · 211.01</text>
+<line x1="852" y1="359" x2="877" y2="359" stroke="#ea580c" stroke-width="2"/>
+<circle cx="864.50" cy="359.00" r="3.4" fill="#ea580c"></circle>
+<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 mini (Minimal) · 202.20</text>
+<line x1="852" y1="390" x2="877" y2="390" stroke="#4f46e5" stroke-width="2"/>
+<circle cx="864.50" cy="390.00" r="3.4" fill="#4f46e5"></circle>
+<text x="886" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 (Minimal) · 194.30</text>
+<line x1="852" y1="421" x2="877" y2="421" stroke="#059669" stroke-width="2"/>
+<circle cx="864.50" cy="421.00" r="3.4" fill="#059669"></circle>
+<text x="886" y="425" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5 nano (Minimal) · 166.17</text>
+<text x="1228" y="491" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+</svg>

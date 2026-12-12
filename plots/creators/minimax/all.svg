@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="527" viewBox="0 0 1250 527" role="img" aria-labelledby="title description">
+<title id="title">MiniMax — All models</title>
+<desc id="description">13 model variants · first observations and subsequent score changes</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">MiniMax — All models</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">13 model variants · first observations and subsequent score changes</text>
+<line x1="72" y1="471.00" x2="830" y2="471.00" stroke="#e5e9ed"/>
+<text x="62" y="475.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">185</text>
+<line x1="72" y1="392.80" x2="830" y2="392.80" stroke="#e5e9ed"/>
+<text x="62" y="396.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">220</text>
+<line x1="72" y1="314.60" x2="830" y2="314.60" stroke="#e5e9ed"/>
+<text x="62" y="318.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">255</text>
+<line x1="72" y1="236.40" x2="830" y2="236.40" stroke="#e5e9ed"/>
+<text x="62" y="240.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">290</text>
+<line x1="72" y1="158.20" x2="830" y2="158.20" stroke="#e5e9ed"/>
+<text x="62" y="162.20" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">325</text>
+<line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">360</text>
+<line x1="72" y1="80" x2="72" y2="471" stroke="#9ba5ad"/>
+<line x1="72" y1="471" x2="830" y2="471" stroke="#9ba5ad"/>
+<text x="451.00" y="498" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<circle cx="451.00" cy="126.45" r="3.4" fill="#3867d6"><title>2026-12-12 — MiniMax-M4 (Max): 339.209640</title></circle>
+<circle cx="451.00" cy="138.94" r="3.4" fill="#0f9d8a"><title>2026-12-12 — MiniMax-M4 (Medium): 333.622150</title></circle>
+<circle cx="451.00" cy="139.10" r="3.4" fill="#d97706"><title>2026-12-12 — MiniMax-M4 (Xhigh): 333.547242</title></circle>
+<circle cx="451.00" cy="140.03" r="3.4" fill="#7c3aed"><title>2026-12-12 — MiniMax-M4 (Low): 333.131928</title></circle>
+<circle cx="451.00" cy="142.05" r="3.4" fill="#dc3c64"><title>2026-12-12 — MiniMax-M4 (High): 332.227836</title></circle>
+<rect x="447.80" y="173.50" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — MiniMax-M3.1-Flash: 316.718838</title></rect>
+<rect x="447.80" y="228.97" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — MiniMax-M3: 291.892857</title></rect>
+<rect x="447.80" y="274.49" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-12 — MiniMax-M2.7: 271.521705</title></rect>
+<rect x="447.80" y="288.13" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — MiniMax-M2.5: 265.416289</title></rect>
+<rect x="447.80" y="314.16" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-12 — MiniMax-M2.1: 253.764171</title></rect>
+<rect x="447.80" y="326.94" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — MiniMax-M2: 248.042538</title></rect>
+<rect x="447.80" y="392.41" width="6.4" height="6.4" fill="#059669"><title>2026-12-12 — MiniMax M1 80k: 218.740547</title></rect>
+<rect x="447.80" y="427.88" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — MiniMax M1 40k: 202.868079</title></rect>
+<line x1="830" y1="80" x2="830" y2="471" stroke="#e5e9ed"/>
+<text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
+<line x1="852" y1="80.0" x2="877" y2="80.0" stroke="#3867d6" stroke-width="2"/>
+<circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
+<text x="886" y="84.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M4 (Max) · 339.21</text>
+<line x1="852" y1="110.92307692307692" x2="877" y2="110.92307692307692" stroke="#0f9d8a" stroke-width="2"/>
+<circle cx="864.50" cy="110.92" r="3.4" fill="#0f9d8a"></circle>
+<text x="886" y="114.92307692307692" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M4 (Medium) · 333.62</text>
+<line x1="852" y1="141.84615384615384" x2="877" y2="141.84615384615384" stroke="#d97706" stroke-width="2"/>
+<circle cx="864.50" cy="141.85" r="3.4" fill="#d97706"></circle>
+<text x="886" y="145.84615384615384" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M4 (Xhigh) · 333.55</text>
+<line x1="852" y1="172.76923076923077" x2="877" y2="172.76923076923077" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="864.50" cy="172.77" r="3.4" fill="#7c3aed"></circle>
+<text x="886" y="176.76923076923077" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M4 (Low) · 333.13</text>
+<line x1="852" y1="203.69230769230768" x2="877" y2="203.69230769230768" stroke="#dc3c64" stroke-width="2"/>
+<circle cx="864.50" cy="203.69" r="3.4" fill="#dc3c64"></circle>
+<text x="886" y="207.69230769230768" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M4 (High) · 332.23</text>
+<line x1="852" y1="234.6153846153846" x2="877" y2="234.6153846153846" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="231.42" width="6.4" height="6.4" fill="#2563eb"></rect>
+<text x="886" y="238.6153846153846" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M3.1-Flash · 316.72</text>
+<line x1="852" y1="265.53846153846155" x2="877" y2="265.53846153846155" stroke="#65a30d" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="262.34" width="6.4" height="6.4" fill="#65a30d"></rect>
+<text x="886" y="269.53846153846155" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M3 · 291.89</text>
+<line x1="852" y1="296.46153846153845" x2="877" y2="296.46153846153845" stroke="#c026d3" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="293.26" width="6.4" height="6.4" fill="#c026d3"></rect>
+<text x="886" y="300.46153846153845" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M2.7 · 271.52</text>
+<line x1="852" y1="327.38461538461536" x2="877" y2="327.38461538461536" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="324.18" width="6.4" height="6.4" fill="#0891b2"></rect>
+<text x="886" y="331.38461538461536" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M2.5 · 265.42</text>
+<line x1="852" y1="358.3076923076923" x2="877" y2="358.3076923076923" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="355.11" width="6.4" height="6.4" fill="#ea580c"></rect>
+<text x="886" y="362.3076923076923" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M2.1 · 253.76</text>
+<line x1="852" y1="389.2307692307692" x2="877" y2="389.2307692307692" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="386.03" width="6.4" height="6.4" fill="#4f46e5"></rect>
+<text x="886" y="393.2307692307692" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax-M2 · 248.04</text>
+<line x1="852" y1="420.15384615384613" x2="877" y2="420.15384615384613" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="416.95" width="6.4" height="6.4" fill="#059669"></rect>
+<text x="886" y="424.15384615384613" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax M1 80k · 218.74</text>
+<line x1="852" y1="451.0769230769231" x2="877" y2="451.0769230769231" stroke="#ca8a04" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="447.88" width="6.4" height="6.4" fill="#ca8a04"></rect>
+<text x="886" y="455.0769230769231" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiniMax M1 40k · 202.87</text>
+<text x="1228" y="520" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+</svg>

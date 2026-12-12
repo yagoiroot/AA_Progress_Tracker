@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="460" viewBox="0 0 1250 460" role="img" aria-labelledby="title description">
+<title id="title">Anthropic — Claude Sonnet 4.6</title>
+<desc id="description">3 model variants · first observations and subsequent score changes</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">Anthropic — Claude Sonnet 4.6</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">3 model variants · first observations and subsequent score changes</text>
+<line x1="72" y1="404.00" x2="830" y2="404.00" stroke="#e5e9ed"/>
+<text x="62" y="408.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">256</text>
+<line x1="72" y1="339.20" x2="830" y2="339.20" stroke="#e5e9ed"/>
+<text x="62" y="343.20" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">264</text>
+<line x1="72" y1="274.40" x2="830" y2="274.40" stroke="#e5e9ed"/>
+<text x="62" y="278.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">272</text>
+<line x1="72" y1="209.60" x2="830" y2="209.60" stroke="#e5e9ed"/>
+<text x="62" y="213.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">280</text>
+<line x1="72" y1="144.80" x2="830" y2="144.80" stroke="#e5e9ed"/>
+<text x="62" y="148.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">288</text>
+<line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">296</text>
+<line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
+<line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
+<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<circle cx="451.00" cy="113.11" r="3.4" fill="#3867d6"><title>2026-12-12 — Claude Sonnet 4.6 (Max): 291.912845</title></circle>
+<circle cx="451.00" cy="317.33" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Claude Sonnet 4.6 (Non-reasoning, High): 266.700046</title></circle>
+<circle cx="451.00" cy="363.89" r="3.4" fill="#d97706"><title>2026-12-12 — Claude Sonnet 4.6 (Non-reasoning, Low): 260.951517</title></circle>
+<line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
+<text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
+<line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
+<circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Sonnet 4.6 (Max) · 291.91</text>
+<line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
+<circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Sonnet 4.6 (Non-reasoning, H… · 266.70</text>
+<line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
+<circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Sonnet 4.6 (Non-reasoning, L… · 260.95</text>
+<text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+</svg>

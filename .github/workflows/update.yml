@@ -36,7 +36,7 @@ jobs:
       - name: Commit and push changes
         shell: bash
         run: |
-          git add README.md assets/progress_index.svg data/latest.json data/progress_index.csv
+          git add README.md MODELS.md assets/progress_index.svg data/latest.json data/progress_index.csv plots
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0

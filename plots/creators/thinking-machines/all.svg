@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="460" viewBox="0 0 1250 460" role="img" aria-labelledby="title description">
+<title id="title">Thinking Machines — All models</title>
+<desc id="description">6 model variants · first observations and subsequent score changes</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">Thinking Machines — All models</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">6 model variants · first observations and subsequent score changes</text>
+<line x1="72" y1="404.00" x2="830" y2="404.00" stroke="#e5e9ed"/>
+<text x="62" y="408.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">255</text>
+<line x1="72" y1="339.20" x2="830" y2="339.20" stroke="#e5e9ed"/>
+<text x="62" y="343.20" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">269</text>
+<line x1="72" y1="274.40" x2="830" y2="274.40" stroke="#e5e9ed"/>
+<text x="62" y="278.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">283</text>
+<line x1="72" y1="209.60" x2="830" y2="209.60" stroke="#e5e9ed"/>
+<text x="62" y="213.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">297</text>
+<line x1="72" y1="144.80" x2="830" y2="144.80" stroke="#e5e9ed"/>
+<text x="62" y="148.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">311</text>
+<line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">325</text>
+<line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
+<line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
+<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<rect x="447.80" y="114.38" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Inkling 2 Small: 316.881323</title></rect>
+<rect x="447.80" y="193.88" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Inkling 2 Mini: 299.704146</title></rect>
+<rect x="447.80" y="275.82" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Inkling Small: 282.002878</title></rect>
+<rect x="447.80" y="278.56" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Inkling (Xhigh): 281.409639</title></rect>
+<rect x="447.80" y="338.47" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Inkling (High): 268.467069</title></rect>
+<rect x="447.80" y="349.96" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Inkling Small (High): 265.984020</title></rect>
+<line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
+<text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
+<line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling 2 Small · 316.88</text>
+<line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling 2 Mini · 299.70</text>
+<line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling Small · 282.00</text>
+<line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling (Xhigh) · 281.41</text>
+<line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="200.80" width="6.4" height="6.4" fill="#dc3c64"></rect>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling (High) · 268.47</text>
+<line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="861.30" y="231.80" width="6.4" height="6.4" fill="#2563eb"></rect>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Inkling Small (High) · 265.98</text>
+<text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+</svg>

@@ -2,7 +2,6 @@ import argparse
 import csv
 import gzip
 import hashlib
-import html
 import io
 import json
 import math
@@ -21,6 +20,8 @@ from urllib.request import Request, urlopen
 
 from cryptography.exceptions import InvalidTag
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from reports import ReportError, build_catalog_reports, build_headline_chart, load_tracked_slugs
+
 
 SOURCE_URL = "https://artificialanalysis.ai/models/nanbeige4-1-3b"
 INDEX_VERSION = "v1"
@@ -47,14 +48,6 @@ CSV_FIELDS = [
 LEGACY_CSV_FIELDS = [
     field for field in CSV_FIELDS if field not in ("size_class", "is_open_weights")
 ]
-SIZE_CLASSES = ("tiny", "small", "medium", "large")
-CATEGORY_COLORS = {
-    "tiny": "#7c3aed",
-    "small": "#0f9d8a",
-    "medium": "#d97706",
-    "large": "#3867d6",
-}
-WEIGHT_TYPES = ((False, "Proprietary"), (True, "Open weights"))
 
 
 class TrackerError(Exception):
@@ -254,69 +247,46 @@ def build_history(path: Path, snapshot: Dict[str, object]) -> Tuple[List[Dict[st
     return rows, output.getvalue()
 
 
-def row_open_weights(row: Dict[str, object]) -> Optional[bool]:
-    value = row.get("is_open_weights")
-    if isinstance(value, bool):
-        return value
-    if isinstance(value, str):
-        if value.lower() == "true":
-            return True
-        if value.lower() == "false":
-            return False
-    return None
-
-
-def category_leaders(rows: Sequence[Dict[str, object]]) -> Dict[Tuple[str, bool], Dict[str, object]]:
-    leaders = {}
-    for row in rows:
-        size_class = str(row.get("size_class") or "").lower()
-        is_open_weights = row_open_weights(row)
-        if size_class not in SIZE_CLASSES or is_open_weights is None:
-            continue
-        key = (size_class, is_open_weights)
-        score = float(row["progress_index_score"])
-        if key not in leaders or score > float(leaders[key]["progress_index_score"]):
-            leaders[key] = row
-    return leaders
-
-
 def markdown_text(value: object) -> str:
     return str(value or "—").replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
 
 
-def build_readme(path: Path, snapshot: Dict[str, object]) -> str:
+def build_readme(
+    path: Path, snapshot: Dict[str, object], tracked_slugs: Sequence[str]
+) -> str:
     text = path.read_text(encoding="utf-8")
     if text.count(README_START) != 1 or text.count(README_END) != 1:
         raise TrackerError("README tracker markers are missing or duplicated")
-    leaders = category_leaders(snapshot["models"])
+    models_by_slug = {model["model_slug"]: model for model in snapshot["models"]}
+    missing = [slug for slug in tracked_slugs if slug not in models_by_slug]
+    if missing:
+        raise ReportError("Tracked models missing from the latest snapshot: " + ", ".join(missing))
+    tracked = sorted(
+        [models_by_slug[slug] for slug in tracked_slugs],
+        key=lambda model: (-model["progress_index_score"], model["model_slug"]),
+    )
     lines = [
         README_START,
         (
             f"Collected **{snapshot['observed_at_utc']}** · "
             f"**{snapshot['model_count']}** scored model variants · "
-            f"Index **{snapshot['index_version']}**"
+            f"**{len(tracked)}** headline models · Index **{snapshot['index_version']}**"
         ),
         "",
-        "#### Current category leaders",
+        "#### Tracked headline models",
         "",
-        "| Size class | Proprietary leader | Score | Open-weights leader | Score |",
-        "| --- | --- | ---: | --- | ---: |",
+        "| Model | Creator | Size | Weights | Released | Score |",
+        "| --- | --- | --- | --- | --- | ---: |",
     ]
-    for size_class in SIZE_CLASSES:
-        cells = [size_class.title()]
-        for is_open_weights, _ in WEIGHT_TYPES:
-            leader = leaders.get((size_class, is_open_weights))
-            if leader is None:
-                cells.extend(["No classified model", "—"])
-            else:
-                model_name = markdown_text(leader["model_name"])
-                cells.extend(
-                    [
-                        f"[{model_name}]({leader['model_url']})",
-                        f"{float(leader['progress_index_score']):.2f}",
-                    ]
-                )
-        lines.append("| " + " | ".join(cells) + " |")
+    for model in tracked:
+        model_name = markdown_text(model["model_name"])
+        is_open = model["is_open_weights"]
+        weights = "Open weights" if is_open is True else "Proprietary" if is_open is False else "Unknown"
+        lines.append(
+            f"| [{model_name}]({model['model_url']}) | {markdown_text(model['creator_name'])} | "
+            f"{markdown_text(str(model['size_class'] or '').title() or 'Unclassified')} | {weights} | "
+            f"{markdown_text(model['release_date'])} | {model['progress_index_score']:.2f} |"
+        )
     lines.extend(
         [
             "",
@@ -340,114 +310,10 @@ def build_readme(path: Path, snapshot: Dict[str, object]) -> str:
     return text[:start] + block + text[end:]
 
 
-def build_chart(rows: Sequence[Dict[str, object]]) -> str:
-    by_date = {}
-    for row in rows:
-        size_class = str(row.get("size_class") or "").lower()
-        if size_class in SIZE_CLASSES and row_open_weights(row) is not None:
-            by_date.setdefault(row["observation_date"], []).append(row)
-    if not by_date:
-        raise TrackerError("No classified model scores are available for the category chart")
-    observation_dates = sorted(by_date)
-    days = [datetime.strptime(value, "%Y-%m-%d").date() for value in observation_dates]
-    series = {(size_class, is_open): [] for size_class in SIZE_CLASSES for is_open, _ in WEIGHT_TYPES}
-    for observation_date, day in zip(observation_dates, days):
-        leaders = category_leaders(by_date[observation_date])
-        for key in series:
-            leader = leaders.get(key)
-            if leader is not None:
-                series[key].append(
-                    (
-                        day,
-                        float(leader["progress_index_score"]),
-                        str(leader["model_name"]),
-                    )
-                )
-    scores = [point[1] for points in series.values() for point in points]
-    low, high = min(scores), max(scores)
-    padding = max((high - low) * 0.12, 5)
-    y_min = math.floor((low - padding) / 5) * 5
-    y_max = math.ceil((high + padding) / 5) * 5
-    if y_min == y_max:
-        y_max = y_min + 10
-    width, height = 1100, 520
-    left, right, top_margin, bottom = 80, 295, 80, 60
-    plot_width = width - left - right
-    plot_height = height - top_margin - bottom
-    plot_right = width - right
-    first_ordinal = days[0].toordinal()
-    last_ordinal = days[-1].toordinal()
-
-    def x_position(day) -> float:
-        if first_ordinal == last_ordinal:
-            return left + plot_width / 2
-        return left + (day.toordinal() - first_ordinal) / (last_ordinal - first_ordinal) * plot_width
-
-    def y_position(score: float) -> float:
-        return top_margin + (y_max - score) / (y_max - y_min) * plot_height
-
-    def marker(x: float, y: float, color: str, is_open: bool, label: str = "") -> str:
-        title = f"<title>{html.escape(label, quote=True)}</title>" if label else ""
-        if is_open:
-            return f'<rect x="{x - 3.5:.2f}" y="{y - 3.5:.2f}" width="7" height="7" fill="{color}">{title}</rect>'
-        return f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.8" fill="{color}">{title}</circle>'
-
-    font = "-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"
-    svg = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
-        '<title id="title">Artificial Analysis Progress Index leaders by model size and weights</title>',
-        '<desc id="description">Daily highest-scoring proprietary and open-weights model variants in the tiny, small, medium, and large size classes. Proprietary models use circles and solid lines; open-weights models use squares and dashed lines.</desc>',
-        '<rect width="100%" height="100%" fill="#ffffff"/>',
-        f'<text x="80" y="31" font-family="{font}" font-size="21" font-weight="600" fill="#17202a">Progress Index leaders by size and weights</text>',
-        f'<text x="80" y="55" font-family="{font}" font-size="13" fill="#5c6670">Highest score in each daily snapshot · {len(days)} observation{"s" if len(days) != 1 else ""}</text>',
-        f'<text x="830" y="31" font-family="{font}" font-size="16" font-weight="600" fill="#17202a">Latest category leaders</text>',
-        f'<text x="830" y="52" font-family="{font}" font-size="11" fill="#6b757e">Model names are in the README table</text>',
-    ]
-    for tick in range(6):
-        value = y_min + (y_max - y_min) * tick / 5
-        y = y_position(value)
-        svg.append(f'<line x1="{left}" y1="{y:.2f}" x2="{plot_right}" y2="{y:.2f}" stroke="#e5e9ed"/>')
-        svg.append(f'<text x="{left - 12}" y="{y + 4:.2f}" text-anchor="end" font-family="{font}" font-size="12" fill="#66717b">{value:.0f}</text>')
-    svg.append(f'<line x1="{left}" y1="{top_margin}" x2="{left}" y2="{height - bottom}" stroke="#9ba5ad"/>')
-    svg.append(f'<line x1="{left}" y1="{height - bottom}" x2="{plot_right}" y2="{height - bottom}" stroke="#9ba5ad"/>')
-    svg.append(f'<line x1="{plot_right}" y1="{top_margin}" x2="{plot_right}" y2="{height - bottom}" stroke="#e5e9ed"/>')
-    svg.append(f'<text x="22" y="{top_margin + plot_height / 2}" transform="rotate(-90 22 {top_margin + plot_height / 2})" text-anchor="middle" font-family="{font}" font-size="12" fill="#66717b">Progress Index score</text>')
-    if len(days) == 1:
-        tick_indices = [0]
-    else:
-        tick_indices = sorted(set(round(i * (len(days) - 1) / 5) for i in range(6)))
-    for index in tick_indices:
-        day = days[index]
-        svg.append(f'<text x="{x_position(day):.2f}" y="{height - 30}" text-anchor="middle" font-family="{font}" font-size="12" fill="#66717b">{day.isoformat()}</text>')
-    for (size_class, is_open), points in series.items():
-        color = CATEGORY_COLORS[size_class]
-        dash = ' stroke-dasharray="7 5"' if is_open else ""
-        if len(points) > 1:
-            coordinates = " ".join(f"{x_position(day):.2f},{y_position(score):.2f}" for day, score, _ in points)
-            svg.append(f'<polyline points="{coordinates}" fill="none" stroke="{color}" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"{dash}/>')
-        type_label = dict(WEIGHT_TYPES)[is_open]
-        for day, score, model_name in points:
-            label = f"{day.isoformat()} — {size_class.title()} {type_label} — {model_name}: {score:.6f}"
-            svg.append(marker(x_position(day), y_position(score), color, is_open, label))
-    for index, size_class in enumerate(SIZE_CLASSES):
-        group_y = 95 + index * 92
-        svg.append(f'<text x="830" y="{group_y}" font-family="{font}" font-size="14" font-weight="600" fill="{CATEGORY_COLORS[size_class]}">{size_class.title()}</text>')
-        for type_index, (is_open, type_label) in enumerate(WEIGHT_TYPES):
-            points = series[(size_class, is_open)]
-            entry_y = group_y + 25 + type_index * 31
-            color = CATEGORY_COLORS[size_class] if points else "#b5bec7"
-            dash = ' stroke-dasharray="7 5"' if is_open else ""
-            svg.append(f'<line x1="830" y1="{entry_y - 4}" x2="860" y2="{entry_y - 4}" stroke="{color}" stroke-width="2.3"{dash}/>')
-            svg.append(marker(845, entry_y - 4, color, is_open))
-            value = f"{points[-1][1]:.2f}" if points else "none"
-            svg.append(f'<text x="870" y="{entry_y}" font-family="{font}" font-size="12" fill="#4c5761">{type_label}: {value}</text>')
-    svg.append(f'<text x="{width - 30}" y="{height - 8}" text-anchor="end" font-family="{font}" font-size="11" fill="#7a848c">Data: Artificial Analysis Progress Index v1 and model metadata</text>')
-    svg.append('</svg>')
-    return "\n".join(svg) + "\n"
-
-
 def atomic_write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path.exists() and path.read_text(encoding="utf-8") == content:
+        return
     descriptor, temporary_name = tempfile.mkstemp(prefix=path.name + ".", suffix=".tmp", dir=str(path.parent))
     try:
         with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
@@ -461,20 +327,28 @@ def atomic_write(path: Path, content: str) -> None:
         raise
 
 
-def write_outputs(root: Path, snapshot: Dict[str, object]) -> int:
+def write_outputs(root: Path, snapshot: Dict[str, object]) -> Tuple[int, int]:
+    tracked_slugs = load_tracked_slugs(root)
     history_path = root / "data" / "progress_index.csv"
     history, history_text = build_history(history_path, snapshot)
     latest_text = json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n"
-    chart_text = build_chart(history)
-    readme_text = build_readme(root / "README.md", snapshot)
+    chart_text = build_headline_chart(history, tracked_slugs)
+    report_outputs = build_catalog_reports(history)
+    readme_text = build_readme(root / "README.md", snapshot, tracked_slugs)
     atomic_write(history_path, history_text)
     atomic_write(root / "data" / "latest.json", latest_text)
     atomic_write(root / "assets" / "progress_index.svg", chart_text)
     atomic_write(root / "README.md", readme_text)
-    return len(history)
+    for relative_path, content in report_outputs.items():
+        atomic_write(root / relative_path, content)
+    return len(history), len(report_outputs)
 
 
-def print_summary(snapshot: Dict[str, object], history_count: Optional[int] = None) -> None:
+def print_summary(
+    snapshot: Dict[str, object],
+    history_count: Optional[int] = None,
+    report_count: Optional[int] = None,
+) -> None:
     top = snapshot["models"][0]
     print(
         f"Validated {snapshot['model_count']} scored variants "
@@ -487,6 +361,8 @@ def print_summary(snapshot: Dict[str, object], history_count: Optional[int] = No
     )
     if history_count is not None:
         print(f"Saved {history_count} total history rows for {snapshot['observation_date']} and earlier.")
+    if report_count is not None:
+        print(f"Validated {report_count} catalog Markdown and SVG files.")
 
 
 def main() -> int:
@@ -499,9 +375,9 @@ def main() -> int:
         if args.dry_run:
             print_summary(snapshot)
         else:
-            history_count = write_outputs(Path(__file__).resolve().parent, snapshot)
-            print_summary(snapshot, history_count)
-    except TrackerError as exc:
+            history_count, report_count = write_outputs(Path(__file__).resolve().parent, snapshot)
+            print_summary(snapshot, history_count, report_count)
+    except (TrackerError, ReportError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
     return 0
