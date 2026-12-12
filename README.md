@@ -2,12 +2,25 @@
 
 A daily, independently maintained log of [Artificial Analysis Progress Index v1](https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index) scores. Data is collected from the public model-page data catalog, with attribution to [Artificial Analysis](https://artificialanalysis.ai/).
 
-![Highest observed Progress Index score over collection history](assets/progress_index.svg)
+![Daily Progress Index leaders by model size class and open-weights status](assets/progress_index.svg)
+
+The headline plot tracks the highest-scoring proprietary and open-weights model variant in each Artificial Analysis size class. Proprietary series use solid lines and circles; open-weights series use dashed lines and squares. A category with no classified model is marked `none`. Models without size or weights metadata remain in the full dataset but are excluded from this plot.
 
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-12T02:23:53Z** · **757** scored model variants · Index **v1**
+Collected **2026-12-12T02:45:07Z** · **757** scored model variants · Index **v1**
+
+#### Current category leaders
+
+| Size class | Proprietary leader | Score | Open-weights leader | Score |
+| --- | --- | ---: | --- | ---: |
+| Tiny | No classified model | — | [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | 281.41 |
+| Small | [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | 332.90 | [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | 305.06 |
+| Medium | [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 326.31 | [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | 307.67 |
+| Large | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 367.47 | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 337.43 |
+
+#### Overall top 20
 
 | Rank | Model | Creator | Released | Score |
 | ---: | --- | --- | --- | ---: |
@@ -38,7 +51,7 @@ The full history is in [`data/progress_index.csv`](data/progress_index.csv). The
 
 ## What is logged
 
-Each daily snapshot contains every model variant in the public catalog with a non-null Progress Index value, including variants that are not selected in the page's default chart. Models without a published score are omitted. The collector records stable model and creator IDs, model slugs and names, release dates, deprecation status, and full-precision scores.
+Each daily snapshot contains every model variant in the public catalog with a non-null Progress Index value, including variants that are not selected in the page's default chart. Models without a published score are omitted. The collector records stable model and creator IDs, model slugs and names, release dates, Artificial Analysis size classes, open-weights status, deprecation status, and full-precision scores.
 
 There is one snapshot per UTC date. Rerunning the collector on the same date replaces that date's rows, leaving earlier dates untouched. This prevents duplicate rows when scheduled retries or manual runs occur on the same date. The source page and manifest URL are recorded in `data/latest.json`.
 
@@ -52,9 +65,24 @@ The CSV columns are:
 | `model_id`, `model_slug`, `model_name` | Stable ID and display metadata for the model variant |
 | `creator_id`, `creator_slug`, `creator_name` | Model creator metadata |
 | `release_date` | Release date supplied by Artificial Analysis |
+| `size_class` | Artificial Analysis size class: `tiny`, `small`, `medium`, or `large`; blank when unclassified |
+| `is_open_weights` | Artificial Analysis open-weights flag; `False` denotes proprietary |
 | `progress_index_score` | Full-precision Progress Index v1 score |
 | `deprecated` | Whether Artificial Analysis marks the model as deprecated |
 | `model_url` | Public model page |
+
+## Size classes used by the headline plot
+
+The tracker uses Artificial Analysis's own `sizeClass` and `isOpenWeights` metadata directly. It does not infer classifications from model names or recalculate them from prices. Artificial Analysis's size-class definitions are:
+
+| Size class | Definition |
+| --- | --- |
+| Tiny | Up to and including 4B parameters |
+| Small | Above 4B and up to 40B parameters, or less than $0.15 per 1M tokens when parameter size is unavailable |
+| Medium | Above 40B and up to 150B parameters, or $0.15–$1 per 1M tokens when parameter size is unavailable |
+| Large | Above 150B parameters, or more than $1 per 1M tokens when parameter size is unavailable |
+
+Price thresholds use a blended 3:1 input/output ratio. Models whose source metadata lacks a recognized size class or open-weights flag are omitted from the category leaders but retained in the complete CSV and JSON data.
 
 ## Daily automation
 

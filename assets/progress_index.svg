@@ -1,27 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
-<title id="title">Artificial Analysis Progress Index frontier over collection history</title>
-<desc id="description">The highest model score in each daily snapshot collected by this repository.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title description">
+<title id="title">Artificial Analysis Progress Index leaders by model size and weights</title>
+<desc id="description">Daily highest-scoring proprietary and open-weights model variants in the tiny, small, medium, and large size classes. Proprietary models use circles and solid lines; open-weights models use squares and dashed lines.</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
-<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#17202a">
-<text x="80" y="31" font-size="21" font-weight="600">Progress Index frontier — collection history</text>
-<text x="80" y="55" font-size="13" fill="#5c6670">Highest model score in each daily snapshot · 1 observation</text>
-<text x="925" y="55" text-anchor="end" font-size="13" fill="#5c6670">Latest: 367.47</text>
-</g>
-<line x1="80" y1="358.00" x2="925" y2="358.00" stroke="#e5e9ed"/>
-<text x="68" y="362.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">360</text>
-<line x1="80" y1="302.00" x2="925" y2="302.00" stroke="#e5e9ed"/>
-<text x="68" y="306.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">363</text>
-<line x1="80" y1="246.00" x2="925" y2="246.00" stroke="#e5e9ed"/>
-<text x="68" y="250.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">366</text>
-<line x1="80" y1="190.00" x2="925" y2="190.00" stroke="#e5e9ed"/>
-<text x="68" y="194.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">369</text>
-<line x1="80" y1="134.00" x2="925" y2="134.00" stroke="#e5e9ed"/>
-<text x="68" y="138.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">372</text>
-<line x1="80" y1="78.00" x2="925" y2="78.00" stroke="#e5e9ed"/>
-<text x="68" y="82.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">375</text>
-<line x1="80" y1="78" x2="80" y2="358" stroke="#9ba5ad"/>
-<line x1="80" y1="358" x2="925" y2="358" stroke="#9ba5ad"/>
-<text x="502.50" y="389" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">2026-12-12</text>
-<circle cx="502.50" cy="218.62" r="3.5" fill="#3867d6"><title>2026-12-12 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
-<text x="925" y="412" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
+<text x="80" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="21" font-weight="600" fill="#17202a">Progress Index leaders by size and weights</text>
+<text x="80" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" fill="#5c6670">Highest score in each daily snapshot · 1 observation</text>
+<text x="830" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="16" font-weight="600" fill="#17202a">Latest category leaders</text>
+<text x="830" y="52" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#6b757e">Model names are in the README table</text>
+<line x1="80" y1="460.00" x2="805" y2="460.00" stroke="#e5e9ed"/>
+<text x="68" y="464.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">270</text>
+<line x1="80" y1="384.00" x2="805" y2="384.00" stroke="#e5e9ed"/>
+<text x="68" y="388.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">292</text>
+<line x1="80" y1="308.00" x2="805" y2="308.00" stroke="#e5e9ed"/>
+<text x="68" y="312.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">314</text>
+<line x1="80" y1="232.00" x2="805" y2="232.00" stroke="#e5e9ed"/>
+<text x="68" y="236.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">336</text>
+<line x1="80" y1="156.00" x2="805" y2="156.00" stroke="#e5e9ed"/>
+<text x="68" y="160.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">358</text>
+<line x1="80" y1="80.00" x2="805" y2="80.00" stroke="#e5e9ed"/>
+<text x="68" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">380</text>
+<line x1="80" y1="80" x2="80" y2="460" stroke="#9ba5ad"/>
+<line x1="80" y1="460" x2="805" y2="460" stroke="#9ba5ad"/>
+<line x1="805" y1="80" x2="805" y2="460" stroke="#e5e9ed"/>
+<text x="22" y="270.0" transform="rotate(-90 22 270.0)" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">Progress Index score</text>
+<text x="442.50" y="490" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#66717b">2026-12-12</text>
+<rect x="439.00" y="417.10" width="7" height="7" fill="#7c3aed"><title>2026-12-12 — Tiny Open weights — Nanbeige4.3-3B: 281.406533</title></rect>
+<circle cx="442.50" cy="242.71" r="3.8" fill="#0f9d8a"><title>2026-12-12 — Small Proprietary — Muse Ember 1.1 (Max): 332.900547</title></circle>
+<rect x="439.00" y="335.37" width="7" height="7" fill="#0f9d8a"><title>2026-12-12 — Small Open weights — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
+<circle cx="442.50" cy="265.46" r="3.8" fill="#d97706"><title>2026-12-12 — Medium Proprietary — Claude Haiku 5.5 (Max): 326.314791</title></circle>
+<rect x="439.00" y="326.37" width="7" height="7" fill="#d97706"><title>2026-12-12 — Medium Open weights — Ling-3.2-air: 307.669766</title></rect>
+<circle cx="442.50" cy="123.30" r="3.8" fill="#3867d6"><title>2026-12-12 — Large Proprietary — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
+<rect x="439.00" y="223.55" width="7" height="7" fill="#3867d6"><title>2026-12-12 — Large Open weights — Kimi K3.1 Pro: 337.432662</title></rect>
+<text x="830" y="95" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#7c3aed">Tiny</text>
+<line x1="830" y1="116" x2="860" y2="116" stroke="#b5bec7" stroke-width="2.3"/>
+<circle cx="845.00" cy="116.00" r="3.8" fill="#b5bec7"></circle>
+<text x="870" y="120" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Proprietary: none</text>
+<line x1="830" y1="147" x2="860" y2="147" stroke="#7c3aed" stroke-width="2.3" stroke-dasharray="7 5"/>
+<rect x="841.50" y="143.50" width="7" height="7" fill="#7c3aed"></rect>
+<text x="870" y="151" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Open weights: 281.41</text>
+<text x="830" y="187" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#0f9d8a">Small</text>
+<line x1="830" y1="208" x2="860" y2="208" stroke="#0f9d8a" stroke-width="2.3"/>
+<circle cx="845.00" cy="208.00" r="3.8" fill="#0f9d8a"></circle>
+<text x="870" y="212" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Proprietary: 332.90</text>
+<line x1="830" y1="239" x2="860" y2="239" stroke="#0f9d8a" stroke-width="2.3" stroke-dasharray="7 5"/>
+<rect x="841.50" y="235.50" width="7" height="7" fill="#0f9d8a"></rect>
+<text x="870" y="243" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Open weights: 305.06</text>
+<text x="830" y="279" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#d97706">Medium</text>
+<line x1="830" y1="300" x2="860" y2="300" stroke="#d97706" stroke-width="2.3"/>
+<circle cx="845.00" cy="300.00" r="3.8" fill="#d97706"></circle>
+<text x="870" y="304" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Proprietary: 326.31</text>
+<line x1="830" y1="331" x2="860" y2="331" stroke="#d97706" stroke-width="2.3" stroke-dasharray="7 5"/>
+<rect x="841.50" y="327.50" width="7" height="7" fill="#d97706"></rect>
+<text x="870" y="335" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Open weights: 307.67</text>
+<text x="830" y="371" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14" font-weight="600" fill="#3867d6">Large</text>
+<line x1="830" y1="392" x2="860" y2="392" stroke="#3867d6" stroke-width="2.3"/>
+<circle cx="845.00" cy="392.00" r="3.8" fill="#3867d6"></circle>
+<text x="870" y="396" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Proprietary: 367.47</text>
+<line x1="830" y1="423" x2="860" y2="423" stroke="#3867d6" stroke-width="2.3" stroke-dasharray="7 5"/>
+<rect x="841.50" y="419.50" width="7" height="7" fill="#3867d6"></rect>
+<text x="870" y="427" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#4c5761">Open weights: 337.43</text>
+<text x="1070" y="512" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#7a848c">Data: Artificial Analysis Progress Index v1 and model metadata</text>
 </svg>
