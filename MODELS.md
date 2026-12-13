@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-12**. The catalog contains **757 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-13**. The catalog contains **757 model variants** across **60 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -50,7 +50,6 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Multiverse Computing](#creator-multiversecomputing) | 3 | 1 |
 | [Nanbeige](#creator-nanbeige) | 3 | 1 |
 | [Naver](#creator-naver) | 1 | 1 |
-| [Nex AGI](#creator-nex) | 1 | 1 |
 | [Nous Research](#creator-nous-research) | 7 | 1 |
 | [NVIDIA](#creator-nvidia) | 21 | 7 |
 | [OpenAI](#creator-openai) | 117 | 25 |
@@ -63,6 +62,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Sapiens AI](#creator-agnes-ai) | 2 | 1 |
 | [Sarvam](#creator-sarvam) | 3 | 1 |
 | [ServiceNow](#creator-servicenow) | 2 | 1 |
+| [Shanghai Innovation Institute](#creator-sii) | 1 | 1 |
 | [SK Telecom](#creator-sk-telecom) | 1 | 1 |
 | [SpaceXAI](#creator-xai) | 27 | 12 |
 | [StepFun](#creator-stepfun) | 6 | 1 |
@@ -4091,28 +4091,6 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 </details>
 
-<a id="creator-nex"></a>
-<details>
-<summary><strong>Nex AGI</strong> — 1 models · 1 group plot</summary>
-
-### Nex AGI
-
-#### All models
-
-![Nex AGI All models](plots/creators/nex/all.svg)
-
-| Model | Released | Size | Weights | Latest score | Individual plot |
-| --- | --- | --- | --- | ---: | --- |
-| [Nex-N2-Pro (Based on Qwen3.5-397B-A17B)](https://artificialanalysis.ai/models/nex-n2-pro) | 2026-06-02 | Large | Open weights | 283.26 | [SVG](plots/models/nex-n2-pro.svg) |
-
-##### Individual plots — All models
-
-###### Nex-N2-Pro (Based on Qwen3.5-397B-A17B)
-
-![Nex-N2-Pro (Based on Qwen3.5-397B-A17B) Progress Index history](plots/models/nex-n2-pro.svg)
-
-</details>
-
 <a id="creator-nous-research"></a>
 <details>
 <summary><strong>Nous Research</strong> — 7 models · 1 group plot</summary>
@@ -5399,6 +5377,28 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### Apriel-v1.6-15B-Thinker
 
 ![Apriel-v1.6-15B-Thinker Progress Index history](plots/models/apriel-v1-6-15b-thinker.svg)
+
+</details>
+
+<a id="creator-sii"></a>
+<details>
+<summary><strong>Shanghai Innovation Institute</strong> — 1 models · 1 group plot</summary>
+
+### Shanghai Innovation Institute
+
+#### All models
+
+![Shanghai Innovation Institute All models](plots/creators/sii/all.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Nex-N2-Pro (Based on Qwen3.5-397B-A17B)](https://artificialanalysis.ai/models/nex-n2-pro) | 2026-06-02 | Large | Open weights | 283.26 | [SVG](plots/models/nex-n2-pro.svg) |
+
+##### Individual plots — All models
+
+###### Nex-N2-Pro (Based on Qwen3.5-397B-A17B)
+
+![Nex-N2-Pro (Based on Qwen3.5-397B-A17B) Progress Index history](plots/models/nex-n2-pro.svg)
 
 </details>
 

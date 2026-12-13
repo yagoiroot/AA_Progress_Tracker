@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="680" viewBox="0 0 1500 680" role="img" aria-labelledby="title description">
 <title id="title">Selected models — Progress Index history</title>
-<desc id="description">15 fixed model variants · 1 daily observation · full daily history</desc>
+<desc id="description">15 fixed model variants · 2 daily observations · full daily history</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">Selected models — Progress Index history</text>
-<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">15 fixed model variants · 1 daily observation · full daily history</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">15 fixed model variants · 2 daily observations · full daily history</text>
 <line x1="72" y1="624.00" x2="990" y2="624.00" stroke="#e5e9ed"/>
 <text x="62" y="628.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">100</text>
 <line x1="72" y1="515.20" x2="990" y2="515.20" stroke="#e5e9ed"/>
@@ -18,22 +18,53 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">400</text>
 <line x1="72" y1="80" x2="72" y2="624" stroke="#9ba5ad"/>
 <line x1="72" y1="624" x2="990" y2="624" stroke="#9ba5ad"/>
-<text x="531.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="531.00" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-12 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
-<rect x="527.80" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Kimi K3.1 Pro: 337.432662</title></rect>
-<circle cx="531.00" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-12 — Muse Ember 1.1 (Max): 332.900547</title></circle>
-<circle cx="531.00" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-12 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
-<rect x="527.80" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
-<rect x="527.80" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Ling-3.2-air: 307.669766</title></rect>
-<rect x="527.80" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
-<rect x="527.80" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Nanbeige4.3-3B: 281.406533</title></rect>
-<circle cx="531.00" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-12 — Gemini 2.5 Pro: 245.078798</title></circle>
-<circle cx="531.00" cy="392.17" r="3.4" fill="#059669"><title>2026-12-12 — o1: 227.849753</title></circle>
-<circle cx="531.00" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5 nano (Medium): 221.481539</title></circle>
-<rect x="527.80" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
-<circle cx="531.00" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-12 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
-<circle cx="531.00" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-12 — GPT-4: 141.536144</title></circle>
-<rect x="527.80" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-12 — Gemma 3 4B Instruct: 133.106366</title></rect>
+<text x="72.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="990.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-13</text>
+<polyline points="72.00,138.99 990.00,138.99" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-12 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
+<circle cx="990.00" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-13 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
+<polyline points="72.00,193.46 990.00,193.46" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Kimi K3.1 Pro: 337.432662</title></rect>
+<rect x="986.80" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-13 — Kimi K3.1 Pro: 337.432662</title></rect>
+<polyline points="72.00,201.67 990.00,201.67" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-12 — Muse Ember 1.1 (Max): 332.900547</title></circle>
+<circle cx="990.00" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-13 — Muse Ember 1.1 (Max): 332.900547</title></circle>
+<polyline points="72.00,213.62 990.00,213.62" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-12 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
+<circle cx="990.00" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-13 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
+<polyline points="72.00,228.03 990.00,228.03" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
+<rect x="986.80" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-13 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
+<polyline points="72.00,247.43 990.00,247.43" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Ling-3.2-air: 307.669766</title></rect>
+<rect x="986.80" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-13 — Ling-3.2-air: 307.669766</title></rect>
+<polyline points="72.00,252.15 990.00,252.15" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
+<rect x="986.80" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-13 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
+<polyline points="72.00,295.05 990.00,295.05" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Nanbeige4.3-3B: 281.406533</title></rect>
+<rect x="986.80" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-13 — Nanbeige4.3-3B: 281.406533</title></rect>
+<polyline points="72.00,360.92 990.00,360.92" fill="none" stroke="#9333ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-12 — Gemini 2.5 Pro: 245.078798</title></circle>
+<circle cx="990.00" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-13 — Gemini 2.5 Pro: 245.078798</title></circle>
+<polyline points="72.00,392.17 990.00,392.17" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="392.17" r="3.4" fill="#059669"><title>2026-12-12 — o1: 227.849753</title></circle>
+<circle cx="990.00" cy="392.17" r="3.4" fill="#059669"><title>2026-12-13 — o1: 227.849753</title></circle>
+<polyline points="72.00,403.71 990.00,403.71" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5 nano (Medium): 221.481539</title></circle>
+<circle cx="990.00" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-13 — GPT-5 nano (Medium): 221.481539</title></circle>
+<polyline points="72.00,426.37 990.00,426.37" fill="none" stroke="#ca8a04" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
+<rect x="986.80" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-13 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
+<polyline points="72.00,496.90 990.00,496.90" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-12 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
+<circle cx="990.00" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-13 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
+<polyline points="72.00,548.68 990.00,548.68" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-12 — GPT-4: 141.536144</title></circle>
+<circle cx="990.00" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-13 — GPT-4: 141.536144</title></circle>
+<polyline points="72.00,563.97 990.00,563.97" fill="none" stroke="#e11d48" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-12 — Gemma 3 4B Instruct: 133.106366</title></rect>
+<rect x="986.80" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-13 — Gemma 3 4B Instruct: 133.106366</title></rect>
 <line x1="990" y1="80" x2="990" y2="624" stroke="#e5e9ed"/>
 <text x="1012" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="1012" y1="80" x2="1037" y2="80" stroke="#2563eb" stroke-width="2"/>
