@@ -18,48 +18,69 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">245</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="124.42" r="3.4" fill="#3867d6"><title>2026-12-12 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Reasoning): 235.403359</title></circle>
-<circle cx="451.00" cy="166.81" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Gemini 2.5 Flash (Reasoning): 226.245728</title></circle>
-<circle cx="451.00" cy="206.63" r="3.4" fill="#d97706"><title>2026-12-12 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Reasoning): 217.641797</title></circle>
-<circle cx="451.00" cy="207.68" r="3.4" fill="#7c3aed"><title>2026-12-12 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Non-reasoning): 217.415827</title></circle>
-<circle cx="451.00" cy="218.42" r="3.4" fill="#dc3c64"><title>2026-12-12 — Gemini 2.5 Flash Preview (Reasoning): 215.095173</title></circle>
-<circle cx="451.00" cy="272.22" r="3.4" fill="#2563eb"><title>2026-12-12 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Non-reasoning): 203.471481</title></circle>
-<circle cx="451.00" cy="274.88" r="3.4" fill="#65a30d"><title>2026-12-12 — Gemini 2.5 Flash-Lite (Reasoning): 202.896489</title></circle>
-<circle cx="451.00" cy="284.12" r="3.4" fill="#c026d3"><title>2026-12-12 — Gemini 2.5 Flash (Non-reasoning): 200.900684</title></circle>
-<circle cx="451.00" cy="344.27" r="3.4" fill="#0891b2"><title>2026-12-12 — Gemini 2.5 Flash Preview (Non-reasoning): 187.904026</title></circle>
-<circle cx="451.00" cy="368.32" r="3.4" fill="#ea580c"><title>2026-12-12 — Gemini 2.5 Flash-Lite (Non-reasoning): 182.709147</title></circle>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,124.42 830.00,124.28" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="124.42" r="3.4" fill="#3867d6"><title>2026-12-12 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Reasoning): 235.403359</title></circle>
+<circle cx="830.00" cy="124.28" r="3.4" fill="#3867d6"><title>2026-12-14 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Reasoning): 235.433173</title></circle>
+<polyline points="72.00,166.81 830.00,166.61" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="166.81" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Gemini 2.5 Flash (Reasoning): 226.245728</title></circle>
+<circle cx="830.00" cy="166.61" r="3.4" fill="#0f9d8a"><title>2026-12-14 — Gemini 2.5 Flash (Reasoning): 226.287033</title></circle>
+<polyline points="72.00,206.63 830.00,206.38" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="206.63" r="3.4" fill="#d97706"><title>2026-12-12 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Reasoning): 217.641797</title></circle>
+<circle cx="830.00" cy="206.38" r="3.4" fill="#d97706"><title>2026-12-14 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Reasoning): 217.695171</title></circle>
+<polyline points="72.00,207.68 830.00,207.44" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="207.68" r="3.4" fill="#7c3aed"><title>2026-12-12 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Non-reasoning): 217.415827</title></circle>
+<circle cx="830.00" cy="207.44" r="3.4" fill="#7c3aed"><title>2026-12-14 — Gemini 2.5 Flash Preview (Sep &#x27;25) (Non-reasoning): 217.467717</title></circle>
+<polyline points="72.00,218.42 830.00,218.19" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="218.42" r="3.4" fill="#dc3c64"><title>2026-12-12 — Gemini 2.5 Flash Preview (Reasoning): 215.095173</title></circle>
+<circle cx="830.00" cy="218.19" r="3.4" fill="#dc3c64"><title>2026-12-14 — Gemini 2.5 Flash Preview (Reasoning): 215.145081</title></circle>
+<polyline points="72.00,272.22 830.00,271.90" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="272.22" r="3.4" fill="#2563eb"><title>2026-12-12 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Non-reasoning): 203.471481</title></circle>
+<circle cx="830.00" cy="271.90" r="3.4" fill="#2563eb"><title>2026-12-14 — Gemini 2.5 Flash-Lite Preview (Sep &#x27;25) (Non-reasoning): 203.540630</title></circle>
+<polyline points="72.00,274.88 830.00,274.56" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="274.88" r="3.4" fill="#65a30d"><title>2026-12-12 — Gemini 2.5 Flash-Lite (Reasoning): 202.896489</title></circle>
+<circle cx="830.00" cy="274.56" r="3.4" fill="#65a30d"><title>2026-12-14 — Gemini 2.5 Flash-Lite (Reasoning): 202.966251</title></circle>
+<polyline points="72.00,284.12 830.00,283.79" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="284.12" r="3.4" fill="#c026d3"><title>2026-12-12 — Gemini 2.5 Flash (Non-reasoning): 200.900684</title></circle>
+<circle cx="830.00" cy="283.79" r="3.4" fill="#c026d3"><title>2026-12-14 — Gemini 2.5 Flash (Non-reasoning): 200.972147</title></circle>
+<polyline points="72.00,344.27 830.00,343.86" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="344.27" r="3.4" fill="#0891b2"><title>2026-12-12 — Gemini 2.5 Flash Preview (Non-reasoning): 187.904026</title></circle>
+<circle cx="830.00" cy="343.86" r="3.4" fill="#0891b2"><title>2026-12-14 — Gemini 2.5 Flash Preview (Non-reasoning): 187.993852</title></circle>
+<polyline points="72.00,368.32 830.00,367.87" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="368.32" r="3.4" fill="#ea580c"><title>2026-12-12 — Gemini 2.5 Flash-Lite (Non-reasoning): 182.709147</title></circle>
+<circle cx="830.00" cy="367.87" r="3.4" fill="#ea580c"><title>2026-12-14 — Gemini 2.5 Flash-Lite (Non-reasoning): 182.805242</title></circle>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Sep &#x27;25) … · 235.40</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Sep &#x27;25) … · 235.43</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash (Reasoning) · 226.25</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash (Reasoning) · 226.29</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
 <circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite Preview (Sep … · 217.64</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite Preview (Sep … · 217.70</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
 <circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Sep &#x27;25) … · 217.42</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Sep &#x27;25) … · 217.47</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
 <circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Reasoning) · 215.10</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Reasoning) · 215.15</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2"/>
 <circle cx="864.50" cy="235.00" r="3.4" fill="#2563eb"></circle>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite Preview (Sep … · 203.47</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite Preview (Sep … · 203.54</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2"/>
 <circle cx="864.50" cy="266.00" r="3.4" fill="#65a30d"></circle>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite (Reasoning) · 202.90</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite (Reasoning) · 202.97</text>
 <line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
 <circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
-<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash (Non-reasoning) · 200.90</text>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash (Non-reasoning) · 200.97</text>
 <line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2"/>
 <circle cx="864.50" cy="328.00" r="3.4" fill="#0891b2"></circle>
-<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Non-reaso… · 187.90</text>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash Preview (Non-reaso… · 187.99</text>
 <line x1="852" y1="359" x2="877" y2="359" stroke="#ea580c" stroke-width="2"/>
 <circle cx="864.50" cy="359.00" r="3.4" fill="#ea580c"></circle>
-<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite (Non-reasonin… · 182.71</text>
+<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 2.5 Flash-Lite (Non-reasonin… · 182.81</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

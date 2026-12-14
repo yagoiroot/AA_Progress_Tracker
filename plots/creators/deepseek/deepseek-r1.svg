@@ -18,40 +18,57 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">245</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="110.70" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — DeepSeek R1 0528 (May &#x27;25): 230.874581</title></rect>
-<rect x="447.80" y="163.23" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
-<rect x="447.80" y="202.81" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — DeepSeek R1 0528 Qwen3 8B: 192.496463</title></rect>
-<rect x="447.80" y="206.95" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — DeepSeek R1 Distill Qwen 32B: 190.769291</title></rect>
-<rect x="447.80" y="211.68" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — DeepSeek R1 Distill Qwen 14B: 188.798878</title></rect>
-<rect x="447.80" y="219.00" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — DeepSeek R1 Distill Llama 70B: 185.751147</title></rect>
-<rect x="447.80" y="271.42" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — DeepSeek R1 Distill Llama 8B: 163.910275</title></rect>
-<rect x="447.80" y="359.84" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-12 — DeepSeek R1 Distill Qwen 1.5B: 127.064920</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,113.90 830.00,113.83" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="110.70" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — DeepSeek R1 0528 (May &#x27;25): 230.874581</title></rect>
+<rect x="826.80" y="110.63" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — DeepSeek R1 0528 (May &#x27;25): 230.905361</title></rect>
+<polyline points="72.00,166.43 830.00,166.35" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="163.23" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
+<rect x="826.80" y="163.15" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
+<polyline points="72.00,206.01 830.00,205.82" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="202.81" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — DeepSeek R1 0528 Qwen3 8B: 192.496463</title></rect>
+<rect x="826.80" y="202.62" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — DeepSeek R1 0528 Qwen3 8B: 192.576870</title></rect>
+<polyline points="72.00,210.15 830.00,209.96" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="206.95" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — DeepSeek R1 Distill Qwen 32B: 190.769291</title></rect>
+<rect x="826.80" y="206.76" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — DeepSeek R1 Distill Qwen 32B: 190.852051</title></rect>
+<polyline points="72.00,214.88 830.00,214.68" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="211.68" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — DeepSeek R1 Distill Qwen 14B: 188.798878</title></rect>
+<rect x="826.80" y="211.48" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — DeepSeek R1 Distill Qwen 14B: 188.884276</title></rect>
+<polyline points="72.00,222.20 830.00,221.98" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="219.00" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — DeepSeek R1 Distill Llama 70B: 185.751147</title></rect>
+<rect x="826.80" y="218.78" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-14 — DeepSeek R1 Distill Llama 70B: 185.840944</title></rect>
+<polyline points="72.00,274.62 830.00,274.33" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="271.42" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — DeepSeek R1 Distill Llama 8B: 163.910275</title></rect>
+<rect x="826.80" y="271.13" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — DeepSeek R1 Distill Llama 8B: 164.029761</title></rect>
+<polyline points="72.00,363.04 830.00,362.64" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="359.84" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-12 — DeepSeek R1 Distill Qwen 1.5B: 127.064920</title></rect>
+<rect x="826.80" y="359.44" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-14 — DeepSeek R1 Distill Qwen 1.5B: 127.234775</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 0528 (May &#x27;25) · 230.87</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 0528 (May &#x27;25) · 230.91</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 (Jan &#x27;25) · 208.99</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 (Jan &#x27;25) · 209.02</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 0528 Qwen3 8B · 192.50</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 0528 Qwen3 8B · 192.58</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 32B · 190.77</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 32B · 190.85</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="200.80" width="6.4" height="6.4" fill="#dc3c64"></rect>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 14B · 188.80</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 14B · 188.88</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="231.80" width="6.4" height="6.4" fill="#2563eb"></rect>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Llama 70B · 185.75</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Llama 70B · 185.84</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="262.80" width="6.4" height="6.4" fill="#65a30d"></rect>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Llama 8B · 163.91</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Llama 8B · 164.03</text>
 <line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="293.80" width="6.4" height="6.4" fill="#c026d3"></rect>
-<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 1.5B · 127.06</text>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">DeepSeek R1 Distill Qwen 1.5B · 127.23</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

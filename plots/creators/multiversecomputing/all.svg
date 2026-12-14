@@ -18,20 +18,27 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">325</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="121.48" r="3.4" fill="#3867d6"><title>2026-12-12 — Quasar 1.2 358B (Max, Based on GLM-5.3): 310.278553</title></circle>
-<circle cx="451.00" cy="201.90" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Quasar 438B (Max, Based on GLM-5.2): 281.732701</title></circle>
-<rect x="447.80" y="358.54" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — HyperNova 60B 2605 (High, Based on gpt-oss-120b): 224.998832</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,121.48 830.00,121.49" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="121.48" r="3.4" fill="#3867d6"><title>2026-12-12 — Quasar 1.2 358B (Max, Based on GLM-5.3): 310.278553</title></circle>
+<circle cx="830.00" cy="121.49" r="3.4" fill="#3867d6"><title>2026-12-14 — Quasar 1.2 358B (Max, Based on GLM-5.3): 310.274521</title></circle>
+<polyline points="72.00,201.90 830.00,202.36" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="201.90" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Quasar 438B (Max, Based on GLM-5.2): 281.732701</title></circle>
+<circle cx="830.00" cy="202.36" r="3.4" fill="#0f9d8a"><title>2026-12-14 — Quasar 438B (Max, Based on GLM-5.2): 281.569028</title></circle>
+<polyline points="72.00,361.74 830.00,361.71" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="358.54" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — HyperNova 60B 2605 (High, Based on gpt-oss-120b): 224.998832</title></rect>
+<rect x="826.80" y="358.51" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — HyperNova 60B 2605 (High, Based on gpt-oss-120b): 225.010218</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Quasar 1.2 358B (Max, Based on GLM-… · 310.28</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Quasar 1.2 358B (Max, Based on GLM-… · 310.27</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Quasar 438B (Max, Based on GLM-5.2) · 281.73</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Quasar 438B (Max, Based on GLM-5.2) · 281.57</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">HyperNova 60B 2605 (High, Based on … · 225.00</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">HyperNova 60B 2605 (High, Based on … · 225.01</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

@@ -18,52 +18,75 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">335</text>
 <line x1="72" y1="80" x2="72" y2="413" stroke="#9ba5ad"/>
 <line x1="72" y1="413" x2="830" y2="413" stroke="#9ba5ad"/>
-<text x="451.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="120.44" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — MiMo-V2.6-Pro: 318.619285</title></rect>
-<rect x="447.80" y="147.27" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — MiMo-V2.6-Flash: 308.546794</title></rect>
-<rect x="447.80" y="221.98" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — MiMo-V2.5-Pro (Reasoning): 280.503429</title></rect>
-<circle cx="451.00" cy="230.99" r="3.4" fill="#7c3aed"><title>2026-12-12 — MiMo-V2-Pro: 278.321816</title></circle>
-<rect x="447.80" y="238.86" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — MiMo-V2.5: 274.165911</title></rect>
-<circle cx="451.00" cy="257.22" r="3.4" fill="#2563eb"><title>2026-12-12 — MiMo-V2-Omni-0327: 268.477523</title></circle>
-<rect x="447.80" y="265.08" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — MiMo-V2-Flash (Reasoning): 264.322953</title></rect>
-<circle cx="451.00" cy="270.50" r="3.4" fill="#c026d3"><title>2026-12-12 — MiMo-V2-Omni: 263.491113</title></circle>
-<rect x="447.80" y="271.01" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — MiMo-V2-Flash (Feb 2026): 262.097260</title></rect>
-<rect x="447.80" y="327.53" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-12 — MiMo-V2.5-Pro (Non-reasoning): 240.881291</title></rect>
-<rect x="447.80" y="374.25" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — MiMo-V2-Flash (Non-reasoning): 223.343302</title></rect>
+<text x="72.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,123.64 830.00,124.00" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="120.44" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — MiMo-V2.6-Pro: 318.619285</title></rect>
+<rect x="826.80" y="120.80" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — MiMo-V2.6-Pro: 318.483206</title></rect>
+<polyline points="72.00,150.47 830.00,150.64" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="147.27" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — MiMo-V2.6-Flash: 308.546794</title></rect>
+<rect x="826.80" y="147.44" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — MiMo-V2.6-Flash: 308.482002</title></rect>
+<polyline points="72.00,225.18 830.00,225.42" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="221.98" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — MiMo-V2.5-Pro (Reasoning): 280.503429</title></rect>
+<rect x="826.80" y="222.22" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — MiMo-V2.5-Pro (Reasoning): 280.412322</title></rect>
+<polyline points="72.00,230.99 830.00,231.08" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="230.99" r="3.4" fill="#7c3aed"><title>2026-12-12 — MiMo-V2-Pro: 278.321816</title></circle>
+<circle cx="830.00" cy="231.08" r="3.4" fill="#7c3aed"><title>2026-12-14 — MiMo-V2-Pro: 278.286412</title></circle>
+<polyline points="72.00,242.06 830.00,242.43" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="238.86" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — MiMo-V2.5: 274.165911</title></rect>
+<rect x="826.80" y="239.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — MiMo-V2.5: 274.029616</title></rect>
+<polyline points="72.00,257.22 830.00,257.27" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="257.22" r="3.4" fill="#2563eb"><title>2026-12-12 — MiMo-V2-Omni-0327: 268.477523</title></circle>
+<circle cx="830.00" cy="257.27" r="3.4" fill="#2563eb"><title>2026-12-14 — MiMo-V2-Omni-0327: 268.457561</title></circle>
+<polyline points="72.00,268.28 830.00,268.33" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="265.08" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — MiMo-V2-Flash (Reasoning): 264.322953</title></rect>
+<rect x="826.80" y="265.13" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — MiMo-V2-Flash (Reasoning): 264.306653</title></rect>
+<polyline points="72.00,270.50 830.00,270.54" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="270.50" r="3.4" fill="#c026d3"><title>2026-12-12 — MiMo-V2-Omni: 263.491113</title></circle>
+<circle cx="830.00" cy="270.54" r="3.4" fill="#c026d3"><title>2026-12-14 — MiMo-V2-Omni: 263.477590</title></circle>
+<polyline points="72.00,274.21 830.00,274.25" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="271.01" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — MiMo-V2-Flash (Feb 2026): 262.097260</title></rect>
+<rect x="826.80" y="271.05" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-14 — MiMo-V2-Flash (Feb 2026): 262.084740</title></rect>
+<polyline points="72.00,330.73 830.00,330.68" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="327.53" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-12 — MiMo-V2.5-Pro (Non-reasoning): 240.881291</title></rect>
+<rect x="826.80" y="327.48" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-14 — MiMo-V2.5-Pro (Non-reasoning): 240.900332</title></rect>
+<polyline points="72.00,377.45 830.00,377.34" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="374.25" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — MiMo-V2-Flash (Non-reasoning): 223.343302</title></rect>
+<rect x="826.80" y="374.14" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-14 — MiMo-V2-Flash (Non-reasoning): 223.384491</title></rect>
 <line x1="830" y1="80" x2="830" y2="413" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.6-Pro · 318.62</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.6-Pro · 318.48</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.6-Flash · 308.55</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.6-Flash · 308.48</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5-Pro (Reasoning) · 280.50</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5-Pro (Reasoning) · 280.41</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
 <circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Pro · 278.32</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Pro · 278.29</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="200.80" width="6.4" height="6.4" fill="#dc3c64"></rect>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5 · 274.17</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5 · 274.03</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2"/>
 <circle cx="864.50" cy="235.00" r="3.4" fill="#2563eb"></circle>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Omni-0327 · 268.48</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Omni-0327 · 268.46</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="262.80" width="6.4" height="6.4" fill="#65a30d"></rect>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Reasoning) · 264.32</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Reasoning) · 264.31</text>
 <line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
 <circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
-<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Omni · 263.49</text>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Omni · 263.48</text>
 <line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="324.80" width="6.4" height="6.4" fill="#0891b2"></rect>
-<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Feb 2026) · 262.10</text>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Feb 2026) · 262.08</text>
 <line x1="852" y1="359" x2="877" y2="359" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="355.80" width="6.4" height="6.4" fill="#ea580c"></rect>
-<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5-Pro (Non-reasoning) · 240.88</text>
+<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2.5-Pro (Non-reasoning) · 240.90</text>
 <line x1="852" y1="390" x2="877" y2="390" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="386.80" width="6.4" height="6.4" fill="#4f46e5"></rect>
-<text x="886" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Non-reasoning) · 223.34</text>
+<text x="886" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">MiMo-V2-Flash (Non-reasoning) · 223.38</text>
 <text x="1228" y="462" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

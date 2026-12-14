@@ -18,28 +18,39 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">359</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="124.30" r="3.4" fill="#3867d6"><title>2026-12-12 — Claude Opus 5.5 (Xhigh, Default Fallback): 354.077495</title></circle>
-<circle cx="451.00" cy="124.43" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Claude Opus 5.5 (Max, Default Fallback): 354.062888</title></circle>
-<circle cx="451.00" cy="198.93" r="3.4" fill="#d97706"><title>2026-12-12 — Claude Opus 5.5 (High, Default Fallback): 345.785718</title></circle>
-<circle cx="451.00" cy="230.98" r="3.4" fill="#7c3aed"><title>2026-12-12 — Claude Opus 5.5 (Medium, Default Fallback): 342.224458</title></circle>
-<circle cx="451.00" cy="360.43" r="3.4" fill="#dc3c64"><title>2026-12-12 — Claude Opus 5.5 (Low, Default Fallback): 327.841077</title></circle>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,124.30 830.00,128.63" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="124.30" r="3.4" fill="#3867d6"><title>2026-12-12 — Claude Opus 5.5 (Xhigh, Default Fallback): 354.077495</title></circle>
+<circle cx="830.00" cy="128.63" r="3.4" fill="#3867d6"><title>2026-12-14 — Claude Opus 5.5 (Xhigh, Default Fallback): 353.596581</title></circle>
+<polyline points="72.00,124.43 830.00,129.43" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="124.43" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Claude Opus 5.5 (Max, Default Fallback): 354.062888</title></circle>
+<circle cx="830.00" cy="129.43" r="3.4" fill="#0f9d8a"><title>2026-12-14 — Claude Opus 5.5 (Max, Default Fallback): 353.508294</title></circle>
+<polyline points="72.00,198.93 830.00,202.33" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="198.93" r="3.4" fill="#d97706"><title>2026-12-12 — Claude Opus 5.5 (High, Default Fallback): 345.785718</title></circle>
+<circle cx="830.00" cy="202.33" r="3.4" fill="#d97706"><title>2026-12-14 — Claude Opus 5.5 (High, Default Fallback): 345.407885</title></circle>
+<polyline points="72.00,230.98 830.00,233.11" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="230.98" r="3.4" fill="#7c3aed"><title>2026-12-12 — Claude Opus 5.5 (Medium, Default Fallback): 342.224458</title></circle>
+<circle cx="830.00" cy="233.11" r="3.4" fill="#7c3aed"><title>2026-12-14 — Claude Opus 5.5 (Medium, Default Fallback): 341.987608</title></circle>
+<polyline points="72.00,360.43 830.00,360.35" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="360.43" r="3.4" fill="#dc3c64"><title>2026-12-12 — Claude Opus 5.5 (Low, Default Fallback): 327.841077</title></circle>
+<circle cx="830.00" cy="360.35" r="3.4" fill="#dc3c64"><title>2026-12-14 — Claude Opus 5.5 (Low, Default Fallback): 327.850552</title></circle>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Xhigh, Default Fal… · 354.08</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Xhigh, Default Fal… · 353.60</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Max, Default Fallb… · 354.06</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Max, Default Fallb… · 353.51</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
 <circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (High, Default Fall… · 345.79</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (High, Default Fall… · 345.41</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
 <circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Medium, Default Fa… · 342.22</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Medium, Default Fa… · 341.99</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
 <circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Low, Default Fallb… · 327.84</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Claude Opus 5.5 (Low, Default Fallb… · 327.85</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

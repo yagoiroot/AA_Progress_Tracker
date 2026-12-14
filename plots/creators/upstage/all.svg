@@ -18,52 +18,75 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">330</text>
 <line x1="72" y1="80" x2="72" y2="413" stroke="#9ba5ad"/>
 <line x1="72" y1="413" x2="830" y2="413" stroke="#9ba5ad"/>
-<text x="451.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="115.17" r="3.4" fill="#3867d6"><title>2026-12-12 — Solar Mini 4.5: 305.183759</title></circle>
-<circle cx="451.00" cy="154.23" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Solar Pro 4: 277.618213</title></circle>
-<circle cx="451.00" cy="156.27" r="3.4" fill="#d97706"><title>2026-12-12 — Solar Mini 4: 276.175681</title></circle>
-<rect x="447.80" y="160.62" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Solar Open2 250B: 270.847955</title></rect>
-<circle cx="451.00" cy="242.85" r="3.4" fill="#dc3c64"><title>2026-12-12 — Solar Pro 3: 215.078205</title></circle>
-<rect x="447.80" y="249.19" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Solar Open 100B (Reasoning): 208.343912</title></rect>
-<circle cx="451.00" cy="265.38" r="3.4" fill="#65a30d"><title>2026-12-12 — Solar Pro 2 (Reasoning): 199.177823</title></circle>
-<circle cx="451.00" cy="275.59" r="3.4" fill="#c026d3"><title>2026-12-12 — Solar Pro 2 (Preview) (Reasoning): 191.968385</title></circle>
-<circle cx="451.00" cy="296.35" r="3.4" fill="#0891b2"><title>2026-12-12 — Solar Pro 2 (Non-reasoning): 177.320908</title></circle>
-<circle cx="451.00" cy="303.80" r="3.4" fill="#ea580c"><title>2026-12-12 — Solar Pro 2 (Preview) (Non-reasoning): 172.063849</title></circle>
-<rect x="447.80" y="374.73" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — Solar Mini: 119.746429</title></rect>
+<text x="72.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="440" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,115.17 830.00,114.92" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="115.17" r="3.4" fill="#3867d6"><title>2026-12-12 — Solar Mini 4.5: 305.183759</title></circle>
+<circle cx="830.00" cy="114.92" r="3.4" fill="#3867d6"><title>2026-12-14 — Solar Mini 4.5: 305.359118</title></circle>
+<polyline points="72.00,154.23 830.00,154.04" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="154.23" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Solar Pro 4: 277.618213</title></circle>
+<circle cx="830.00" cy="154.04" r="3.4" fill="#0f9d8a"><title>2026-12-14 — Solar Pro 4: 277.746772</title></circle>
+<polyline points="72.00,156.27 830.00,156.51" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="156.27" r="3.4" fill="#d97706"><title>2026-12-12 — Solar Mini 4: 276.175681</title></circle>
+<circle cx="830.00" cy="156.51" r="3.4" fill="#d97706"><title>2026-12-14 — Solar Mini 4: 276.007882</title></circle>
+<polyline points="72.00,163.82 830.00,163.85" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="160.62" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Solar Open2 250B: 270.847955</title></rect>
+<rect x="826.80" y="160.65" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Solar Open2 250B: 270.829824</title></rect>
+<polyline points="72.00,242.85 830.00,242.76" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="242.85" r="3.4" fill="#dc3c64"><title>2026-12-12 — Solar Pro 3: 215.078205</title></circle>
+<circle cx="830.00" cy="242.76" r="3.4" fill="#dc3c64"><title>2026-12-14 — Solar Pro 3: 215.140465</title></circle>
+<polyline points="72.00,252.39 830.00,252.30" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="249.19" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Solar Open 100B (Reasoning): 208.343912</title></rect>
+<rect x="826.80" y="249.10" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-14 — Solar Open 100B (Reasoning): 208.407675</title></rect>
+<polyline points="72.00,265.38 830.00,265.28" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="265.38" r="3.4" fill="#65a30d"><title>2026-12-12 — Solar Pro 2 (Reasoning): 199.177823</title></circle>
+<circle cx="830.00" cy="265.28" r="3.4" fill="#65a30d"><title>2026-12-14 — Solar Pro 2 (Reasoning): 199.250023</title></circle>
+<polyline points="72.00,275.59 830.00,275.48" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="275.59" r="3.4" fill="#c026d3"><title>2026-12-12 — Solar Pro 2 (Preview) (Reasoning): 191.968385</title></circle>
+<circle cx="830.00" cy="275.48" r="3.4" fill="#c026d3"><title>2026-12-14 — Solar Pro 2 (Preview) (Reasoning): 192.049510</title></circle>
+<polyline points="72.00,296.35 830.00,296.21" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="296.35" r="3.4" fill="#0891b2"><title>2026-12-12 — Solar Pro 2 (Non-reasoning): 177.320908</title></circle>
+<circle cx="830.00" cy="296.21" r="3.4" fill="#0891b2"><title>2026-12-14 — Solar Pro 2 (Non-reasoning): 177.422170</title></circle>
+<polyline points="72.00,303.80 830.00,303.65" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="303.80" r="3.4" fill="#ea580c"><title>2026-12-12 — Solar Pro 2 (Preview) (Non-reasoning): 172.063849</title></circle>
+<circle cx="830.00" cy="303.65" r="3.4" fill="#ea580c"><title>2026-12-14 — Solar Pro 2 (Preview) (Non-reasoning): 172.172093</title></circle>
+<polyline points="72.00,377.93 830.00,377.68" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="374.73" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — Solar Mini: 119.746429</title></rect>
+<rect x="826.80" y="374.48" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-14 — Solar Mini: 119.925043</title></rect>
 <line x1="830" y1="80" x2="830" y2="413" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini 4.5 · 305.18</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini 4.5 · 305.36</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 4 · 277.62</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 4 · 277.75</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
 <circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini 4 · 276.18</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini 4 · 276.01</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Open2 250B · 270.85</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Open2 250B · 270.83</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
 <circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 3 · 215.08</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 3 · 215.14</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="231.80" width="6.4" height="6.4" fill="#2563eb"></rect>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Open 100B (Reasoning) · 208.34</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Open 100B (Reasoning) · 208.41</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2"/>
 <circle cx="864.50" cy="266.00" r="3.4" fill="#65a30d"></circle>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Reasoning) · 199.18</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Reasoning) · 199.25</text>
 <line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
 <circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
-<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Preview) (Reasoning) · 191.97</text>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Preview) (Reasoning) · 192.05</text>
 <line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2"/>
 <circle cx="864.50" cy="328.00" r="3.4" fill="#0891b2"></circle>
-<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Non-reasoning) · 177.32</text>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Non-reasoning) · 177.42</text>
 <line x1="852" y1="359" x2="877" y2="359" stroke="#ea580c" stroke-width="2"/>
 <circle cx="864.50" cy="359.00" r="3.4" fill="#ea580c"></circle>
-<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Preview) (Non-reasonin… · 172.06</text>
+<text x="886" y="363" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Pro 2 (Preview) (Non-reasonin… · 172.17</text>
 <line x1="852" y1="390" x2="877" y2="390" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="386.80" width="6.4" height="6.4" fill="#4f46e5"></rect>
-<text x="886" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini · 119.75</text>
+<text x="886" y="394" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Solar Mini · 119.93</text>
 <text x="1228" y="462" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

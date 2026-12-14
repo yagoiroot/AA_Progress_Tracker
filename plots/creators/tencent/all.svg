@@ -18,28 +18,39 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">340</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="114.60" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Tencent Hy4: 326.001562</title></rect>
-<rect x="447.80" y="155.84" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Tencent Hy4 Flash: 310.725641</title></rect>
-<rect x="447.80" y="228.88" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Hy3: 283.674714</title></rect>
-<rect x="447.80" y="274.52" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Hy3-preview (Reasoning): 266.771593</title></rect>
-<rect x="447.80" y="364.12" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Hy3-preview (Non-reasoning): 233.583981</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,117.80 830.00,117.90" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="114.60" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Tencent Hy4: 326.001562</title></rect>
+<rect x="826.80" y="114.70" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Tencent Hy4: 325.961722</title></rect>
+<polyline points="72.00,159.04 830.00,158.51" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="155.84" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Tencent Hy4 Flash: 310.725641</title></rect>
+<rect x="826.80" y="155.31" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Tencent Hy4 Flash: 310.923202</title></rect>
+<polyline points="72.00,232.08 830.00,232.41" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="228.88" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Hy3: 283.674714</title></rect>
+<rect x="826.80" y="229.21" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — Hy3: 283.550306</title></rect>
+<polyline points="72.00,277.72 830.00,277.77" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="274.52" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Hy3-preview (Reasoning): 266.771593</title></rect>
+<rect x="826.80" y="274.57" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Hy3-preview (Reasoning): 266.752588</title></rect>
+<polyline points="72.00,367.32 830.00,367.25" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="364.12" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Hy3-preview (Non-reasoning): 233.583981</title></rect>
+<rect x="826.80" y="364.05" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — Hy3-preview (Non-reasoning): 233.612609</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Tencent Hy4 · 326.00</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Tencent Hy4 · 325.96</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Tencent Hy4 Flash · 310.73</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Tencent Hy4 Flash · 310.92</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3 · 283.67</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3 · 283.55</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3-preview (Reasoning) · 266.77</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3-preview (Reasoning) · 266.75</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="200.80" width="6.4" height="6.4" fill="#dc3c64"></rect>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3-preview (Non-reasoning) · 233.58</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Hy3-preview (Non-reasoning) · 233.61</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

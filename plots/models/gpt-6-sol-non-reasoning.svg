@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title description">
 <title id="title">GPT-6 Sol (Non-reasoning)</title>
-<desc id="description">OpenAI · Released 2026-09-22 · Large · Proprietary · Latest 295.20 · first observation and subsequent score changes</desc>
+<desc id="description">OpenAI · Released 2026-09-22 · Large · Proprietary · Latest 295.16 · first observation and subsequent score changes</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">GPT-6 Sol (Non-reasoning)</text>
-<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">OpenAI · Released 2026-09-22 · Large · Proprietary · Latest 295.20 · first observation and subsequent sc…</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">OpenAI · Released 2026-09-22 · Large · Proprietary · Latest 295.16 · first observation and subsequent sc…</text>
 <line x1="72" y1="264.00" x2="732" y2="264.00" stroke="#e5e9ed"/>
 <text x="62" y="268.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">291.0</text>
 <line x1="72" y1="227.20" x2="732" y2="227.20" stroke="#e5e9ed"/>
@@ -18,7 +18,10 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">300.0</text>
 <line x1="72" y1="80" x2="72" y2="264" stroke="#9ba5ad"/>
 <line x1="72" y1="264" x2="732" y2="264" stroke="#9ba5ad"/>
-<text x="402.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="402.00" cy="178.21" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-6 Sol (Non-reasoning): 295.196461</title></circle>
+<text x="72.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="732.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,178.21 732.00,178.86" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="178.21" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-6 Sol (Non-reasoning): 295.196461</title></circle>
+<circle cx="732.00" cy="178.86" r="3.4" fill="#3867d6"><title>2026-12-14 — GPT-6 Sol (Non-reasoning): 295.164575</title></circle>
 <text x="738" y="313" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

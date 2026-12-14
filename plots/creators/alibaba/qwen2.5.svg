@@ -11,39 +11,52 @@
 <line x1="72" y1="274.40" x2="830" y2="274.40" stroke="#e5e9ed"/>
 <text x="62" y="278.40" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">152</text>
 <line x1="72" y1="209.60" x2="830" y2="209.60" stroke="#e5e9ed"/>
-<text x="62" y="213.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">159</text>
+<text x="62" y="213.60" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">160</text>
 <line x1="72" y1="144.80" x2="830" y2="144.80" stroke="#e5e9ed"/>
-<text x="62" y="148.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">167</text>
+<text x="62" y="148.80" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">168</text>
 <line x1="72" y1="80.00" x2="830" y2="80.00" stroke="#e5e9ed"/>
-<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">175</text>
+<text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">176</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="113.69" r="3.4" fill="#3867d6"><title>2026-12-12 — Qwen2.5 Max: 170.945114</title></circle>
-<rect x="447.80" y="163.81" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen2.5 Instruct 72B: 164.527093</title></rect>
-<rect x="447.80" y="212.55" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Qwen2.5 Instruct 32B: 158.659643</title></rect>
-<rect x="447.80" y="214.13" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Qwen2.5 Coder Instruct 32B: 158.469425</title></rect>
-<circle cx="451.00" cy="270.85" r="3.4" fill="#dc3c64"><title>2026-12-12 — Qwen2.5 Turbo: 152.027464</title></circle>
-<rect x="447.80" y="366.02" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Qwen2.5 Coder Instruct 7B: 140.186780</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,120.94 830.00,120.06" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="120.94" r="3.4" fill="#3867d6"><title>2026-12-12 — Qwen2.5 Max: 170.945114</title></circle>
+<circle cx="830.00" cy="120.06" r="3.4" fill="#3867d6"><title>2026-12-14 — Qwen2.5 Max: 171.054867</title></circle>
+<polyline points="72.00,172.93 830.00,171.97" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="169.73" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen2.5 Instruct 72B: 164.527093</title></rect>
+<rect x="826.80" y="168.77" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Qwen2.5 Instruct 72B: 164.645414</title></rect>
+<polyline points="72.00,220.46 830.00,219.43" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="217.26" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Qwen2.5 Instruct 32B: 158.659643</title></rect>
+<rect x="826.80" y="216.23" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — Qwen2.5 Instruct 32B: 158.786105</title></rect>
+<polyline points="72.00,222.00 830.00,220.97" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="218.80" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Qwen2.5 Coder Instruct 32B: 158.469425</title></rect>
+<rect x="826.80" y="217.77" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Qwen2.5 Coder Instruct 32B: 158.596312</title></rect>
+<polyline points="72.00,274.18 830.00,273.08" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="274.18" r="3.4" fill="#dc3c64"><title>2026-12-12 — Qwen2.5 Turbo: 152.027464</title></circle>
+<circle cx="830.00" cy="273.08" r="3.4" fill="#dc3c64"><title>2026-12-14 — Qwen2.5 Turbo: 152.163154</title></circle>
+<polyline points="72.00,370.09 830.00,368.86" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="366.89" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Qwen2.5 Coder Instruct 7B: 140.186780</title></rect>
+<rect x="826.80" y="365.66" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-14 — Qwen2.5 Coder Instruct 7B: 140.338633</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Max · 170.95</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Max · 171.05</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Instruct 72B · 164.53</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Instruct 72B · 164.65</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Instruct 32B · 158.66</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Instruct 32B · 158.79</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Coder Instruct 32B · 158.47</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Coder Instruct 32B · 158.60</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
 <circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Turbo · 152.03</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Turbo · 152.16</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="231.80" width="6.4" height="6.4" fill="#2563eb"></rect>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Coder Instruct 7B · 140.19</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen2.5 Coder Instruct 7B · 140.34</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

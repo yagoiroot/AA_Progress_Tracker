@@ -18,44 +18,63 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">325</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="115.31" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-5.4 (Xhigh): 309.195887</title></circle>
-<circle cx="451.00" cy="165.64" r="3.4" fill="#0f9d8a"><title>2026-12-12 — GPT-5.4 mini (Xhigh): 286.672537</title></circle>
-<circle cx="451.00" cy="170.36" r="3.4" fill="#d97706"><title>2026-12-12 — GPT-5.4 (Low): 284.562306</title></circle>
-<circle cx="451.00" cy="204.59" r="3.4" fill="#7c3aed"><title>2026-12-12 — GPT-5.4 nano (Xhigh): 269.242586</title></circle>
-<circle cx="451.00" cy="239.32" r="3.4" fill="#dc3c64"><title>2026-12-12 — GPT-5.4 mini (Medium): 253.698616</title></circle>
-<circle cx="451.00" cy="250.49" r="3.4" fill="#2563eb"><title>2026-12-12 — GPT-5.4 nano (Medium): 248.698818</title></circle>
-<circle cx="451.00" cy="262.27" r="3.4" fill="#65a30d"><title>2026-12-12 — GPT-5.4 (Non-reasoning): 243.426331</title></circle>
-<circle cx="451.00" cy="343.61" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5.4 mini (Non-reasoning): 207.025427</title></circle>
-<circle cx="451.00" cy="364.18" r="3.4" fill="#0891b2"><title>2026-12-12 — GPT-5.4 nano (Non-reasoning): 197.818991</title></circle>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,115.31 830.00,115.50" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="115.31" r="3.4" fill="#3867d6"><title>2026-12-12 — GPT-5.4 (Xhigh): 309.195887</title></circle>
+<circle cx="830.00" cy="115.50" r="3.4" fill="#3867d6"><title>2026-12-14 — GPT-5.4 (Xhigh): 309.113042</title></circle>
+<polyline points="72.00,165.64 830.00,165.84" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="165.64" r="3.4" fill="#0f9d8a"><title>2026-12-12 — GPT-5.4 mini (Xhigh): 286.672537</title></circle>
+<circle cx="830.00" cy="165.84" r="3.4" fill="#0f9d8a"><title>2026-12-14 — GPT-5.4 mini (Xhigh): 286.581964</title></circle>
+<polyline points="72.00,170.36 830.00,170.44" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="170.36" r="3.4" fill="#d97706"><title>2026-12-12 — GPT-5.4 (Low): 284.562306</title></circle>
+<circle cx="830.00" cy="170.44" r="3.4" fill="#d97706"><title>2026-12-14 — GPT-5.4 (Low): 284.526414</title></circle>
+<polyline points="72.00,204.59 830.00,204.76" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="204.59" r="3.4" fill="#7c3aed"><title>2026-12-12 — GPT-5.4 nano (Xhigh): 269.242586</title></circle>
+<circle cx="830.00" cy="204.76" r="3.4" fill="#7c3aed"><title>2026-12-14 — GPT-5.4 nano (Xhigh): 269.165894</title></circle>
+<polyline points="72.00,239.32 830.00,239.31" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="239.32" r="3.4" fill="#dc3c64"><title>2026-12-12 — GPT-5.4 mini (Medium): 253.698616</title></circle>
+<circle cx="830.00" cy="239.31" r="3.4" fill="#dc3c64"><title>2026-12-14 — GPT-5.4 mini (Medium): 253.702848</title></circle>
+<polyline points="72.00,250.49 830.00,250.47" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="250.49" r="3.4" fill="#2563eb"><title>2026-12-12 — GPT-5.4 nano (Medium): 248.698818</title></circle>
+<circle cx="830.00" cy="250.47" r="3.4" fill="#2563eb"><title>2026-12-14 — GPT-5.4 nano (Medium): 248.711620</title></circle>
+<polyline points="72.00,262.27 830.00,262.21" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="262.27" r="3.4" fill="#65a30d"><title>2026-12-12 — GPT-5.4 (Non-reasoning): 243.426331</title></circle>
+<circle cx="830.00" cy="262.21" r="3.4" fill="#65a30d"><title>2026-12-14 — GPT-5.4 (Non-reasoning): 243.453362</title></circle>
+<polyline points="72.00,343.61 830.00,343.43" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="343.61" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5.4 mini (Non-reasoning): 207.025427</title></circle>
+<circle cx="830.00" cy="343.43" r="3.4" fill="#c026d3"><title>2026-12-14 — GPT-5.4 mini (Non-reasoning): 207.106857</title></circle>
+<polyline points="72.00,364.18 830.00,363.97" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="364.18" r="3.4" fill="#0891b2"><title>2026-12-12 — GPT-5.4 nano (Non-reasoning): 197.818991</title></circle>
+<circle cx="830.00" cy="363.97" r="3.4" fill="#0891b2"><title>2026-12-14 — GPT-5.4 nano (Non-reasoning): 197.912579</title></circle>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Xhigh) · 309.20</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Xhigh) · 309.11</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 mini (Xhigh) · 286.67</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 mini (Xhigh) · 286.58</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
 <circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Low) · 284.56</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Low) · 284.53</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2"/>
 <circle cx="864.50" cy="173.00" r="3.4" fill="#7c3aed"></circle>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Xhigh) · 269.24</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Xhigh) · 269.17</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2"/>
 <circle cx="864.50" cy="204.00" r="3.4" fill="#dc3c64"></circle>
 <text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 mini (Medium) · 253.70</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2"/>
 <circle cx="864.50" cy="235.00" r="3.4" fill="#2563eb"></circle>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Medium) · 248.70</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Medium) · 248.71</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2"/>
 <circle cx="864.50" cy="266.00" r="3.4" fill="#65a30d"></circle>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Non-reasoning) · 243.43</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 (Non-reasoning) · 243.45</text>
 <line x1="852" y1="297" x2="877" y2="297" stroke="#c026d3" stroke-width="2"/>
 <circle cx="864.50" cy="297.00" r="3.4" fill="#c026d3"></circle>
-<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 mini (Non-reasoning) · 207.03</text>
+<text x="886" y="301" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 mini (Non-reasoning) · 207.11</text>
 <line x1="852" y1="328" x2="877" y2="328" stroke="#0891b2" stroke-width="2"/>
 <circle cx="864.50" cy="328.00" r="3.4" fill="#0891b2"></circle>
-<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Non-reasoning) · 197.82</text>
+<text x="886" y="332" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">GPT-5.4 nano (Non-reasoning) · 197.91</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

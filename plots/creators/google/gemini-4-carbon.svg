@@ -18,20 +18,27 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">359.0</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<circle cx="451.00" cy="179.08" r="3.4" fill="#3867d6"><title>2026-12-12 — Gemini 4 Carbon (High): 354.718713</title></circle>
-<circle cx="451.00" cy="195.84" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Gemini 4 Carbon (Medium): 353.994685</title></circle>
-<circle cx="451.00" cy="289.92" r="3.4" fill="#d97706"><title>2026-12-12 — Gemini 4 Carbon (Low): 349.929543</title></circle>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,179.08 830.00,195.24" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="179.08" r="3.4" fill="#3867d6"><title>2026-12-12 — Gemini 4 Carbon (High): 354.718713</title></circle>
+<circle cx="830.00" cy="195.24" r="3.4" fill="#3867d6"><title>2026-12-14 — Gemini 4 Carbon (High): 354.020673</title></circle>
+<polyline points="72.00,195.84 830.00,208.99" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="195.84" r="3.4" fill="#0f9d8a"><title>2026-12-12 — Gemini 4 Carbon (Medium): 353.994685</title></circle>
+<circle cx="830.00" cy="208.99" r="3.4" fill="#0f9d8a"><title>2026-12-14 — Gemini 4 Carbon (Medium): 353.426307</title></circle>
+<polyline points="72.00,289.92 830.00,297.85" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="289.92" r="3.4" fill="#d97706"><title>2026-12-12 — Gemini 4 Carbon (Low): 349.929543</title></circle>
+<circle cx="830.00" cy="297.85" r="3.4" fill="#d97706"><title>2026-12-14 — Gemini 4 Carbon (Low): 349.586777</title></circle>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2"/>
 <circle cx="864.50" cy="80.00" r="3.4" fill="#3867d6"></circle>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (High) · 354.72</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (High) · 354.02</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2"/>
 <circle cx="864.50" cy="111.00" r="3.4" fill="#0f9d8a"></circle>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (Medium) · 353.99</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (Medium) · 353.43</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2"/>
 <circle cx="864.50" cy="142.00" r="3.4" fill="#d97706"></circle>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (Low) · 349.93</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Gemini 4 Carbon (Low) · 349.59</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

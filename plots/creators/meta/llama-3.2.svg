@@ -18,24 +18,33 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">160</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="125.32" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Llama 3.2 Instruct 90B (Vision): 148.767388</title></rect>
-<rect x="447.80" y="203.65" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Llama 3.2 Instruct 11B (Vision): 130.636631</title></rect>
-<rect x="447.80" y="242.60" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Llama 3.2 Instruct 3B: 121.621331</title></rect>
-<rect x="447.80" y="361.22" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Llama 3.2 Instruct 1B: 94.161778</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,128.52 830.00,127.87" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="125.32" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Llama 3.2 Instruct 90B (Vision): 148.767388</title></rect>
+<rect x="826.80" y="124.67" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Llama 3.2 Instruct 90B (Vision): 148.918580</title></rect>
+<polyline points="72.00,206.85 830.00,206.11" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="203.65" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Llama 3.2 Instruct 11B (Vision): 130.636631</title></rect>
+<rect x="826.80" y="202.91" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Llama 3.2 Instruct 11B (Vision): 130.808134</title></rect>
+<polyline points="72.00,245.80 830.00,245.03" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="242.60" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Llama 3.2 Instruct 3B: 121.621331</title></rect>
+<rect x="826.80" y="241.83" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — Llama 3.2 Instruct 3B: 121.798044</title></rect>
+<polyline points="72.00,364.42 830.00,363.50" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="361.22" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Llama 3.2 Instruct 1B: 94.161778</title></rect>
+<rect x="826.80" y="360.30" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Llama 3.2 Instruct 1B: 94.375732</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 90B (Vision) · 148.77</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 90B (Vision) · 148.92</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 11B (Vision) · 130.64</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 11B (Vision) · 130.81</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 3B · 121.62</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 3B · 121.80</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 1B · 94.16</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Llama 3.2 Instruct 1B · 94.38</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

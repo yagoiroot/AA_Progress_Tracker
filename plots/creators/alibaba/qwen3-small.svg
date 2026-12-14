@@ -18,84 +18,123 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">235</text>
 <line x1="72" y1="80" x2="72" y2="645" stroke="#9ba5ad"/>
 <line x1="72" y1="645" x2="830" y2="645" stroke="#9ba5ad"/>
-<text x="451.00" y="672" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="143.60" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Qwen3 VL 32B (Reasoning): 224.949790</title></rect>
-<rect x="447.80" y="214.26" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen3 30B A3B 2507 (Reasoning): 214.319651</title></rect>
-<rect x="447.80" y="220.99" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Qwen3 VL 30B A3B (Reasoning): 213.307679</title></rect>
-<rect x="447.80" y="299.25" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Qwen3 32B (Reasoning): 201.534249</title></rect>
-<rect x="447.80" y="301.49" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Qwen3 Omni 30B A3B (Reasoning): 201.197335</title></rect>
-<rect x="447.80" y="310.51" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Qwen3 VL 32B Instruct: 199.839787</title></rect>
-<rect x="447.80" y="315.17" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Qwen3 30B A3B 2507 Instruct: 199.138779</title></rect>
-<rect x="447.80" y="317.44" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-12 — Qwen3 30B A3B (Reasoning): 198.797644</title></rect>
-<rect x="447.80" y="332.87" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — Qwen3 VL 30B A3B Instruct: 196.476250</title></rect>
-<rect x="447.80" y="342.86" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-12 — Qwen3 14B (Reasoning): 194.973644</title></rect>
-<rect x="447.80" y="391.52" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — Qwen3 8B (Reasoning): 187.652868</title></rect>
-<rect x="447.80" y="405.80" width="6.4" height="6.4" fill="#059669"><title>2026-12-12 — Qwen3 VL 8B (Reasoning): 185.504409</title></rect>
-<rect x="447.80" y="445.96" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — Qwen3 Coder 30B A3B Instruct: 179.462654</title></rect>
-<rect x="447.80" y="448.02" width="6.4" height="6.4" fill="#9333ea"><title>2026-12-12 — Qwen3 Omni 30B A3B Instruct: 179.152796</title></rect>
-<rect x="447.80" y="497.33" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-12 — Qwen3 VL 8B Instruct: 171.733823</title></rect>
-<rect x="447.80" y="500.74" width="6.4" height="6.4" fill="#0284c7"><title>2026-12-12 — Qwen3 14B (Non-reasoning): 171.221213</title></rect>
-<rect x="447.80" y="512.35" width="6.4" height="6.4" fill="#7f1d1d"><title>2026-12-12 — Qwen3 32B (Non-reasoning): 169.474564</title></rect>
-<rect x="447.80" y="529.98" width="6.4" height="6.4" fill="#166534"><title>2026-12-12 — Qwen3 30B A3B (Non-reasoning): 166.822217</title></rect>
-<rect x="447.80" y="565.68" width="6.4" height="6.4" fill="#9f1239"><title>2026-12-12 — Qwen3 8B (Non-reasoning): 161.451688</title></rect>
+<text x="72.00" y="672" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="672" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,146.80 830.00,146.49" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="143.60" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Qwen3 VL 32B (Reasoning): 224.949790</title></rect>
+<rect x="826.80" y="143.29" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Qwen3 VL 32B (Reasoning): 224.997439</title></rect>
+<polyline points="72.00,217.46 830.00,217.36" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="214.26" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen3 30B A3B 2507 (Reasoning): 214.319651</title></rect>
+<rect x="826.80" y="214.16" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Qwen3 30B A3B 2507 (Reasoning): 214.335414</title></rect>
+<polyline points="72.00,224.19 830.00,223.79" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="220.99" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Qwen3 VL 30B A3B (Reasoning): 213.307679</title></rect>
+<rect x="826.80" y="220.59" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — Qwen3 VL 30B A3B (Reasoning): 213.368433</title></rect>
+<polyline points="72.00,302.45 830.00,302.17" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="299.25" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Qwen3 32B (Reasoning): 201.534249</title></rect>
+<rect x="826.80" y="298.97" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Qwen3 32B (Reasoning): 201.576468</title></rect>
+<polyline points="72.00,304.69 830.00,304.20" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="301.49" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Qwen3 Omni 30B A3B (Reasoning): 201.197335</title></rect>
+<rect x="826.80" y="301.00" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — Qwen3 Omni 30B A3B (Reasoning): 201.270939</title></rect>
+<polyline points="72.00,313.71 830.00,313.19" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="310.51" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Qwen3 VL 32B Instruct: 199.839787</title></rect>
+<rect x="826.80" y="309.99" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-14 — Qwen3 VL 32B Instruct: 199.918287</title></rect>
+<polyline points="72.00,318.37 830.00,317.89" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="315.17" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Qwen3 30B A3B 2507 Instruct: 199.138779</title></rect>
+<rect x="826.80" y="314.69" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — Qwen3 30B A3B 2507 Instruct: 199.211098</title></rect>
+<polyline points="72.00,320.64 830.00,320.16" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="317.44" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-12 — Qwen3 30B A3B (Reasoning): 198.797644</title></rect>
+<rect x="826.80" y="316.96" width="6.4" height="6.4" fill="#c026d3"><title>2026-12-14 — Qwen3 30B A3B (Reasoning): 198.870285</title></rect>
+<polyline points="72.00,336.07 830.00,335.52" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="332.87" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — Qwen3 VL 30B A3B Instruct: 196.476250</title></rect>
+<rect x="826.80" y="332.32" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-14 — Qwen3 VL 30B A3B Instruct: 196.559216</title></rect>
+<polyline points="72.00,346.06 830.00,345.67" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="342.86" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-12 — Qwen3 14B (Reasoning): 194.973644</title></rect>
+<rect x="826.80" y="342.47" width="6.4" height="6.4" fill="#ea580c"><title>2026-12-14 — Qwen3 14B (Reasoning): 195.031409</title></rect>
+<polyline points="72.00,394.72 830.00,394.27" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="391.52" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-12 — Qwen3 8B (Reasoning): 187.652868</title></rect>
+<rect x="826.80" y="391.07" width="6.4" height="6.4" fill="#4f46e5"><title>2026-12-14 — Qwen3 8B (Reasoning): 187.721033</title></rect>
+<polyline points="72.00,409.00 830.00,408.37" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="405.80" width="6.4" height="6.4" fill="#059669"><title>2026-12-12 — Qwen3 VL 8B (Reasoning): 185.504409</title></rect>
+<rect x="826.80" y="405.17" width="6.4" height="6.4" fill="#059669"><title>2026-12-14 — Qwen3 VL 8B (Reasoning): 185.599852</title></rect>
+<polyline points="72.00,449.16 830.00,448.51" fill="none" stroke="#ca8a04" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="445.96" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — Qwen3 Coder 30B A3B Instruct: 179.462654</title></rect>
+<rect x="826.80" y="445.31" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-14 — Qwen3 Coder 30B A3B Instruct: 179.560735</title></rect>
+<polyline points="72.00,451.22 830.00,450.53" fill="none" stroke="#9333ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="448.02" width="6.4" height="6.4" fill="#9333ea"><title>2026-12-12 — Qwen3 Omni 30B A3B Instruct: 179.152796</title></rect>
+<rect x="826.80" y="447.33" width="6.4" height="6.4" fill="#9333ea"><title>2026-12-14 — Qwen3 Omni 30B A3B Instruct: 179.256450</title></rect>
+<polyline points="72.00,500.53 830.00,499.76" fill="none" stroke="#e11d48" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="497.33" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-12 — Qwen3 VL 8B Instruct: 171.733823</title></rect>
+<rect x="826.80" y="496.56" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-14 — Qwen3 VL 8B Instruct: 171.849984</title></rect>
+<polyline points="72.00,503.94 830.00,503.22" fill="none" stroke="#0284c7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="500.74" width="6.4" height="6.4" fill="#0284c7"><title>2026-12-12 — Qwen3 14B (Non-reasoning): 171.221213</title></rect>
+<rect x="826.80" y="500.02" width="6.4" height="6.4" fill="#0284c7"><title>2026-12-14 — Qwen3 14B (Non-reasoning): 171.330442</title></rect>
+<polyline points="72.00,515.55 830.00,514.81" fill="none" stroke="#7f1d1d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="512.35" width="6.4" height="6.4" fill="#7f1d1d"><title>2026-12-12 — Qwen3 32B (Non-reasoning): 169.474564</title></rect>
+<rect x="826.80" y="511.61" width="6.4" height="6.4" fill="#7f1d1d"><title>2026-12-14 — Qwen3 32B (Non-reasoning): 169.586562</title></rect>
+<polyline points="72.00,533.18 830.00,532.41" fill="none" stroke="#166534" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="529.98" width="6.4" height="6.4" fill="#166534"><title>2026-12-12 — Qwen3 30B A3B (Non-reasoning): 166.822217</title></rect>
+<rect x="826.80" y="529.21" width="6.4" height="6.4" fill="#166534"><title>2026-12-14 — Qwen3 30B A3B (Non-reasoning): 166.937706</title></rect>
+<polyline points="72.00,568.88 830.00,568.06" fill="none" stroke="#9f1239" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="565.68" width="6.4" height="6.4" fill="#9f1239"><title>2026-12-12 — Qwen3 8B (Non-reasoning): 161.451688</title></rect>
+<rect x="826.80" y="564.86" width="6.4" height="6.4" fill="#9f1239"><title>2026-12-14 — Qwen3 8B (Non-reasoning): 161.574466</title></rect>
 <line x1="830" y1="80" x2="830" y2="645" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80.0" x2="877" y2="80.0" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 32B (Reasoning) · 224.95</text>
+<text x="886" y="84.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 32B (Reasoning) · 225.00</text>
 <line x1="852" y1="110.3157894736842" x2="877" y2="110.3157894736842" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.12" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="114.3157894736842" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B 2507 (Reasoning) · 214.32</text>
+<text x="886" y="114.3157894736842" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B 2507 (Reasoning) · 214.34</text>
 <line x1="852" y1="140.6315789473684" x2="877" y2="140.6315789473684" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="137.43" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="144.6315789473684" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 30B A3B (Reasoning) · 213.31</text>
+<text x="886" y="144.6315789473684" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 30B A3B (Reasoning) · 213.37</text>
 <line x1="852" y1="170.94736842105263" x2="877" y2="170.94736842105263" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="167.75" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="174.94736842105263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 32B (Reasoning) · 201.53</text>
+<text x="886" y="174.94736842105263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 32B (Reasoning) · 201.58</text>
 <line x1="852" y1="201.26315789473682" x2="877" y2="201.26315789473682" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="198.06" width="6.4" height="6.4" fill="#dc3c64"></rect>
-<text x="886" y="205.26315789473682" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Omni 30B A3B (Reasoning) · 201.20</text>
+<text x="886" y="205.26315789473682" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Omni 30B A3B (Reasoning) · 201.27</text>
 <line x1="852" y1="231.57894736842104" x2="877" y2="231.57894736842104" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="228.38" width="6.4" height="6.4" fill="#2563eb"></rect>
-<text x="886" y="235.57894736842104" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 32B Instruct · 199.84</text>
+<text x="886" y="235.57894736842104" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 32B Instruct · 199.92</text>
 <line x1="852" y1="261.89473684210526" x2="877" y2="261.89473684210526" stroke="#65a30d" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="258.69" width="6.4" height="6.4" fill="#65a30d"></rect>
-<text x="886" y="265.89473684210526" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B 2507 Instruct · 199.14</text>
+<text x="886" y="265.89473684210526" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B 2507 Instruct · 199.21</text>
 <line x1="852" y1="292.2105263157895" x2="877" y2="292.2105263157895" stroke="#c026d3" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="289.01" width="6.4" height="6.4" fill="#c026d3"></rect>
-<text x="886" y="296.2105263157895" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B (Reasoning) · 198.80</text>
+<text x="886" y="296.2105263157895" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B (Reasoning) · 198.87</text>
 <line x1="852" y1="322.52631578947364" x2="877" y2="322.52631578947364" stroke="#0891b2" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="319.33" width="6.4" height="6.4" fill="#0891b2"></rect>
-<text x="886" y="326.52631578947364" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 30B A3B Instruct · 196.48</text>
+<text x="886" y="326.52631578947364" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 30B A3B Instruct · 196.56</text>
 <line x1="852" y1="352.84210526315786" x2="877" y2="352.84210526315786" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="349.64" width="6.4" height="6.4" fill="#ea580c"></rect>
-<text x="886" y="356.84210526315786" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 14B (Reasoning) · 194.97</text>
+<text x="886" y="356.84210526315786" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 14B (Reasoning) · 195.03</text>
 <line x1="852" y1="383.1578947368421" x2="877" y2="383.1578947368421" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="379.96" width="6.4" height="6.4" fill="#4f46e5"></rect>
-<text x="886" y="387.1578947368421" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 8B (Reasoning) · 187.65</text>
+<text x="886" y="387.1578947368421" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 8B (Reasoning) · 187.72</text>
 <line x1="852" y1="413.4736842105263" x2="877" y2="413.4736842105263" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="410.27" width="6.4" height="6.4" fill="#059669"></rect>
-<text x="886" y="417.4736842105263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 8B (Reasoning) · 185.50</text>
+<text x="886" y="417.4736842105263" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 8B (Reasoning) · 185.60</text>
 <line x1="852" y1="443.7894736842105" x2="877" y2="443.7894736842105" stroke="#ca8a04" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="440.59" width="6.4" height="6.4" fill="#ca8a04"></rect>
-<text x="886" y="447.7894736842105" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Coder 30B A3B Instruct · 179.46</text>
+<text x="886" y="447.7894736842105" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Coder 30B A3B Instruct · 179.56</text>
 <line x1="852" y1="474.10526315789474" x2="877" y2="474.10526315789474" stroke="#9333ea" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="470.91" width="6.4" height="6.4" fill="#9333ea"></rect>
-<text x="886" y="478.10526315789474" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Omni 30B A3B Instruct · 179.15</text>
+<text x="886" y="478.10526315789474" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 Omni 30B A3B Instruct · 179.26</text>
 <line x1="852" y1="504.4210526315789" x2="877" y2="504.4210526315789" stroke="#e11d48" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="501.22" width="6.4" height="6.4" fill="#e11d48"></rect>
-<text x="886" y="508.4210526315789" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 8B Instruct · 171.73</text>
+<text x="886" y="508.4210526315789" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 VL 8B Instruct · 171.85</text>
 <line x1="852" y1="534.7368421052631" x2="877" y2="534.7368421052631" stroke="#0284c7" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="531.54" width="6.4" height="6.4" fill="#0284c7"></rect>
-<text x="886" y="538.7368421052631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 14B (Non-reasoning) · 171.22</text>
+<text x="886" y="538.7368421052631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 14B (Non-reasoning) · 171.33</text>
 <line x1="852" y1="565.0526315789473" x2="877" y2="565.0526315789473" stroke="#7f1d1d" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="561.85" width="6.4" height="6.4" fill="#7f1d1d"></rect>
-<text x="886" y="569.0526315789473" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 32B (Non-reasoning) · 169.47</text>
+<text x="886" y="569.0526315789473" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 32B (Non-reasoning) · 169.59</text>
 <line x1="852" y1="595.3684210526316" x2="877" y2="595.3684210526316" stroke="#166534" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="592.17" width="6.4" height="6.4" fill="#166534"></rect>
-<text x="886" y="599.3684210526316" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B (Non-reasoning) · 166.82</text>
+<text x="886" y="599.3684210526316" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 30B A3B (Non-reasoning) · 166.94</text>
 <line x1="852" y1="625.6842105263157" x2="877" y2="625.6842105263157" stroke="#9f1239" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="622.48" width="6.4" height="6.4" fill="#9f1239"></rect>
-<text x="886" y="629.6842105263157" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 8B (Non-reasoning) · 161.45</text>
+<text x="886" y="629.6842105263157" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Qwen3 8B (Non-reasoning) · 161.57</text>
 <text x="1228" y="694" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

@@ -18,36 +18,51 @@
 <text x="62" y="84.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">152</text>
 <line x1="72" y1="80" x2="72" y2="404" stroke="#9ba5ad"/>
 <line x1="72" y1="404" x2="830" y2="404" stroke="#9ba5ad"/>
-<text x="451.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<rect x="447.80" y="110.66" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Jamba Reasoning 3B: 146.983662</title></rect>
-<rect x="447.80" y="145.20" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Jamba 1.7 Large: 141.866085</title></rect>
-<rect x="447.80" y="169.11" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Jamba 1.6 Large: 138.324672</title></rect>
-<rect x="447.80" y="241.96" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Jamba 1.5 Large: 127.532358</title></rect>
-<rect x="447.80" y="317.94" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Jamba 1.5 Mini: 116.275984</title></rect>
-<rect x="447.80" y="324.41" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Jamba 1.7 Mini: 115.317479</title></rect>
-<rect x="447.80" y="364.56" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Jamba 1.6 Mini: 109.368809</title></rect>
+<text x="72.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
+<text x="830.00" y="431" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<polyline points="72.00,113.86 830.00,112.89" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="110.66" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Jamba Reasoning 3B: 146.983662</title></rect>
+<rect x="826.80" y="109.69" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Jamba Reasoning 3B: 147.127111</title></rect>
+<polyline points="72.00,148.40 830.00,147.40" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="145.20" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Jamba 1.7 Large: 141.866085</title></rect>
+<rect x="826.80" y="144.20" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Jamba 1.7 Large: 142.015456</title></rect>
+<polyline points="72.00,172.31 830.00,171.27" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="169.11" width="6.4" height="6.4" fill="#d97706"><title>2026-12-12 — Jamba 1.6 Large: 138.324672</title></rect>
+<rect x="826.80" y="168.07" width="6.4" height="6.4" fill="#d97706"><title>2026-12-14 — Jamba 1.6 Large: 138.479011</title></rect>
+<polyline points="72.00,245.16 830.00,244.02" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="241.96" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-12 — Jamba 1.5 Large: 127.532358</title></rect>
+<rect x="826.80" y="240.82" width="6.4" height="6.4" fill="#7c3aed"><title>2026-12-14 — Jamba 1.5 Large: 127.701281</title></rect>
+<polyline points="72.00,321.14 830.00,319.89" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="317.94" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Jamba 1.5 Mini: 116.275984</title></rect>
+<rect x="826.80" y="316.69" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — Jamba 1.5 Mini: 116.460184</title></rect>
+<polyline points="72.00,327.61 830.00,326.36" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="324.41" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-12 — Jamba 1.7 Mini: 115.317479</title></rect>
+<rect x="826.80" y="323.16" width="6.4" height="6.4" fill="#2563eb"><title>2026-12-14 — Jamba 1.7 Mini: 115.502652</title></rect>
+<polyline points="72.00,367.76 830.00,366.46" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="68.80" y="364.56" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Jamba 1.6 Mini: 109.368809</title></rect>
+<rect x="826.80" y="363.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — Jamba 1.6 Mini: 109.562212</title></rect>
 <line x1="830" y1="80" x2="830" y2="404" stroke="#e5e9ed"/>
 <text x="852" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="852" y1="80" x2="877" y2="80" stroke="#3867d6" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="76.80" width="6.4" height="6.4" fill="#3867d6"></rect>
-<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba Reasoning 3B · 146.98</text>
+<text x="886" y="84" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba Reasoning 3B · 147.13</text>
 <line x1="852" y1="111" x2="877" y2="111" stroke="#0f9d8a" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="107.80" width="6.4" height="6.4" fill="#0f9d8a"></rect>
-<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.7 Large · 141.87</text>
+<text x="886" y="115" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.7 Large · 142.02</text>
 <line x1="852" y1="142" x2="877" y2="142" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="138.80" width="6.4" height="6.4" fill="#d97706"></rect>
-<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.6 Large · 138.32</text>
+<text x="886" y="146" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.6 Large · 138.48</text>
 <line x1="852" y1="173" x2="877" y2="173" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="169.80" width="6.4" height="6.4" fill="#7c3aed"></rect>
-<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.5 Large · 127.53</text>
+<text x="886" y="177" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.5 Large · 127.70</text>
 <line x1="852" y1="204" x2="877" y2="204" stroke="#dc3c64" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="200.80" width="6.4" height="6.4" fill="#dc3c64"></rect>
-<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.5 Mini · 116.28</text>
+<text x="886" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.5 Mini · 116.46</text>
 <line x1="852" y1="235" x2="877" y2="235" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="231.80" width="6.4" height="6.4" fill="#2563eb"></rect>
-<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.7 Mini · 115.32</text>
+<text x="886" y="239" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.7 Mini · 115.50</text>
 <line x1="852" y1="266" x2="877" y2="266" stroke="#65a30d" stroke-width="2" stroke-dasharray="6 4"/>
 <rect x="861.30" y="262.80" width="6.4" height="6.4" fill="#65a30d"></rect>
-<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.6 Mini · 109.37</text>
+<text x="886" y="270" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#4c5761">Jamba 1.6 Mini · 109.56</text>
 <text x="1228" y="453" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>
