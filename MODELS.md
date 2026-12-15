@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-14**. The catalog contains **764 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-15**. The catalog contains **764 model variants** across **60 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -4436,9 +4436,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [GPT-5 nano (High)](https://artificialanalysis.ai/models/gpt-5-nano) | 2025-08-07 | Small | Proprietary | 225.72 | [SVG](plots/models/gpt-5-nano.svg) |
 | [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | 2025-08-07 | Small | Proprietary | 221.53 | [SVG](plots/models/gpt-5-nano-medium.svg) |
 | [GPT-5 (ChatGPT)](https://artificialanalysis.ai/models/gpt-5-chatgpt) | 2025-08-07 | Unclassified | Proprietary | 211.07 | [SVG](plots/models/gpt-5-chatgpt.svg) |
-| [GPT-5 mini (Minimal)](https://artificialanalysis.ai/models/gpt-5-mini-minimal) | 2025-08-07 | Medium | Proprietary | 202.27 | [SVG](plots/models/gpt-5-mini-minimal.svg) |
+| [GPT-5 mini (Minimal)](https://artificialanalysis.ai/models/gpt-5-mini-minimal) | 2025-08-07 | Unclassified | Proprietary | 202.27 | [SVG](plots/models/gpt-5-mini-minimal.svg) |
 | [GPT-5 (Minimal)](https://artificialanalysis.ai/models/gpt-5-minimal) | 2025-08-07 | Large | Proprietary | 194.38 | [SVG](plots/models/gpt-5-minimal.svg) |
-| [GPT-5 nano (Minimal)](https://artificialanalysis.ai/models/gpt-5-nano-minimal) | 2025-08-07 | Small | Proprietary | 166.30 | [SVG](plots/models/gpt-5-nano-minimal.svg) |
+| [GPT-5 nano (Minimal)](https://artificialanalysis.ai/models/gpt-5-nano-minimal) | 2025-08-07 | Unclassified | Proprietary | 166.30 | [SVG](plots/models/gpt-5-nano-minimal.svg) |
 
 ##### Individual plots — GPT-5
 
@@ -5119,7 +5119,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [o3](https://artificialanalysis.ai/models/o3) | 2025-04-16 | Large | Proprietary | 257.85 | [SVG](plots/models/o3.svg) |
+| [o3](https://artificialanalysis.ai/models/o3) | 2025-04-16 | Unclassified | Proprietary | 257.85 | [SVG](plots/models/o3.svg) |
 
 ##### Individual plots — o3
 
