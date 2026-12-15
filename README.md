@@ -130,3 +130,10 @@ Artificial Analysis does not expose Progress Index v1 in its free API. This coll
 A long, fully selected chart URL is not required. If Artificial Analysis changes the page or manifest format, the collector exits with an error before modifying the history. It also rejects empty or implausibly small result sets, duplicate model IDs or slugs, missing model metadata, and non-numeric or non-finite scores.
 
 Progress Index is an Artificial Analysis product; see its [methodology](https://artificialanalysis.ai/methodology/progress-index) for how scores are calculated. Use of the source data remains subject to Artificial Analysis's terms and attribution requirements.
+
+## License
+
+The tracker’s code and original compilation and visualization assets are available under the [MIT License](LICENSE).
+
+Artificial Analysis scores and metadata are subject to Artificial Analysis’s terms and attribution requirements.
+
