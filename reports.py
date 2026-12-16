@@ -375,13 +375,13 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
         for group_title, group_path, members in groups:
             members = sorted(members, key=lambda model: (-float(model["progress_index_score"]), str(model["model_slug"])))
             series = [
-                make_series(model, grouped[str(model["model_id"])], PALETTE[index % len(PALETTE)], changes_only=True)
+                make_series(model, grouped[str(model["model_id"])], PALETTE[index % len(PALETTE)], changes_only=False)
                 for index, model in enumerate(members)
             ]
             relative_plot = f"plots/creators/{creator_slug}/{group_path}.svg"
             outputs[relative_plot] = build_line_chart(
                 f"{creator_name} — {group_title}",
-                f"{len(members)} model variants · first observations and subsequent score changes",
+                f"{len(members)} model variants · all recorded snapshots",
                 series,
                 width=1250,
                 height=max(460, 150 + len(members) * 29),
@@ -426,7 +426,7 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
         "",
         "[Back to the main tracker](README.md)",
         "",
-        "Each model has an individual SVG plot. Individual plots include every recorded snapshot. Grouped catalog plots show the first observation and subsequent score changes, omitting repeated unchanged daily values. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.",
+        "Each model has an individual SVG plot. Individual and grouped plots include every recorded snapshot. All plots use Matplotlib with automatic vertical scaling and adaptive date ticks. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.",
         "",
         f"Creators with more than {MAX_CREATOR_MODELS} models are divided by release family. Families with more than {MAX_FAMILY_MODELS} models are divided by size class, with groups larger than {MAX_SIZE_MODELS} split into parts. GPT-5 and GPT-5.x are separate families, as are Qwen3 and Qwen3.x.",
         "",

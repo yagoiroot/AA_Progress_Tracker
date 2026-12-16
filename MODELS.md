@@ -4,7 +4,7 @@ Generated from the repository history through **2026-12-16**. The catalog contai
 
 [Back to the main tracker](README.md)
 
-Each model has an individual SVG plot. Individual plots include every recorded snapshot. Grouped catalog plots show the first observation and subsequent score changes, omitting repeated unchanged daily values. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.
+Each model has an individual SVG plot. Individual and grouped plots include every recorded snapshot. All plots use Matplotlib with automatic vertical scaling and adaptive date ticks. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.
 
 Creators with more than 16 models are divided by release family. Families with more than 16 models are divided by size class, with groups larger than 20 split into parts. GPT-5 and GPT-5.x are separate families, as are Qwen3 and Qwen3.x.
 
@@ -3799,7 +3799,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Medium 3](https://artificialanalysis.ai/models/mistral-medium-3) | 2025-05-07 | Medium | Proprietary | 183.26 | [SVG](plots/models/mistral-medium-3.svg) |
+| [Mistral Medium 3](https://artificialanalysis.ai/models/mistral-medium-3) | 2025-05-07 | Unclassified | Proprietary | 183.26 | [SVG](plots/models/mistral-medium-3.svg) |
 
 ##### Individual plots — Mistral Medium 3
 
