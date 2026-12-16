@@ -110,6 +110,8 @@ def build_line_chart(
             svg.append(marker(legend_x + 12.5, entry_y - 4, color, is_open))
             label_limit = 45 if legend_width >= 480 else 36
             label = f"{shorten(item['label'], label_limit)} · {points[-1][1]:.2f}"
+            if item.get("note"):
+                label += f" ({item['note']})"
             svg.append(f'<text x="{legend_x + 34}" y="{entry_y}" font-family="{font}" font-size="11" fill="#4c5761">{html.escape(label, quote=True)}</text>')
     svg.append(f'<text x="{width - 22}" y="{height - 7}" text-anchor="end" font-family="{font}" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>')
     svg.append('</svg>')

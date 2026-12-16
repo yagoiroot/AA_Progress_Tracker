@@ -40,17 +40,60 @@ class ReportError(Exception):
     pass
 
 
-def load_tracked_slugs(root: Path) -> List[str]:
+def load_tracked_models(root: Path) -> List[Dict[str, str]]:
     path = root / "tracked_models.json"
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         raise ReportError(f"Unable to read {path}: {exc}") from exc
-    if not isinstance(data, list) or not data or not all(isinstance(item, str) and item for item in data):
-        raise ReportError("tracked_models.json must contain a non-empty array of model slugs")
-    if len(set(data)) != len(data):
-        raise ReportError("tracked_models.json contains duplicate model slugs")
-    return data
+    if not isinstance(data, list) or not data:
+        raise ReportError("tracked_models.json must contain a non-empty array")
+    tracked = []
+    identifiers = set()
+    for item in data:
+        if isinstance(item, str):
+            model_id, slug = "", item
+        elif isinstance(item, dict):
+            model_id, slug = item.get("id", ""), item.get("slug", "")
+        else:
+            raise ReportError("Each tracked model must be a slug string or an object with id/slug fields")
+        if not isinstance(model_id, str) or not isinstance(slug, str) or not (model_id or slug):
+            raise ReportError("Each tracked model requires a string id or slug")
+        identifier = model_id or slug
+        if identifier in identifiers:
+            raise ReportError(f"Duplicate tracked model identifier: {identifier}")
+        identifiers.add(identifier)
+        tracked.append({"id": model_id, "slug": slug})
+    return tracked
+
+
+def tracked_history(
+    tracked: Sequence[Dict[str, str]], history: Sequence[Dict[str, object]]
+) -> List[List[Dict[str, object]]]:
+    by_id = {}
+    by_slug = {}
+    for row in history:
+        by_id.setdefault(str(row["model_id"]), []).append(row)
+        by_slug.setdefault(str(row["model_slug"]), []).append(row)
+    resolved = []
+    missing = []
+    resolved_ids = set()
+    for spec in tracked:
+        rows = by_id.get(spec["id"], []) if spec["id"] else []
+        if not rows and spec["slug"]:
+            rows = by_slug.get(spec["slug"], [])
+        if not rows:
+            missing.append(spec["id"] or spec["slug"])
+            continue
+        rows = sorted(rows, key=lambda row: row["observation_date"])
+        model_id = str(rows[-1]["model_id"])
+        if model_id in resolved_ids:
+            raise ReportError(f"Multiple tracked entries resolve to model ID {model_id}")
+        resolved_ids.add(model_id)
+        resolved.append(rows)
+    if missing:
+        raise ReportError("No historical observations for tracked models: " + ", ".join(missing))
+    return resolved
 
 
 def row_open_weights(row: Dict[str, object]) -> Optional[bool]:
@@ -74,10 +117,10 @@ def markdown_text(value: object) -> str:
     return str(value or "—").replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
 
 
-def history_by_model(history: Sequence[Dict[str, object]]) -> Dict[str, List[Dict[str, object]]]:
+def history_by_model_id(history: Sequence[Dict[str, object]]) -> Dict[str, List[Dict[str, object]]]:
     grouped = {}
     for row in history:
-        grouped.setdefault(str(row["model_slug"]), []).append(row)
+        grouped.setdefault(str(row["model_id"]), []).append(row)
     for rows in grouped.values():
         rows.sort(key=lambda row: row["observation_date"])
     return grouped
@@ -111,21 +154,21 @@ def make_series(
 
 
 def build_headline_chart(
-    history: Sequence[Dict[str, object]], tracked_slugs: Sequence[str]
+    history: Sequence[Dict[str, object]], tracked: Sequence[Dict[str, str]]
 ) -> str:
-    grouped = history_by_model(history)
-    missing = [slug for slug in tracked_slugs if slug not in grouped]
-    if missing:
-        raise ReportError("Tracked models missing from history: " + ", ".join(missing))
+    resolved = tracked_history(tracked, history)
+    latest_observation = max(str(row["observation_date"]) for row in history)
     series = []
-    for index, slug in enumerate(tracked_slugs):
-        rows = grouped[slug]
-        series.append(make_series(rows[-1], rows, PALETTE[index % len(PALETTE)], changes_only=False))
+    for index, rows in enumerate(resolved):
+        item = make_series(rows[-1], rows, PALETTE[index % len(PALETTE)], changes_only=False)
+        if rows[-1]["observation_date"] != latest_observation:
+            item["note"] = f"last observed {rows[-1]['observation_date']}"
+        series.append(item)
     series.sort(key=lambda item: -item["points"][-1][1])
     observation_count = len({row["observation_date"] for row in history})
     return build_line_chart(
         "Selected models — Progress Index history",
-        f"{len(tracked_slugs)} fixed model variants · {observation_count} daily observation{'s' if observation_count != 1 else ''} · full daily history",
+        f"{len(tracked)} fixed model variants · {observation_count} daily observation{'s' if observation_count != 1 else ''} · full daily history",
         series,
         width=1500,
         height=680,
@@ -240,21 +283,43 @@ def weights_label(model: Dict[str, object]) -> str:
     return "Unknown weights"
 
 
+def individual_plot_paths(
+    grouped: Dict[str, List[Dict[str, object]]]
+) -> Dict[str, str]:
+    ordered_ids = sorted(
+        grouped,
+        key=lambda model_id: (grouped[model_id][0]["observation_date"], model_id),
+    )
+    paths = {}
+    owners = {}
+    for model_id in ordered_ids:
+        base = safe_slug(grouped[model_id][0]["model_slug"])
+        candidate = base
+        if candidate in owners:
+            candidate = f"{base}-{model_id[:8]}"
+        if candidate in owners:
+            candidate = f"{base}-{model_id}"
+        owners[candidate] = model_id
+        paths[model_id] = f"plots/models/{candidate}.svg"
+    return paths
+
+
 def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str]:
-    grouped = history_by_model(history)
-    latest_by_slug = {slug: rows[-1] for slug, rows in grouped.items()}
+    grouped = history_by_model_id(history)
+    latest_by_id = {model_id: rows[-1] for model_id, rows in grouped.items()}
+    plot_paths = individual_plot_paths(grouped)
     outputs = {}
-    for slug in sorted(latest_by_slug):
-        latest = latest_by_slug[slug]
-        points = model_points(grouped[slug], changes_only=True)
+    for model_id in sorted(latest_by_id, key=lambda value: latest_by_id[value]["model_slug"]):
+        latest = latest_by_id[model_id]
+        points = model_points(grouped[model_id], changes_only=True)
         size_class = str(latest.get("size_class") or "").title() or "Unclassified"
         subtitle = (
             f"{latest.get('creator_name') or 'Unknown creator'} · Released {latest.get('release_date') or 'unknown'} · "
             f"{size_class} · {weights_label(latest)} · Latest {points[-1][1]:.2f} · "
             "first observation and subsequent score changes"
         )
-        series = [make_series(latest, grouped[slug], PALETTE[0], changes_only=True)]
-        outputs[f"plots/models/{safe_slug(slug)}.svg"] = build_line_chart(
+        series = [make_series(latest, grouped[model_id], PALETTE[0], changes_only=True)]
+        outputs[plot_paths[model_id]] = build_line_chart(
             str(latest["model_name"]),
             subtitle,
             series,
@@ -263,7 +328,7 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
             show_legend=False,
         )
     creators = {}
-    for model in latest_by_slug.values():
+    for model in latest_by_id.values():
         creator_slug = safe_slug(model.get("creator_slug") or model.get("creator_name"))
         creators.setdefault(creator_slug, []).append(model)
     creator_sections = []
@@ -287,7 +352,7 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
         for group_title, group_path, members in groups:
             members = sorted(members, key=lambda model: (-float(model["progress_index_score"]), str(model["model_slug"])))
             series = [
-                make_series(model, grouped[str(model["model_slug"])], PALETTE[index % len(PALETTE)], changes_only=True)
+                make_series(model, grouped[str(model["model_id"])], PALETTE[index % len(PALETTE)], changes_only=True)
                 for index, model in enumerate(members)
             ]
             relative_plot = f"plots/creators/{creator_slug}/{group_path}.svg"
@@ -310,23 +375,21 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
                 ]
             )
             for model in members:
-                slug = str(model["model_slug"])
                 model_name = markdown_text(model["model_name"])
                 section.append(
                     f"| [{model_name}]({model['model_url']}) | {markdown_text(model.get('release_date'))} | "
                     f"{markdown_text(str(model.get('size_class') or '').title() or 'Unclassified')} | "
                     f"{weights_label(model)} | {float(model['progress_index_score']):.2f} | "
-                    f"[SVG](plots/models/{safe_slug(slug)}.svg) |"
+                    f"[SVG]({plot_paths[str(model['model_id'])]}) |"
                 )
             section.extend(["", f"##### Individual plots — {markdown_text(group_title)}", ""])
             for model in sorted(members, key=lambda item: str(item["model_name"]).lower()):
-                slug = str(model["model_slug"])
                 model_name = markdown_text(model["model_name"])
                 section.extend(
                     [
                         f"###### {model_name}",
                         "",
-                        f"![{model_name} Progress Index history](plots/models/{safe_slug(slug)}.svg)",
+                        f"![{model_name} Progress Index history]({plot_paths[str(model['model_id'])]})",
                         "",
                     ]
                 )
@@ -336,7 +399,7 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
     lines = [
         "# Artificial Analysis Progress Index Model Catalog",
         "",
-        f"Generated from the repository history through **{latest_observation}**. The catalog contains **{len(latest_by_slug)} model variants** across **{len(creators)} creators**.",
+        f"Generated from the repository history through **{latest_observation}**. The catalog contains **{len(latest_by_id)} model variants** across **{len(creators)} creators**.",
         "",
         "[Back to the main tracker](README.md)",
         "",

@@ -4,34 +4,34 @@ A daily, independently maintained log of [Artificial Analysis Progress Index v1]
 
 ![Selected model Progress Index histories](assets/progress_index.svg)
 
-The headline plot tracks the fixed set of 15 model variants listed in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart.
+The headline plot tracks the fixed set of 15 model variants listed by stable Artificial Analysis model ID in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart. If a tracked model temporarily has no current score, its historical series remains and its last observation is labeled.
 
 The **[full model catalog](MODELS.md)** contains individual plots for every scored model variant, plus grouped plots by creator, release family, and size class.
 
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-15T11:31:30Z** · **764** scored model variants · **15** headline models · Index **v1**
+Collected **2026-12-16T14:35:42Z** · **764** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 
-| Model | Creator | Size | Weights | Released | Score |
-| --- | --- | --- | --- | --- | ---: |
-| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | Large | Proprietary | 2026-11-09 | 366.25 |
-| [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | Large | Open weights | 2026-10-23 | 337.15 |
-| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | Meta | Small | Proprietary | 2026-12-08 | 332.47 |
-| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | Medium | Proprietary | 2026-10-07 | 326.31 |
-| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | DeepSeek | Large | Open weights | 2026-09-10 | 318.05 |
-| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | Medium | Open weights | 2026-11-23 | 307.64 |
-| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | Small | Open weights | 2026-12-04 | 304.96 |
-| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | Nanbeige | Tiny | Open weights | 2026-12-10 | 281.06 |
-| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | Google | Large | Proprietary | 2025-06-05 | 245.02 |
-| [o1](https://artificialanalysis.ai/models/o1) | OpenAI | Large | Proprietary | 2024-12-05 | 227.89 |
-| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | OpenAI | Small | Proprietary | 2025-08-07 | 221.53 |
-| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | DeepSeek | Large | Open weights | 2025-01-20 | 209.02 |
-| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | Anthropic | Large | Proprietary | 2024-10-22 | 170.20 |
-| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | OpenAI | Unclassified | Proprietary | 2023-03-14 | 141.69 |
-| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | Google | Tiny | Open weights | 2025-03-12 | 133.27 |
+| Model | Creator | Size | Weights | Released | Score | Status |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | Large | Proprietary | 2026-11-09 | 366.25 | Current |
+| [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | Large | Open weights | 2026-10-23 | 337.15 | Current |
+| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | Meta | Small | Proprietary | 2026-12-08 | 332.47 | Current |
+| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | Medium | Proprietary | 2026-10-07 | 326.31 | Current |
+| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | DeepSeek | Large | Open weights | 2026-09-10 | 318.05 | Current |
+| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | Medium | Open weights | 2026-11-23 | 307.64 | Current |
+| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | Small | Open weights | 2026-12-04 | 304.96 | Current |
+| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | Nanbeige | Tiny | Open weights | 2026-12-10 | 281.06 | Current |
+| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | Google | Large | Proprietary | 2025-06-05 | 245.02 | Current |
+| [o1](https://artificialanalysis.ai/models/o1) | OpenAI | Large | Proprietary | 2024-12-05 | 227.89 | Current |
+| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | OpenAI | Small | Proprietary | 2025-08-07 | 221.53 | Current |
+| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | DeepSeek | Large | Open weights | 2025-01-20 | 209.02 | Current |
+| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | Anthropic | Large | Proprietary | 2024-10-22 | 170.20 | Current |
+| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | OpenAI | Unclassified | Proprietary | 2023-03-14 | 141.69 | Current |
+| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | Google | Tiny | Open weights | 2025-03-12 | 133.27 | Current |
 
 #### Overall top 20
 
@@ -125,9 +125,26 @@ python scrape.py --dry-run
 
 ## Data source and failure behavior
 
-Artificial Analysis does not expose Progress Index v1 in its free API. This collector reads the public Next.js page data for [this model page](https://artificialanalysis.ai/models/nanbeige4-1-3b), locates its public compressed data manifests, and decodes the manifest containing the model catalog. It uses the same AES-GCM key and initialization-vector derivation supplied to the page's own browser client.
+Artificial Analysis does not expose Progress Index v1 in its free API. The collector reads public Next.js page data and decodes the compressed model-catalog manifest using the AES-GCM key and initialization-vector derivation supplied to the browser client. A long, fully selected chart URL is not required.
 
-A long, fully selected chart URL is not required. If Artificial Analysis changes the page or manifest format, the collector exits with an error before modifying the history. It also rejects empty or implausibly small result sets, duplicate model IDs or slugs, missing model metadata, and non-numeric or non-finite scores.
+The collector tries these source pages in order and uses the first complete, valid catalog:
+
+1. [Nanbeige4.1-3B](https://artificialanalysis.ai/models/nanbeige4-1-3b)
+2. [GPT-4](https://artificialanalysis.ai/models/gpt-4)
+3. [Llama 3.1 Instruct 405B](https://artificialanalysis.ai/models/llama-3-1-instruct-405b)
+4. [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro)
+
+The selected source page and manifest are recorded in `data/latest.json`. Any failed sources attempted before a fallback succeeds are recorded under `source_failures` in that file and printed in the workflow log.
+
+Headline and catalog histories resolve models by stable Artificial Analysis model ID. Slug renames therefore preserve one continuous history. If two different IDs reuse a plot slug, the newer plot receives a unique ID suffix. If a tracked model has no score in the latest snapshot but exists in history, the update continues and labels its last observation instead of discarding the whole daily run. Obsolete SVGs left by renamed creator or family groups are pruned after report validation.
+
+The collector rejects empty or implausibly small result sets, duplicate model IDs or slugs, missing model metadata, and non-numeric or non-finite scores. It also refuses a catalog shrink of more than 25% from the latest snapshot. After confirming that a large reduction is a legitimate upstream change, the explicit override is:
+
+```bash
+python scrape.py --allow-catalog-shrink
+```
+
+Validation and report generation finish before any output files are written. Source failures, incomplete catalogs, or invalid configuration therefore leave the previous history untouched.
 
 Progress Index is an Artificial Analysis product; see its [methodology](https://artificialanalysis.ai/methodology/progress-index) for how scores are calculated. Use of the source data remains subject to Artificial Analysis's terms and attribution requirements.
 

@@ -2,10 +2,10 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-15",
-  "observed_at_utc": "2026-12-15T11:31:30Z",
+  "observation_date": "2026-12-16",
+  "observed_at_utc": "2026-12-16T14:35:42Z",
   "index_version": "v1",
-  "catalog_model_count": 800,
+  "catalog_model_count": 801,
   "model_count": 764,
   "models": [
     {
@@ -1335,7 +1335,7 @@
       "size_class": "large",
       "is_open_weights": true,
       "progress_index_score": 321.113027759474,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017"
     },
     {
@@ -1564,7 +1564,7 @@
     },
     {
       "model_id": "dbe7c625-3100-4463-b479-a228c41f75dd",
-      "model_slug": "deepseek-v4-1-flash",
+      "model_slug": "deepseek-v4-1-flash-0910",
       "model_name": "DeepSeek V4.1 Flash (Max)",
       "creator_id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "creator_slug": "deepseek",
@@ -1574,7 +1574,7 @@
       "is_open_weights": true,
       "progress_index_score": 318.046183900481,
       "deprecated": true,
-      "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+      "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910"
     },
     {
       "model_id": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
@@ -1671,7 +1671,7 @@
       "size_class": "large",
       "is_open_weights": true,
       "progress_index_score": 316.965408429205,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high"
     },
     {
@@ -3519,7 +3519,7 @@
       "size_class": "large",
       "is_open_weights": true,
       "progress_index_score": 276.481138984477,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning"
     },
     {
@@ -10704,5 +10704,6 @@
       "deprecated": false,
       "model_url": "https://artificialanalysis.ai/models/gemma-3-270m"
     }
-  ]
+  ],
+  "source_failures": []
 }

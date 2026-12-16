@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-15**. The catalog contains **764 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-16**. The catalog contains **764 model variants** across **60 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -1997,7 +1997,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [DeepSeek V4.1 Flash 1017 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017) | 2026-10-17 | Large | Open weights | 321.11 | [SVG](plots/models/deepseek-v4-1-flash-1017.svg) |
-| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | 2026-09-10 | Large | Open weights | 318.05 | [SVG](plots/models/deepseek-v4-1-flash.svg) |
+| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | 2026-09-10 | Large | Open weights | 318.05 | [SVG](plots/models/deepseek-v4-1-flash.svg) |
 | [DeepSeek V4.1 Flash 1017 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high) | 2026-10-17 | Large | Open weights | 316.97 | [SVG](plots/models/deepseek-v4-1-flash-1017-high.svg) |
 | [DeepSeek V4.1 Flash 1017 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning) | 2026-10-17 | Large | Open weights | 276.48 | [SVG](plots/models/deepseek-v4-1-flash-1017-non-reasoning.svg) |
 | [DeepSeek V4.1 Flash (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning) | 2026-09-10 | Large | Open weights | 272.50 | [SVG](plots/models/deepseek-v4-1-flash-non-reasoning.svg) |

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="680" viewBox="0 0 1500 680" role="img" aria-labelledby="title description">
 <title id="title">Selected models — Progress Index history</title>
-<desc id="description">15 fixed model variants · 4 daily observations · full daily history</desc>
+<desc id="description">15 fixed model variants · 5 daily observations · full daily history</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">Selected models — Progress Index history</text>
-<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">15 fixed model variants · 4 daily observations · full daily history</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">15 fixed model variants · 5 daily observations · full daily history</text>
 <line x1="72" y1="624.00" x2="990" y2="624.00" stroke="#e5e9ed"/>
 <text x="62" y="628.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">100</text>
 <line x1="72" y1="515.20" x2="990" y2="515.20" stroke="#e5e9ed"/>
@@ -19,84 +19,100 @@
 <line x1="72" y1="80" x2="72" y2="624" stroke="#9ba5ad"/>
 <line x1="72" y1="624" x2="990" y2="624" stroke="#9ba5ad"/>
 <text x="72.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<text x="378.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-13</text>
-<text x="684.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
-<text x="990.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-15</text>
-<polyline points="72.00,138.99 378.00,138.99 684.00,141.20 990.00,141.20" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="301.50" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-13</text>
+<text x="531.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<text x="760.50" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-15</text>
+<text x="990.00" y="651" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-16</text>
+<polyline points="72.00,138.99 301.50,138.99 531.00,141.20 760.50,141.20 990.00,141.20" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-12 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
-<circle cx="378.00" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-13 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
-<circle cx="684.00" cy="141.20" r="3.4" fill="#2563eb"><title>2026-12-14 — Claude Fable 5.2 (Max, Default Fallback): 366.252078</title></circle>
-<circle cx="990.00" cy="141.20" r="3.4" fill="#2563eb"><title>2026-12-15 — Claude Fable 5.2 (Max, Default Fallback): 366.252078</title></circle>
-<polyline points="72.00,193.46 378.00,193.46 684.00,193.97 990.00,193.97" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="301.50" cy="138.99" r="3.4" fill="#2563eb"><title>2026-12-13 — Claude Fable 5.2 (Max, Default Fallback): 367.466581</title></circle>
+<circle cx="531.00" cy="141.20" r="3.4" fill="#2563eb"><title>2026-12-14 — Claude Fable 5.2 (Max, Default Fallback): 366.252078</title></circle>
+<circle cx="760.50" cy="141.20" r="3.4" fill="#2563eb"><title>2026-12-15 — Claude Fable 5.2 (Max, Default Fallback): 366.252078</title></circle>
+<circle cx="990.00" cy="141.20" r="3.4" fill="#2563eb"><title>2026-12-16 — Claude Fable 5.2 (Max, Default Fallback): 366.252078</title></circle>
+<polyline points="72.00,193.46 301.50,193.46 531.00,193.97 760.50,193.97 990.00,193.97" fill="none" stroke="#65a30d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-12 — Kimi K3.1 Pro: 337.432662</title></rect>
-<rect x="374.80" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-13 — Kimi K3.1 Pro: 337.432662</title></rect>
-<rect x="680.80" y="190.77" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — Kimi K3.1 Pro: 337.150158</title></rect>
-<rect x="986.80" y="190.77" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-15 — Kimi K3.1 Pro: 337.150158</title></rect>
-<polyline points="72.00,201.67 378.00,201.67 684.00,202.46 990.00,202.46" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="298.30" y="190.26" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-13 — Kimi K3.1 Pro: 337.432662</title></rect>
+<rect x="527.80" y="190.77" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-14 — Kimi K3.1 Pro: 337.150158</title></rect>
+<rect x="757.30" y="190.77" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-15 — Kimi K3.1 Pro: 337.150158</title></rect>
+<rect x="986.80" y="190.77" width="6.4" height="6.4" fill="#65a30d"><title>2026-12-16 — Kimi K3.1 Pro: 337.150158</title></rect>
+<polyline points="72.00,201.67 301.50,201.67 531.00,202.46 760.50,202.46 990.00,202.46" fill="none" stroke="#d97706" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-12 — Muse Ember 1.1 (Max): 332.900547</title></circle>
-<circle cx="378.00" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-13 — Muse Ember 1.1 (Max): 332.900547</title></circle>
-<circle cx="684.00" cy="202.46" r="3.4" fill="#d97706"><title>2026-12-14 — Muse Ember 1.1 (Max): 332.468029</title></circle>
-<circle cx="990.00" cy="202.46" r="3.4" fill="#d97706"><title>2026-12-15 — Muse Ember 1.1 (Max): 332.468029</title></circle>
-<polyline points="72.00,213.62 378.00,213.62 684.00,213.63 990.00,213.63" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="301.50" cy="201.67" r="3.4" fill="#d97706"><title>2026-12-13 — Muse Ember 1.1 (Max): 332.900547</title></circle>
+<circle cx="531.00" cy="202.46" r="3.4" fill="#d97706"><title>2026-12-14 — Muse Ember 1.1 (Max): 332.468029</title></circle>
+<circle cx="760.50" cy="202.46" r="3.4" fill="#d97706"><title>2026-12-15 — Muse Ember 1.1 (Max): 332.468029</title></circle>
+<circle cx="990.00" cy="202.46" r="3.4" fill="#d97706"><title>2026-12-16 — Muse Ember 1.1 (Max): 332.468029</title></circle>
+<polyline points="72.00,213.62 301.50,213.62 531.00,213.63 760.50,213.63 990.00,213.63" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-12 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
-<circle cx="378.00" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-13 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
-<circle cx="684.00" cy="213.63" r="3.4" fill="#7c3aed"><title>2026-12-14 — Claude Haiku 5.5 (Max): 326.306156</title></circle>
-<circle cx="990.00" cy="213.63" r="3.4" fill="#7c3aed"><title>2026-12-15 — Claude Haiku 5.5 (Max): 326.306156</title></circle>
-<polyline points="72.00,228.03 378.00,228.03 684.00,228.61 990.00,228.61" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="301.50" cy="213.62" r="3.4" fill="#7c3aed"><title>2026-12-13 — Claude Haiku 5.5 (Max): 326.314791</title></circle>
+<circle cx="531.00" cy="213.63" r="3.4" fill="#7c3aed"><title>2026-12-14 — Claude Haiku 5.5 (Max): 326.306156</title></circle>
+<circle cx="760.50" cy="213.63" r="3.4" fill="#7c3aed"><title>2026-12-15 — Claude Haiku 5.5 (Max): 326.306156</title></circle>
+<circle cx="990.00" cy="213.63" r="3.4" fill="#7c3aed"><title>2026-12-16 — Claude Haiku 5.5 (Max): 326.306156</title></circle>
+<polyline points="72.00,228.03 301.50,228.03 531.00,228.61 760.50,228.61 990.00,228.61" fill="none" stroke="#0891b2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-12 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
-<rect x="374.80" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-13 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
-<rect x="680.80" y="225.41" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-14 — DeepSeek V4.1 Flash (Max): 318.046184</title></rect>
-<rect x="986.80" y="225.41" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-15 — DeepSeek V4.1 Flash (Max): 318.046184</title></rect>
-<polyline points="72.00,247.43 378.00,247.43 684.00,247.49 990.00,247.49" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="298.30" y="224.83" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-13 — DeepSeek V4.1 Flash (Max): 318.366748</title></rect>
+<rect x="527.80" y="225.41" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-14 — DeepSeek V4.1 Flash (Max): 318.046184</title></rect>
+<rect x="757.30" y="225.41" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-15 — DeepSeek V4.1 Flash (Max): 318.046184</title></rect>
+<rect x="986.80" y="225.41" width="6.4" height="6.4" fill="#0891b2"><title>2026-12-16 — DeepSeek V4.1 Flash (Max): 318.046184</title></rect>
+<polyline points="72.00,247.43 301.50,247.43 531.00,247.49 760.50,247.49 990.00,247.49" fill="none" stroke="#dc3c64" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-12 — Ling-3.2-air: 307.669766</title></rect>
-<rect x="374.80" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-13 — Ling-3.2-air: 307.669766</title></rect>
-<rect x="680.80" y="244.29" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — Ling-3.2-air: 307.635064</title></rect>
-<rect x="986.80" y="244.29" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-15 — Ling-3.2-air: 307.635064</title></rect>
-<polyline points="72.00,252.15 378.00,252.15 684.00,252.34 990.00,252.34" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="298.30" y="244.23" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-13 — Ling-3.2-air: 307.669766</title></rect>
+<rect x="527.80" y="244.29" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-14 — Ling-3.2-air: 307.635064</title></rect>
+<rect x="757.30" y="244.29" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-15 — Ling-3.2-air: 307.635064</title></rect>
+<rect x="986.80" y="244.29" width="6.4" height="6.4" fill="#dc3c64"><title>2026-12-16 — Ling-3.2-air: 307.635064</title></rect>
+<polyline points="72.00,252.15 301.50,252.15 531.00,252.34 760.50,252.34 990.00,252.34" fill="none" stroke="#0f9d8a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-12 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
-<rect x="374.80" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-13 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
-<rect x="680.80" y="249.14" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Qwen4 35B A3B (Xhigh): 304.958840</title></rect>
-<rect x="986.80" y="249.14" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-15 — Qwen4 35B A3B (Xhigh): 304.958840</title></rect>
-<polyline points="72.00,295.05 378.00,295.05 684.00,295.68 990.00,295.68" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<rect x="298.30" y="248.95" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-13 — Qwen4 35B A3B (Xhigh): 305.063731</title></rect>
+<rect x="527.80" y="249.14" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-14 — Qwen4 35B A3B (Xhigh): 304.958840</title></rect>
+<rect x="757.30" y="249.14" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-15 — Qwen4 35B A3B (Xhigh): 304.958840</title></rect>
+<rect x="986.80" y="249.14" width="6.4" height="6.4" fill="#0f9d8a"><title>2026-12-16 — Qwen4 35B A3B (Xhigh): 304.958840</title></rect>
+<polyline points="72.00,295.05 301.50,295.05 531.00,295.68 760.50,295.68 990.00,295.68" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — Nanbeige4.3-3B: 281.406533</title></rect>
-<rect x="374.80" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-13 — Nanbeige4.3-3B: 281.406533</title></rect>
-<rect x="680.80" y="292.48" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Nanbeige4.3-3B: 281.059401</title></rect>
-<rect x="986.80" y="292.48" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-15 — Nanbeige4.3-3B: 281.059401</title></rect>
-<polyline points="72.00,360.92 378.00,360.92 684.00,361.02 990.00,361.02" fill="none" stroke="#9333ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="298.30" y="291.85" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-13 — Nanbeige4.3-3B: 281.406533</title></rect>
+<rect x="527.80" y="292.48" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — Nanbeige4.3-3B: 281.059401</title></rect>
+<rect x="757.30" y="292.48" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-15 — Nanbeige4.3-3B: 281.059401</title></rect>
+<rect x="986.80" y="292.48" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-16 — Nanbeige4.3-3B: 281.059401</title></rect>
+<polyline points="72.00,360.92 301.50,360.92 531.00,361.02 760.50,361.02 990.00,361.02" fill="none" stroke="#9333ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-12 — Gemini 2.5 Pro: 245.078798</title></circle>
-<circle cx="378.00" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-13 — Gemini 2.5 Pro: 245.078798</title></circle>
-<circle cx="684.00" cy="361.02" r="3.4" fill="#9333ea"><title>2026-12-14 — Gemini 2.5 Pro: 245.023759</title></circle>
-<circle cx="990.00" cy="361.02" r="3.4" fill="#9333ea"><title>2026-12-15 — Gemini 2.5 Pro: 245.023759</title></circle>
-<polyline points="72.00,392.17 378.00,392.17 684.00,392.10 990.00,392.10" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="301.50" cy="360.92" r="3.4" fill="#9333ea"><title>2026-12-13 — Gemini 2.5 Pro: 245.078798</title></circle>
+<circle cx="531.00" cy="361.02" r="3.4" fill="#9333ea"><title>2026-12-14 — Gemini 2.5 Pro: 245.023759</title></circle>
+<circle cx="760.50" cy="361.02" r="3.4" fill="#9333ea"><title>2026-12-15 — Gemini 2.5 Pro: 245.023759</title></circle>
+<circle cx="990.00" cy="361.02" r="3.4" fill="#9333ea"><title>2026-12-16 — Gemini 2.5 Pro: 245.023759</title></circle>
+<polyline points="72.00,392.17 301.50,392.17 531.00,392.10 760.50,392.10 990.00,392.10" fill="none" stroke="#059669" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="392.17" r="3.4" fill="#059669"><title>2026-12-12 — o1: 227.849753</title></circle>
-<circle cx="378.00" cy="392.17" r="3.4" fill="#059669"><title>2026-12-13 — o1: 227.849753</title></circle>
-<circle cx="684.00" cy="392.10" r="3.4" fill="#059669"><title>2026-12-14 — o1: 227.886151</title></circle>
-<circle cx="990.00" cy="392.10" r="3.4" fill="#059669"><title>2026-12-15 — o1: 227.886151</title></circle>
-<polyline points="72.00,403.71 378.00,403.71 684.00,403.62 990.00,403.62" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="301.50" cy="392.17" r="3.4" fill="#059669"><title>2026-12-13 — o1: 227.849753</title></circle>
+<circle cx="531.00" cy="392.10" r="3.4" fill="#059669"><title>2026-12-14 — o1: 227.886151</title></circle>
+<circle cx="760.50" cy="392.10" r="3.4" fill="#059669"><title>2026-12-15 — o1: 227.886151</title></circle>
+<circle cx="990.00" cy="392.10" r="3.4" fill="#059669"><title>2026-12-16 — o1: 227.886151</title></circle>
+<polyline points="72.00,403.71 301.50,403.71 531.00,403.62 760.50,403.62 990.00,403.62" fill="none" stroke="#c026d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-12 — GPT-5 nano (Medium): 221.481539</title></circle>
-<circle cx="378.00" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-13 — GPT-5 nano (Medium): 221.481539</title></circle>
-<circle cx="684.00" cy="403.62" r="3.4" fill="#c026d3"><title>2026-12-14 — GPT-5 nano (Medium): 221.533731</title></circle>
-<circle cx="990.00" cy="403.62" r="3.4" fill="#c026d3"><title>2026-12-15 — GPT-5 nano (Medium): 221.533731</title></circle>
-<polyline points="72.00,426.37 378.00,426.37 684.00,426.31 990.00,426.31" fill="none" stroke="#ca8a04" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="301.50" cy="403.71" r="3.4" fill="#c026d3"><title>2026-12-13 — GPT-5 nano (Medium): 221.481539</title></circle>
+<circle cx="531.00" cy="403.62" r="3.4" fill="#c026d3"><title>2026-12-14 — GPT-5 nano (Medium): 221.533731</title></circle>
+<circle cx="760.50" cy="403.62" r="3.4" fill="#c026d3"><title>2026-12-15 — GPT-5 nano (Medium): 221.533731</title></circle>
+<circle cx="990.00" cy="403.62" r="3.4" fill="#c026d3"><title>2026-12-16 — GPT-5 nano (Medium): 221.533731</title></circle>
+<polyline points="72.00,426.37 301.50,426.37 531.00,426.31 760.50,426.31 990.00,426.31" fill="none" stroke="#ca8a04" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-12 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
-<rect x="374.80" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-13 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
-<rect x="680.80" y="423.11" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-14 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
-<rect x="986.80" y="423.11" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-15 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
-<polyline points="72.00,496.90 378.00,496.90 684.00,496.70 990.00,496.70" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="298.30" y="423.17" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-13 — DeepSeek R1 (Jan &#x27;25): 208.986882</title></rect>
+<rect x="527.80" y="423.11" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-14 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
+<rect x="757.30" y="423.11" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-15 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
+<rect x="986.80" y="423.11" width="6.4" height="6.4" fill="#ca8a04"><title>2026-12-16 — DeepSeek R1 (Jan &#x27;25): 209.020608</title></rect>
+<polyline points="72.00,496.90 301.50,496.90 531.00,496.70 760.50,496.70 990.00,496.70" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-12 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
-<circle cx="378.00" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-13 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
-<circle cx="684.00" cy="496.70" r="3.4" fill="#4f46e5"><title>2026-12-14 — Claude 3.5 Sonnet (Oct &#x27;24): 170.201334</title></circle>
-<circle cx="990.00" cy="496.70" r="3.4" fill="#4f46e5"><title>2026-12-15 — Claude 3.5 Sonnet (Oct &#x27;24): 170.201334</title></circle>
-<polyline points="72.00,548.68 378.00,548.68 684.00,548.41 990.00,548.41" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="301.50" cy="496.90" r="3.4" fill="#4f46e5"><title>2026-12-13 — Claude 3.5 Sonnet (Oct &#x27;24): 170.090699</title></circle>
+<circle cx="531.00" cy="496.70" r="3.4" fill="#4f46e5"><title>2026-12-14 — Claude 3.5 Sonnet (Oct &#x27;24): 170.201334</title></circle>
+<circle cx="760.50" cy="496.70" r="3.4" fill="#4f46e5"><title>2026-12-15 — Claude 3.5 Sonnet (Oct &#x27;24): 170.201334</title></circle>
+<circle cx="990.00" cy="496.70" r="3.4" fill="#4f46e5"><title>2026-12-16 — Claude 3.5 Sonnet (Oct &#x27;24): 170.201334</title></circle>
+<polyline points="72.00,548.68 301.50,548.68 531.00,548.41 760.50,548.41 990.00,548.41" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-12 — GPT-4: 141.536144</title></circle>
-<circle cx="378.00" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-13 — GPT-4: 141.536144</title></circle>
-<circle cx="684.00" cy="548.41" r="3.4" fill="#ea580c"><title>2026-12-14 — GPT-4: 141.686939</title></circle>
-<circle cx="990.00" cy="548.41" r="3.4" fill="#ea580c"><title>2026-12-15 — GPT-4: 141.686939</title></circle>
-<polyline points="72.00,563.97 378.00,563.97 684.00,563.67 990.00,563.67" fill="none" stroke="#e11d48" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="301.50" cy="548.68" r="3.4" fill="#ea580c"><title>2026-12-13 — GPT-4: 141.536144</title></circle>
+<circle cx="531.00" cy="548.41" r="3.4" fill="#ea580c"><title>2026-12-14 — GPT-4: 141.686939</title></circle>
+<circle cx="760.50" cy="548.41" r="3.4" fill="#ea580c"><title>2026-12-15 — GPT-4: 141.686939</title></circle>
+<circle cx="990.00" cy="548.41" r="3.4" fill="#ea580c"><title>2026-12-16 — GPT-4: 141.686939</title></circle>
+<polyline points="72.00,563.97 301.50,563.97 531.00,563.67 760.50,563.67 990.00,563.67" fill="none" stroke="#e11d48" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-12 — Gemma 3 4B Instruct: 133.106366</title></rect>
-<rect x="374.80" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-13 — Gemma 3 4B Instruct: 133.106366</title></rect>
-<rect x="680.80" y="560.47" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-14 — Gemma 3 4B Instruct: 133.272824</title></rect>
-<rect x="986.80" y="560.47" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-15 — Gemma 3 4B Instruct: 133.272824</title></rect>
+<rect x="298.30" y="560.77" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-13 — Gemma 3 4B Instruct: 133.106366</title></rect>
+<rect x="527.80" y="560.47" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-14 — Gemma 3 4B Instruct: 133.272824</title></rect>
+<rect x="757.30" y="560.47" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-15 — Gemma 3 4B Instruct: 133.272824</title></rect>
+<rect x="986.80" y="560.47" width="6.4" height="6.4" fill="#e11d48"><title>2026-12-16 — Gemma 3 4B Instruct: 133.272824</title></rect>
 <line x1="990" y1="80" x2="990" y2="624" stroke="#e5e9ed"/>
 <text x="1012" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="600" fill="#17202a">Latest scores</text>
 <line x1="1012" y1="80" x2="1037" y2="80" stroke="#2563eb" stroke-width="2"/>
