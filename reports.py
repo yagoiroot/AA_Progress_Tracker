@@ -126,6 +126,29 @@ def history_by_model_id(history: Sequence[Dict[str, object]]) -> Dict[str, List[
     return grouped
 
 
+def largest_score_range(history: Sequence[Dict[str, object]]) -> Dict[str, object]:
+    grouped = history_by_model_id(history)
+    candidates = []
+    for rows in grouped.values():
+        minimum = min(rows, key=lambda row: float(row["progress_index_score"]))
+        maximum = max(rows, key=lambda row: float(row["progress_index_score"]))
+        score_range = float(maximum["progress_index_score"]) - float(minimum["progress_index_score"])
+        candidates.append(
+            {
+                "model": rows[-1],
+                "minimum": minimum,
+                "maximum": maximum,
+                "range": score_range,
+            }
+        )
+    if not candidates:
+        raise ReportError("Cannot calculate a score range without historical observations")
+    candidates.sort(key=lambda item: (-item["range"], item["model"]["model_slug"]))
+    result = dict(candidates[0])
+    result["model_count"] = len(candidates)
+    return result
+
+
 def model_points(rows: Sequence[Dict[str, object]], changes_only: bool) -> List[Tuple[object, float]]:
     points = []
     previous_score = None
@@ -311,14 +334,14 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
     outputs = {}
     for model_id in sorted(latest_by_id, key=lambda value: latest_by_id[value]["model_slug"]):
         latest = latest_by_id[model_id]
-        points = model_points(grouped[model_id], changes_only=True)
+        points = model_points(grouped[model_id], changes_only=False)
         size_class = str(latest.get("size_class") or "").title() or "Unclassified"
         subtitle = (
             f"{latest.get('creator_name') or 'Unknown creator'} · Released {latest.get('release_date') or 'unknown'} · "
             f"{size_class} · {weights_label(latest)} · Latest {points[-1][1]:.2f} · "
-            "first observation and subsequent score changes"
+            "all recorded snapshots"
         )
-        series = [make_series(latest, grouped[model_id], PALETTE[0], changes_only=True)]
+        series = [make_series(latest, grouped[model_id], PALETTE[0], changes_only=False)]
         outputs[plot_paths[model_id]] = build_line_chart(
             str(latest["model_name"]),
             subtitle,
@@ -403,7 +426,7 @@ def build_catalog_reports(history: Sequence[Dict[str, object]]) -> Dict[str, str
         "",
         "[Back to the main tracker](README.md)",
         "",
-        "Each model has an individual SVG plot. Individual and grouped catalog plots show the first observation and subsequent score changes; repeated unchanged daily values are omitted. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.",
+        "Each model has an individual SVG plot. Individual plots include every recorded snapshot. Grouped catalog plots show the first observation and subsequent score changes, omitting repeated unchanged daily values. Open-weights series use squares and dashed lines, while proprietary series use circles and solid lines.",
         "",
         f"Creators with more than {MAX_CREATOR_MODELS} models are divided by release family. Families with more than {MAX_FAMILY_MODELS} models are divided by size class, with groups larger than {MAX_SIZE_MODELS} split into parts. GPT-5 and GPT-5.x are separate families, as are Qwen3 and Qwen3.x.",
         "",

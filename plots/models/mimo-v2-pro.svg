@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title description">
 <title id="title">MiMo-V2-Pro</title>
-<desc id="description">Xiaomi · Released 2026-03-18 · Unclassified · Proprietary · Latest 278.29 · first observation and subsequent score changes</desc>
+<desc id="description">Xiaomi · Released 2026-03-18 · Unclassified · Proprietary · Latest 278.29 · all recorded snapshots</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">MiMo-V2-Pro</text>
-<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">Xiaomi · Released 2026-03-18 · Unclassified · Proprietary · Latest 278.29 · first observation and subseq…</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">Xiaomi · Released 2026-03-18 · Unclassified · Proprietary · Latest 278.29 · all recorded snapshots</text>
 <line x1="72" y1="264.00" x2="732" y2="264.00" stroke="#e5e9ed"/>
 <text x="62" y="268.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">274.0</text>
 <line x1="72" y1="227.20" x2="732" y2="227.20" stroke="#e5e9ed"/>
@@ -19,9 +19,15 @@
 <line x1="72" y1="80" x2="72" y2="264" stroke="#9ba5ad"/>
 <line x1="72" y1="264" x2="732" y2="264" stroke="#9ba5ad"/>
 <text x="72.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<text x="732.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
-<polyline points="72.00,175.64 732.00,176.37" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="237.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-13</text>
+<text x="402.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<text x="567.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-15</text>
+<text x="732.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-16</text>
+<polyline points="72.00,175.64 237.00,175.64 402.00,176.37 567.00,176.37 732.00,176.37" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="72.00" cy="175.64" r="3.4" fill="#3867d6"><title>2026-12-12 — MiMo-V2-Pro: 278.321816</title></circle>
-<circle cx="732.00" cy="176.37" r="3.4" fill="#3867d6"><title>2026-12-14 — MiMo-V2-Pro: 278.286412</title></circle>
+<circle cx="237.00" cy="175.64" r="3.4" fill="#3867d6"><title>2026-12-13 — MiMo-V2-Pro: 278.321816</title></circle>
+<circle cx="402.00" cy="176.37" r="3.4" fill="#3867d6"><title>2026-12-14 — MiMo-V2-Pro: 278.286412</title></circle>
+<circle cx="567.00" cy="176.37" r="3.4" fill="#3867d6"><title>2026-12-15 — MiMo-V2-Pro: 278.286412</title></circle>
+<circle cx="732.00" cy="176.37" r="3.4" fill="#3867d6"><title>2026-12-16 — MiMo-V2-Pro: 278.286412</title></circle>
 <text x="738" y="313" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>

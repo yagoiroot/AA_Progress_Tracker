@@ -24,6 +24,7 @@ from reports import (
     ReportError,
     build_catalog_reports,
     build_headline_chart,
+    largest_score_range,
     load_tracked_models,
     tracked_history,
 )
@@ -41,6 +42,8 @@ MIN_SCORED_MODELS = 50
 MIN_CATALOG_RETENTION = 0.75
 README_START = "<!-- TRACKER:START -->"
 README_END = "<!-- TRACKER:END -->"
+RANGE_START = "<!-- SCORE_RANGE:START -->"
+RANGE_END = "<!-- SCORE_RANGE:END -->"
 CSV_FIELDS = [
     "observation_date",
     "observed_at_utc",
@@ -339,6 +342,24 @@ def build_readme(
     text = path.read_text(encoding="utf-8")
     if text.count(README_START) != 1 or text.count(README_END) != 1:
         raise TrackerError("README tracker markers are missing or duplicated")
+    if text.count(RANGE_START) != 1 or text.count(RANGE_END) != 1:
+        raise TrackerError("README score-range markers are missing or duplicated")
+    score_range = largest_score_range(history)
+    model = score_range["model"]
+    minimum = score_range["minimum"]
+    maximum = score_range["maximum"]
+    model_name = markdown_text(model["model_name"])
+    range_block = (
+        f"{RANGE_START}\n"
+        f"**Largest recorded score range:** [{model_name}]({model['model_url']}) — "
+        f"**{score_range['range']:.2f} points** across {score_range['model_count']} logged model variants. "
+        f"Minimum **{float(minimum['progress_index_score']):.2f}** on {minimum['observation_date']}; "
+        f"maximum **{float(maximum['progress_index_score']):.2f}** on {maximum['observation_date']}.\n"
+        f"{RANGE_END}"
+    )
+    range_start = text.index(RANGE_START)
+    range_end = text.index(RANGE_END) + len(RANGE_END)
+    text = text[:range_start] + range_block + text[range_end:]
     entries = tracked_status(snapshot, history, tracked)
     entries.sort(key=lambda entry: (-float(entry[0]["progress_index_score"]), entry[0]["model_slug"]))
     lines = [

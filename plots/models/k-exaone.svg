@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" role="img" aria-labelledby="title description">
 <title id="title">K-EXAONE (Reasoning)</title>
-<desc id="description">LG AI Research · Released 2025-12-31 · Large · Open weights · Latest 240.84 · first observation and subsequent score changes</desc>
+<desc id="description">LG AI Research · Released 2025-12-31 · Large · Open weights · Latest 240.84 · all recorded snapshots</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <text x="72" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#17202a">K-EXAONE (Reasoning)</text>
-<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">LG AI Research · Released 2025-12-31 · Large · Open weights · Latest 240.84 · first observation and subs…</text>
+<text x="72" y="55" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" fill="#5c6670">LG AI Research · Released 2025-12-31 · Large · Open weights · Latest 240.84 · all recorded snapshots</text>
 <line x1="72" y1="264.00" x2="732" y2="264.00" stroke="#e5e9ed"/>
 <text x="62" y="268.00" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">236.0</text>
 <line x1="72" y1="227.20" x2="732" y2="227.20" stroke="#e5e9ed"/>
@@ -19,9 +19,15 @@
 <line x1="72" y1="80" x2="72" y2="264" stroke="#9ba5ad"/>
 <line x1="72" y1="264" x2="732" y2="264" stroke="#9ba5ad"/>
 <text x="72.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-12</text>
-<text x="732.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
-<polyline points="72.00,165.50 732.00,165.10" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="237.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-13</text>
+<text x="402.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-14</text>
+<text x="567.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-15</text>
+<text x="732.00" y="291" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#66717b">2026-12-16</text>
+<polyline points="72.00,165.50 237.00,165.50 402.00,165.10 567.00,165.10 732.00,165.10" fill="none" stroke="#3867d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
 <rect x="68.80" y="162.30" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-12 — K-EXAONE (Reasoning): 240.817785</title></rect>
-<rect x="728.80" y="161.90" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — K-EXAONE (Reasoning): 240.837285</title></rect>
+<rect x="233.80" y="162.30" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-13 — K-EXAONE (Reasoning): 240.817785</title></rect>
+<rect x="398.80" y="161.90" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-14 — K-EXAONE (Reasoning): 240.837285</title></rect>
+<rect x="563.80" y="161.90" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-15 — K-EXAONE (Reasoning): 240.837285</title></rect>
+<rect x="728.80" y="161.90" width="6.4" height="6.4" fill="#3867d6"><title>2026-12-16 — K-EXAONE (Reasoning): 240.837285</title></rect>
 <text x="738" y="313" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10" fill="#7a848c">Data: Artificial Analysis Progress Index v1</text>
 </svg>
