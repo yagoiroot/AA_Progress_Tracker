@@ -73,7 +73,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Trillion Labs](#creator-trillionlabs) | 2 | 1 |
 | [Upstage](#creator-upstage) | 11 | 1 |
 | [Xiaomi](#creator-xiaomi) | 11 | 1 |
-| [Z AI](#creator-zai) | 26 | 10 |
+| [Z.ai](#creator-zai) | 26 | 10 |
 
 ## Model plots by creator
 
@@ -6068,13 +6068,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-zai"></a>
 <details>
-<summary><strong>Z AI</strong> — 26 models · 10 group plots</summary>
+<summary><strong>Z.ai</strong> — 26 models · 10 group plots</summary>
 
-### Z AI
+### Z.ai
 
 #### GLM 4
 
-![Z AI GLM 4](plots/creators/zai/glm-4.svg)
+![Z.ai GLM 4](plots/creators/zai/glm-4.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6103,7 +6103,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 4.5
 
-![Z AI GLM 4.5](plots/creators/zai/glm-4.5.svg)
+![Z.ai GLM 4.5](plots/creators/zai/glm-4.5.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6122,7 +6122,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 4.6
 
-![Z AI GLM 4.6](plots/creators/zai/glm-4.6.svg)
+![Z.ai GLM 4.6](plots/creators/zai/glm-4.6.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6141,7 +6141,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 4.7
 
-![Z AI GLM 4.7](plots/creators/zai/glm-4.7.svg)
+![Z.ai GLM 4.7](plots/creators/zai/glm-4.7.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6170,7 +6170,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5
 
-![Z AI GLM 5](plots/creators/zai/glm-5.svg)
+![Z.ai GLM 5](plots/creators/zai/glm-5.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6194,7 +6194,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5.1
 
-![Z AI GLM 5.1](plots/creators/zai/glm-5.1.svg)
+![Z.ai GLM 5.1](plots/creators/zai/glm-5.1.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6213,7 +6213,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5.2
 
-![Z AI GLM 5.2](plots/creators/zai/glm-5.2.svg)
+![Z.ai GLM 5.2](plots/creators/zai/glm-5.2.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6232,7 +6232,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5.3
 
-![Z AI GLM 5.3](plots/creators/zai/glm-5.3.svg)
+![Z.ai GLM 5.3](plots/creators/zai/glm-5.3.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6256,7 +6256,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5.4
 
-![Z AI GLM 5.4](plots/creators/zai/glm-5.4.svg)
+![Z.ai GLM 5.4](plots/creators/zai/glm-5.4.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6280,7 +6280,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### GLM 5V
 
-![Z AI GLM 5V](plots/creators/zai/glm-5v.svg)
+![Z.ai GLM 5V](plots/creators/zai/glm-5v.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
