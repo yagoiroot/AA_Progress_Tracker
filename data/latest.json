@@ -2,11 +2,11 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-17",
-  "observed_at_utc": "2026-12-17T19:07:00Z",
+  "observation_date": "2026-12-18",
+  "observed_at_utc": "2026-12-18T18:59:05Z",
   "index_version": "v1",
-  "catalog_model_count": 801,
-  "model_count": 764,
+  "catalog_model_count": 811,
+  "model_count": 766,
   "models": [
     {
       "model_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
@@ -1031,6 +1031,20 @@
       "model_url": "https://artificialanalysis.ai/models/claude-fable-5"
     },
     {
+      "model_id": "44cb7922-27b5-4333-b054-108e6178a519",
+      "model_slug": "mistral-5-0-flash",
+      "model_name": "Mistral 5 Flash (Max)",
+      "creator_id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+      "creator_slug": "mistral",
+      "creator_name": "Mistral",
+      "release_date": "2026-12-17",
+      "size_class": "large",
+      "is_open_weights": true,
+      "progress_index_score": 330.00825586381,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+    },
+    {
       "model_id": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
       "model_slug": "step-5",
       "model_name": "Step 5",
@@ -1267,6 +1281,20 @@
       "progress_index_score": 323.883288319061,
       "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/gpt-5-6-terra"
+    },
+    {
+      "model_id": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "model_slug": "mistral-5-0-nano",
+      "model_name": "Mistral 5 Nano (Max)",
+      "creator_id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+      "creator_slug": "mistral",
+      "creator_name": "Mistral",
+      "release_date": "2026-12-17",
+      "size_class": "medium",
+      "is_open_weights": true,
+      "progress_index_score": 323.8146600591,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
     },
     {
       "model_id": "d998db47-9b67-4727-a2bb-2e1261020ac0",

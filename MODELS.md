@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-17**. The catalog contains **764 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-18**. The catalog contains **766 model variants** across **60 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -45,7 +45,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Meta](#creator-meta) | 28 | 10 |
 | [Microsoft](#creator-azure) | 4 | 1 |
 | [MiniMax](#creator-minimax) | 13 | 1 |
-| [Mistral](#creator-mistral) | 35 | 24 |
+| [Mistral](#creator-mistral) | 37 | 25 |
 | [Motif Technologies](#creator-motif-technologies) | 3 | 1 |
 | [Multiverse Computing](#creator-multiversecomputing) | 3 | 1 |
 | [Nanbeige](#creator-nanbeige) | 3 | 1 |
@@ -3576,7 +3576,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-mistral"></a>
 <details>
-<summary><strong>Mistral</strong> — 35 models · 24 group plots</summary>
+<summary><strong>Mistral</strong> — 37 models · 25 group plots</summary>
 
 ### Mistral
 
@@ -3693,6 +3693,25 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### Ministral 3 8B
 
 ![Ministral 3 8B Progress Index history](plots/models/ministral-3-8b.svg)
+
+#### Mistral 5
+
+![Mistral Mistral 5](plots/creators/mistral/mistral-5.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Mistral 5 Flash (Max)](https://artificialanalysis.ai/models/mistral-5-0-flash) | 2026-12-17 | Large | Open weights | 330.01 | [SVG](plots/models/mistral-5-0-flash.svg) |
+| [Mistral 5 Nano (Max)](https://artificialanalysis.ai/models/mistral-5-0-nano) | 2026-12-17 | Medium | Open weights | 323.81 | [SVG](plots/models/mistral-5-0-nano.svg) |
+
+##### Individual plots — Mistral 5
+
+###### Mistral 5 Flash (Max)
+
+![Mistral 5 Flash (Max) Progress Index history](plots/models/mistral-5-0-flash.svg)
+
+###### Mistral 5 Nano (Max)
+
+![Mistral 5 Nano (Max) Progress Index history](plots/models/mistral-5-0-nano.svg)
 
 #### Mistral 7B
 
