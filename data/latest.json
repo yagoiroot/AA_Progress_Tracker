@@ -2,11 +2,11 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-18",
-  "observed_at_utc": "2026-12-18T18:59:05Z",
+  "observation_date": "2026-12-19",
+  "observed_at_utc": "2026-12-19T18:32:00Z",
   "index_version": "v1",
-  "catalog_model_count": 811,
-  "model_count": 766,
+  "catalog_model_count": 812,
+  "model_count": 768,
   "models": [
     {
       "model_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
@@ -1017,6 +1017,20 @@
       "model_url": "https://artificialanalysis.ai/models/muse-wonder-high"
     },
     {
+      "model_id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "model_slug": "deepseek-v4-1-flash-1214-high",
+      "model_name": "DeepSeek V4.1 Flash 1214 (High)",
+      "creator_id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
+      "creator_slug": "deepseek",
+      "creator_name": "DeepSeek",
+      "release_date": "2026-12-14",
+      "size_class": "large",
+      "is_open_weights": true,
+      "progress_index_score": 330.244679721463,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
+    },
+    {
       "model_id": "cd55210d-358e-4df1-ba9c-9acb5f186cc9",
       "model_slug": "claude-fable-5",
       "model_name": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
@@ -1295,6 +1309,20 @@
       "progress_index_score": 323.8146600591,
       "deprecated": false,
       "model_url": "https://artificialanalysis.ai/models/mistral-5-0-nano"
+    },
+    {
+      "model_id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+      "model_slug": "muse-glimmer-1-5",
+      "model_name": "Muse Glimmer 1.5 (Xhigh)",
+      "creator_id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+      "creator_slug": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-12-18",
+      "size_class": "small",
+      "is_open_weights": true,
+      "progress_index_score": 323.557461502374,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/muse-glimmer-1-5"
     },
     {
       "model_id": "d998db47-9b67-4727-a2bb-2e1261020ac0",
@@ -3953,7 +3981,7 @@
       "size_class": "small",
       "is_open_weights": true,
       "progress_index_score": 268.055048710787,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/muse-glimmer"
     },
     {

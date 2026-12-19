@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-18**. The catalog contains **766 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-19**. The catalog contains **768 model variants** across **60 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -29,7 +29,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Cohere](#creator-cohere) | 6 | 1 |
 | [Databricks](#creator-databricks) | 1 | 1 |
 | [Deep Cogito](#creator-deepcogito) | 1 | 1 |
-| [DeepSeek](#creator-deepseek) | 37 | 9 |
+| [DeepSeek](#creator-deepseek) | 38 | 9 |
 | [Google](#creator-google) | 74 | 23 |
 | [IBM](#creator-ibm) | 13 | 1 |
 | [Inception](#creator-inception) | 2 | 1 |
@@ -42,7 +42,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [LG AI Research](#creator-lg) | 8 | 1 |
 | [Liquid AI](#creator-liquidai) | 12 | 1 |
 | [LongCat](#creator-longcat) | 2 | 1 |
-| [Meta](#creator-meta) | 28 | 10 |
+| [Meta](#creator-meta) | 29 | 10 |
 | [Microsoft](#creator-azure) | 4 | 1 |
 | [MiniMax](#creator-minimax) | 13 | 1 |
 | [Mistral](#creator-mistral) | 37 | 25 |
@@ -1768,7 +1768,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-deepseek"></a>
 <details>
-<summary><strong>DeepSeek</strong> — 37 models · 9 group plots</summary>
+<summary><strong>DeepSeek</strong> — 38 models · 9 group plots</summary>
 
 ### DeepSeek
 
@@ -1996,6 +1996,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
+| [DeepSeek V4.1 Flash 1214 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high) | 2026-12-14 | Large | Open weights | 330.24 | [SVG](plots/models/deepseek-v4-1-flash-1214-high.svg) |
 | [DeepSeek V4.1 Flash 1017 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017) | 2026-10-17 | Large | Open weights | 321.11 | [SVG](plots/models/deepseek-v4-1-flash-1017.svg) |
 | [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | 2026-09-10 | Large | Open weights | 318.05 | [SVG](plots/models/deepseek-v4-1-flash.svg) |
 | [DeepSeek V4.1 Flash 1017 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high) | 2026-10-17 | Large | Open weights | 316.97 | [SVG](plots/models/deepseek-v4-1-flash-1017-high.svg) |
@@ -2023,6 +2024,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### DeepSeek V4.1 Flash 1017 (Non-reasoning)
 
 ![DeepSeek V4.1 Flash 1017 (Non-reasoning) Progress Index history](plots/models/deepseek-v4-1-flash-1017-non-reasoning.svg)
+
+###### DeepSeek V4.1 Flash 1214 (High)
+
+![DeepSeek V4.1 Flash 1214 (High) Progress Index history](plots/models/deepseek-v4-1-flash-1214-high.svg)
 
 #### DeepSeek-V2.5
 
@@ -3219,7 +3224,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-meta"></a>
 <details>
-<summary><strong>Meta</strong> — 28 models · 10 group plots</summary>
+<summary><strong>Meta</strong> — 29 models · 10 group plots</summary>
 
 ### Meta
 
@@ -3382,6 +3387,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
+| [Muse Glimmer 1.5 (Xhigh)](https://artificialanalysis.ai/models/muse-glimmer-1-5) | 2026-12-18 | Small | Open weights | 323.56 | [SVG](plots/models/muse-glimmer-1-5.svg) |
 | [Muse Glimmer (High)](https://artificialanalysis.ai/models/muse-glimmer) | 2026-08-10 | Small | Open weights | 268.06 | [SVG](plots/models/muse-glimmer.svg) |
 
 ##### Individual plots — Muse Glimmer
@@ -3389,6 +3395,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### Muse Glimmer (High)
 
 ![Muse Glimmer (High) Progress Index history](plots/models/muse-glimmer.svg)
+
+###### Muse Glimmer 1.5 (Xhigh)
+
+![Muse Glimmer 1.5 (Xhigh) Progress Index history](plots/models/muse-glimmer-1-5.svg)
 
 #### Muse Spark
 
