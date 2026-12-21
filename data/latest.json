@@ -2,11 +2,11 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-20",
-  "observed_at_utc": "2026-12-20T18:32:33Z",
+  "observation_date": "2026-12-21",
+  "observed_at_utc": "2026-12-21T22:07:29Z",
   "index_version": "v1",
-  "catalog_model_count": 812,
-  "model_count": 774,
+  "catalog_model_count": 825,
+  "model_count": 777,
   "models": [
     {
       "model_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
@@ -229,7 +229,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 354.364628335097,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh"
     },
     {
@@ -257,7 +257,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 353.842309189912,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-opus-5-5"
     },
     {
@@ -355,7 +355,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 351.050356371262,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5"
     },
     {
@@ -523,7 +523,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 346.353634350403,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-opus-5-5-high"
     },
     {
@@ -565,7 +565,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 344.688031523665,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh"
     },
     {
@@ -635,7 +635,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 342.800516490951,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
     },
     {
@@ -859,7 +859,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 334.885917043512,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-high"
     },
     {
@@ -961,6 +961,20 @@
       "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
     },
     {
+      "model_id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "model_slug": "subq-savant-1-5",
+      "model_name": "SubQ Savant 1.5",
+      "creator_id": "7c56e379-c9f9-4fd7-b075-68f09b95b6c2",
+      "creator_slug": "subquadratic",
+      "creator_name": "Subquadratic",
+      "release_date": "2026-12-21",
+      "size_class": "medium",
+      "is_open_weights": false,
+      "progress_index_score": 332.723304905094,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/subq-savant-1-5"
+    },
+    {
       "model_id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
       "model_slug": "muse-ember-1-1",
       "model_name": "Muse Ember 1.1 (Max)",
@@ -1057,6 +1071,20 @@
       "progress_index_score": 330.649881051825,
       "deprecated": false,
       "model_url": "https://artificialanalysis.ai/models/muse-wonder-high"
+    },
+    {
+      "model_id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "model_slug": "muse-ember-1-1-xhigh",
+      "model_name": "Muse Ember 1.1 (Xhigh)",
+      "creator_id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+      "creator_slug": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-12-08",
+      "size_class": "small",
+      "is_open_weights": false,
+      "progress_index_score": 330.649192788626,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/muse-ember-1-1-xhigh"
     },
     {
       "model_id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
@@ -1171,6 +1199,20 @@
       "model_url": "https://artificialanalysis.ai/models/glm-5-4"
     },
     {
+      "model_id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "model_slug": "muse-ember-1-1-high",
+      "model_name": "Muse Ember 1.1 (High)",
+      "creator_id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+      "creator_slug": "meta",
+      "creator_name": "Meta",
+      "release_date": "2026-12-08",
+      "size_class": "small",
+      "is_open_weights": false,
+      "progress_index_score": 328.176084997197,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/muse-ember-1-1-high"
+    },
+    {
       "model_id": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
       "model_slug": "gpt-6-1-sol-low",
       "model_name": "GPT-6.1 Sol (Low)",
@@ -1195,7 +1237,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 327.925303334658,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-opus-5-5-low"
     },
     {
@@ -1517,7 +1559,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 320.352182615438,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-medium"
     },
     {
@@ -2077,7 +2119,7 @@
       "size_class": "large",
       "is_open_weights": false,
       "progress_index_score": 312.530245740838,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-low"
     },
     {

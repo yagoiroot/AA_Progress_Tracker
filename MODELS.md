@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-20**. The catalog contains **774 model variants** across **60 creators**.
+Generated from the repository history through **2026-12-21**. The catalog contains **777 model variants** across **61 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -42,7 +42,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [LG AI Research](#creator-lg) | 8 | 1 |
 | [Liquid AI](#creator-liquidai) | 12 | 1 |
 | [LongCat](#creator-longcat) | 2 | 1 |
-| [Meta](#creator-meta) | 29 | 10 |
+| [Meta](#creator-meta) | 31 | 10 |
 | [Microsoft](#creator-azure) | 4 | 1 |
 | [MiniMax](#creator-minimax) | 13 | 1 |
 | [Mistral](#creator-mistral) | 37 | 25 |
@@ -66,6 +66,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [SK Telecom](#creator-sk-telecom) | 1 | 1 |
 | [SpaceXAI](#creator-xai) | 27 | 12 |
 | [StepFun](#creator-stepfun) | 6 | 1 |
+| [Subquadratic](#creator-subquadratic) | 1 | 1 |
 | [Swiss AI Initiative](#creator-swiss-ai-initiative) | 2 | 1 |
 | [Tencent](#creator-tencent) | 5 | 1 |
 | [Thinking Machines](#creator-thinking-machines) | 6 | 1 |
@@ -3263,7 +3264,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-meta"></a>
 <details>
-<summary><strong>Meta</strong> — 29 models · 10 group plots</summary>
+<summary><strong>Meta</strong> — 31 models · 10 group plots</summary>
 
 ### Meta
 
@@ -3403,6 +3404,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | 2026-12-08 | Small | Proprietary | 332.66 | [SVG](plots/models/muse-ember-1-1.svg) |
+| [Muse Ember 1.1 (Xhigh)](https://artificialanalysis.ai/models/muse-ember-1-1-xhigh) | 2026-12-08 | Small | Proprietary | 330.65 | [SVG](plots/models/muse-ember-1-1-xhigh.svg) |
+| [Muse Ember 1.1 (High)](https://artificialanalysis.ai/models/muse-ember-1-1-high) | 2026-12-08 | Small | Proprietary | 328.18 | [SVG](plots/models/muse-ember-1-1-high.svg) |
 | [Muse Ember (Max)](https://artificialanalysis.ai/models/muse-ember) | 2026-11-09 | Medium | Proprietary | 325.66 | [SVG](plots/models/muse-ember.svg) |
 | [Muse Ember (Xhigh)](https://artificialanalysis.ai/models/muse-ember-xhigh) | 2026-11-09 | Medium | Proprietary | 324.05 | [SVG](plots/models/muse-ember-xhigh.svg) |
 
@@ -3416,9 +3419,17 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Muse Ember (Xhigh) Progress Index history](plots/models/muse-ember-xhigh.svg)
 
+###### Muse Ember 1.1 (High)
+
+![Muse Ember 1.1 (High) Progress Index history](plots/models/muse-ember-1-1-high.svg)
+
 ###### Muse Ember 1.1 (Max)
 
 ![Muse Ember 1.1 (Max) Progress Index history](plots/models/muse-ember-1-1.svg)
+
+###### Muse Ember 1.1 (Xhigh)
+
+![Muse Ember 1.1 (Xhigh) Progress Index history](plots/models/muse-ember-1-1-xhigh.svg)
 
 #### Muse Glimmer
 
@@ -5822,6 +5833,28 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### Step3 VL 10B
 
 ![Step3 VL 10B Progress Index history](plots/models/step-3-vl-10b.svg)
+
+</details>
+
+<a id="creator-subquadratic"></a>
+<details>
+<summary><strong>Subquadratic</strong> — 1 models · 1 group plot</summary>
+
+### Subquadratic
+
+#### All models
+
+![Subquadratic All models](plots/creators/subquadratic/all.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [SubQ Savant 1.5](https://artificialanalysis.ai/models/subq-savant-1-5) | 2026-12-21 | Medium | Proprietary | 332.72 | [SVG](plots/models/subq-savant-1-5.svg) |
+
+##### Individual plots — All models
+
+###### SubQ Savant 1.5
+
+![SubQ Savant 1.5 Progress Index history](plots/models/subq-savant-1-5.svg)
 
 </details>
 

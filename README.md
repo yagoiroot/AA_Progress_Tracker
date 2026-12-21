@@ -5,7 +5,7 @@ A daily, independently maintained log of [Artificial Analysis Progress Index v1]
 ![Selected model Progress Index histories](assets/progress_index.svg)
 
 <!-- SCORE_RANGE:START -->
-**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 774 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
+**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 777 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
 <!-- SCORE_RANGE:END -->
 
 The headline plot tracks the fixed set of 15 model variants listed by stable Artificial Analysis model ID in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart. If a tracked model temporarily has no current score, its historical series remains and its last observation is labeled.
@@ -15,7 +15,7 @@ The **[full model catalog](MODELS.md)** contains individual plots for every scor
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-20T18:32:33Z** · **774** scored model variants · **15** headline models · Index **v1**
+Collected **2026-12-21T22:07:29Z** · **777** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 
