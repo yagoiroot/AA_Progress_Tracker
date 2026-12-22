@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-21**. The catalog contains **777 model variants** across **61 creators**.
+Generated from the repository history through **2026-12-22**. The catalog contains **788 model variants** across **61 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -19,7 +19,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [Alibaba](#creator-alibaba) | 91 | 16 |
 | [Allen Institute for AI](#creator-ai2) | 10 | 1 |
 | [Amazon](#creator-aws) | 15 | 1 |
-| [Anthropic](#creator-anthropic) | 67 | 27 |
+| [Anthropic](#creator-anthropic) | 77 | 29 |
 | [Apodex](#creator-apodex) | 1 | 1 |
 | [Arcee AI](#creator-arcee) | 1 | 1 |
 | [Baidu](#creator-baidu) | 3 | 1 |
@@ -36,7 +36,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [InclusionAI](#creator-inclusionai) | 16 | 1 |
 | [Institute of Foundation Models](#creator-ifm) | 10 | 1 |
 | [Joy Future Academy](#creator-joy-ai) | 1 | 1 |
-| [Kimi](#creator-kimi) | 12 | 1 |
+| [Kimi](#creator-kimi) | 13 | 1 |
 | [Korea Telecom](#creator-korea-telecom) | 3 | 1 |
 | [KwaiKAT](#creator-kwaikat) | 2 | 1 |
 | [LG AI Research](#creator-lg) | 8 | 1 |
@@ -90,13 +90,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Jamba Reasoning 3B](https://artificialanalysis.ai/models/jamba-reasoning-3b) | 2025-10-08 | Tiny | Open weights | 147.23 | [SVG](plots/models/jamba-reasoning-3b.svg) |
-| [Jamba 1.7 Large](https://artificialanalysis.ai/models/jamba-1-7-large) | 2025-07-07 | Large | Open weights | 142.13 | [SVG](plots/models/jamba-1-7-large.svg) |
-| [Jamba 1.6 Large](https://artificialanalysis.ai/models/jamba-1-6-large) | 2025-03-06 | Large | Open weights | 138.60 | [SVG](plots/models/jamba-1-6-large.svg) |
-| [Jamba 1.5 Large](https://artificialanalysis.ai/models/jamba-1-5-large) | 2024-08-22 | Large | Open weights | 127.84 | [SVG](plots/models/jamba-1-5-large.svg) |
-| [Jamba 1.5 Mini](https://artificialanalysis.ai/models/jamba-1-5-mini) | 2024-08-22 | Medium | Open weights | 116.63 | [SVG](plots/models/jamba-1-5-mini.svg) |
-| [Jamba 1.7 Mini](https://artificialanalysis.ai/models/jamba-1-7-mini) | 2025-07-07 | Medium | Open weights | 115.66 | [SVG](plots/models/jamba-1-7-mini.svg) |
-| [Jamba 1.6 Mini](https://artificialanalysis.ai/models/jamba-1-6-mini) | 2025-03-06 | Medium | Open weights | 109.74 | [SVG](plots/models/jamba-1-6-mini.svg) |
+| [Jamba Reasoning 3B](https://artificialanalysis.ai/models/jamba-reasoning-3b) | 2025-10-08 | Tiny | Open weights | 147.32 | [SVG](plots/models/jamba-reasoning-3b.svg) |
+| [Jamba 1.7 Large](https://artificialanalysis.ai/models/jamba-1-7-large) | 2025-07-07 | Large | Open weights | 142.23 | [SVG](plots/models/jamba-1-7-large.svg) |
+| [Jamba 1.6 Large](https://artificialanalysis.ai/models/jamba-1-6-large) | 2025-03-06 | Large | Open weights | 138.71 | [SVG](plots/models/jamba-1-6-large.svg) |
+| [Jamba 1.5 Large](https://artificialanalysis.ai/models/jamba-1-5-large) | 2024-08-22 | Large | Open weights | 127.96 | [SVG](plots/models/jamba-1-5-large.svg) |
+| [Jamba 1.5 Mini](https://artificialanalysis.ai/models/jamba-1-5-mini) | 2024-08-22 | Medium | Open weights | 116.76 | [SVG](plots/models/jamba-1-5-mini.svg) |
+| [Jamba 1.7 Mini](https://artificialanalysis.ai/models/jamba-1-7-mini) | 2025-07-07 | Medium | Open weights | 115.79 | [SVG](plots/models/jamba-1-7-mini.svg) |
+| [Jamba 1.6 Mini](https://artificialanalysis.ai/models/jamba-1-6-mini) | 2025-03-06 | Medium | Open weights | 109.88 | [SVG](plots/models/jamba-1-6-mini.svg) |
 
 ##### Individual plots — All models
 
@@ -142,8 +142,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [G9v3-39A5B](https://artificialanalysis.ai/models/g9v3-39a5b) | 2026-08-20 | Small | Open weights | 255.39 | [SVG](plots/models/g9v3-39a5b.svg) |
-| [G9v3-3B](https://artificialanalysis.ai/models/g9v3-3b) | 2026-07-23 | Tiny | Open weights | 190.94 | [SVG](plots/models/g9v3-3b.svg) |
+| [G9v3-39A5B](https://artificialanalysis.ai/models/g9v3-39a5b) | 2026-08-20 | Small | Open weights | 255.22 | [SVG](plots/models/g9v3-39a5b.svg) |
+| [G9v3-3B](https://artificialanalysis.ai/models/g9v3-3b) | 2026-07-23 | Tiny | Open weights | 191.00 | [SVG](plots/models/g9v3-3b.svg) |
 
 ##### Individual plots — All models
 
@@ -169,7 +169,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen2 Instruct 72B](https://artificialanalysis.ai/models/qwen2-72b-instruct) | 2024-06-07 | Medium | Open weights | 149.78 | [SVG](plots/models/qwen2-72b-instruct.svg) |
+| [Qwen2 Instruct 72B](https://artificialanalysis.ai/models/qwen2-72b-instruct) | 2024-06-07 | Medium | Open weights | 149.87 | [SVG](plots/models/qwen2-72b-instruct.svg) |
 
 ##### Individual plots — Qwen2
 
@@ -183,12 +183,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen2.5 Max](https://artificialanalysis.ai/models/qwen-2-5-max) | 2025-01-28 | Unclassified | Proprietary | 171.12 | [SVG](plots/models/qwen-2-5-max.svg) |
-| [Qwen2.5 Instruct 72B](https://artificialanalysis.ai/models/qwen2-5-72b-instruct) | 2024-09-19 | Medium | Open weights | 164.72 | [SVG](plots/models/qwen2-5-72b-instruct.svg) |
-| [Qwen2.5 Instruct 32B](https://artificialanalysis.ai/models/qwen2.5-32b-instruct) | 2024-09-19 | Small | Open weights | 158.87 | [SVG](plots/models/qwen2.5-32b-instruct.svg) |
-| [Qwen2.5 Coder Instruct 32B](https://artificialanalysis.ai/models/qwen2-5-coder-32b-instruct) | 2024-11-11 | Small | Open weights | 158.68 | [SVG](plots/models/qwen2-5-coder-32b-instruct.svg) |
-| [Qwen2.5 Turbo](https://artificialanalysis.ai/models/qwen-turbo) | 2024-11-18 | Unclassified | Proprietary | 152.26 | [SVG](plots/models/qwen-turbo.svg) |
-| [Qwen2.5 Coder Instruct 7B](https://artificialanalysis.ai/models/qwen2-5-coder-7b-instruct) | 2024-09-19 | Small | Open weights | 140.46 | [SVG](plots/models/qwen2-5-coder-7b-instruct.svg) |
+| [Qwen2.5 Max](https://artificialanalysis.ai/models/qwen-2-5-max) | 2025-01-28 | Unclassified | Proprietary | 171.19 | [SVG](plots/models/qwen-2-5-max.svg) |
+| [Qwen2.5 Instruct 72B](https://artificialanalysis.ai/models/qwen2-5-72b-instruct) | 2024-09-19 | Medium | Open weights | 164.79 | [SVG](plots/models/qwen2-5-72b-instruct.svg) |
+| [Qwen2.5 Instruct 32B](https://artificialanalysis.ai/models/qwen2.5-32b-instruct) | 2024-09-19 | Small | Open weights | 158.95 | [SVG](plots/models/qwen2.5-32b-instruct.svg) |
+| [Qwen2.5 Coder Instruct 32B](https://artificialanalysis.ai/models/qwen2-5-coder-32b-instruct) | 2024-11-11 | Small | Open weights | 158.76 | [SVG](plots/models/qwen2-5-coder-32b-instruct.svg) |
+| [Qwen2.5 Turbo](https://artificialanalysis.ai/models/qwen-turbo) | 2024-11-18 | Unclassified | Proprietary | 152.35 | [SVG](plots/models/qwen-turbo.svg) |
+| [Qwen2.5 Coder Instruct 7B](https://artificialanalysis.ai/models/qwen2-5-coder-7b-instruct) | 2024-09-19 | Small | Open weights | 140.56 | [SVG](plots/models/qwen2-5-coder-7b-instruct.svg) |
 
 ##### Individual plots — Qwen2.5
 
@@ -222,16 +222,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3 4B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-4b-2507-instruct-reasoning) | 2025-08-06 | Tiny | Open weights | 207.00 | [SVG](plots/models/qwen3-4b-2507-instruct-reasoning.svg) |
-| [Qwen3 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-4b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 183.00 | [SVG](plots/models/qwen3-4b-instruct-reasoning.svg) |
-| [Qwen3 4B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-4b-2507-instruct) | 2025-08-06 | Tiny | Open weights | 175.07 | [SVG](plots/models/qwen3-4b-2507-instruct.svg) |
-| [Qwen3 VL 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-4b-reasoning) | 2025-10-14 | Tiny | Open weights | 174.53 | [SVG](plots/models/qwen3-vl-4b-reasoning.svg) |
-| [Qwen3 1.7B (Reasoning)](https://artificialanalysis.ai/models/qwen3-1.7b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 169.55 | [SVG](plots/models/qwen3-1.7b-instruct-reasoning.svg) |
-| [Qwen3 VL 4B Instruct](https://artificialanalysis.ai/models/qwen3-vl-4b-instruct) | 2025-10-14 | Tiny | Open weights | 163.75 | [SVG](plots/models/qwen3-vl-4b-instruct.svg) |
-| [Qwen3 4B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-4b-instruct) | 2025-04-28 | Tiny | Open weights | 156.27 | [SVG](plots/models/qwen3-4b-instruct.svg) |
-| [Qwen3 1.7B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-1.7b-instruct) | 2025-04-28 | Tiny | Open weights | 132.90 | [SVG](plots/models/qwen3-1.7b-instruct.svg) |
-| [Qwen3 0.6B (Reasoning)](https://artificialanalysis.ai/models/qwen3-0.6b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 130.58 | [SVG](plots/models/qwen3-0.6b-instruct-reasoning.svg) |
-| [Qwen3 0.6B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-0.6b-instruct) | 2025-04-28 | Tiny | Open weights | 109.53 | [SVG](plots/models/qwen3-0.6b-instruct.svg) |
+| [Qwen3 4B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-4b-2507-instruct-reasoning) | 2025-08-06 | Tiny | Open weights | 207.03 | [SVG](plots/models/qwen3-4b-2507-instruct-reasoning.svg) |
+| [Qwen3 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-4b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 183.06 | [SVG](plots/models/qwen3-4b-instruct-reasoning.svg) |
+| [Qwen3 4B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-4b-2507-instruct) | 2025-08-06 | Tiny | Open weights | 175.13 | [SVG](plots/models/qwen3-4b-2507-instruct.svg) |
+| [Qwen3 VL 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-4b-reasoning) | 2025-10-14 | Tiny | Open weights | 174.60 | [SVG](plots/models/qwen3-vl-4b-reasoning.svg) |
+| [Qwen3 1.7B (Reasoning)](https://artificialanalysis.ai/models/qwen3-1.7b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 169.62 | [SVG](plots/models/qwen3-1.7b-instruct-reasoning.svg) |
+| [Qwen3 VL 4B Instruct](https://artificialanalysis.ai/models/qwen3-vl-4b-instruct) | 2025-10-14 | Tiny | Open weights | 163.83 | [SVG](plots/models/qwen3-vl-4b-instruct.svg) |
+| [Qwen3 4B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-4b-instruct) | 2025-04-28 | Tiny | Open weights | 156.35 | [SVG](plots/models/qwen3-4b-instruct.svg) |
+| [Qwen3 1.7B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-1.7b-instruct) | 2025-04-28 | Tiny | Open weights | 133.01 | [SVG](plots/models/qwen3-1.7b-instruct.svg) |
+| [Qwen3 0.6B (Reasoning)](https://artificialanalysis.ai/models/qwen3-0.6b-instruct-reasoning) | 2025-04-28 | Tiny | Open weights | 130.69 | [SVG](plots/models/qwen3-0.6b-instruct-reasoning.svg) |
+| [Qwen3 0.6B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-0.6b-instruct) | 2025-04-28 | Tiny | Open weights | 109.67 | [SVG](plots/models/qwen3-0.6b-instruct.svg) |
 
 ##### Individual plots — Qwen3 · Tiny
 
@@ -281,25 +281,25 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3 VL 32B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-32b-reasoning) | 2025-10-21 | Small | Open weights | 225.00 | [SVG](plots/models/qwen3-vl-32b-reasoning.svg) |
-| [Qwen3 30B A3B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-2507-reasoning) | 2025-07-30 | Small | Open weights | 214.34 | [SVG](plots/models/qwen3-30b-a3b-2507-reasoning.svg) |
-| [Qwen3 VL 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-30b-a3b-reasoning) | 2025-10-03 | Small | Open weights | 213.38 | [SVG](plots/models/qwen3-vl-30b-a3b-reasoning.svg) |
-| [Qwen3 32B (Reasoning)](https://artificialanalysis.ai/models/qwen3-32b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 201.60 | [SVG](plots/models/qwen3-32b-instruct-reasoning.svg) |
-| [Qwen3 Omni 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-omni-30b-a3b-reasoning) | 2025-09-22 | Small | Open weights | 201.31 | [SVG](plots/models/qwen3-omni-30b-a3b-reasoning.svg) |
-| [Qwen3 VL 32B Instruct](https://artificialanalysis.ai/models/qwen3-vl-32b-instruct) | 2025-10-21 | Small | Open weights | 199.95 | [SVG](plots/models/qwen3-vl-32b-instruct.svg) |
-| [Qwen3 30B A3B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-30b-a3b-2507) | 2025-07-29 | Small | Open weights | 199.24 | [SVG](plots/models/qwen3-30b-a3b-2507.svg) |
-| [Qwen3 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 198.90 | [SVG](plots/models/qwen3-30b-a3b-instruct-reasoning.svg) |
-| [Qwen3 VL 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-vl-30b-a3b-instruct) | 2025-10-03 | Small | Open weights | 196.59 | [SVG](plots/models/qwen3-vl-30b-a3b-instruct.svg) |
-| [Qwen3 14B (Reasoning)](https://artificialanalysis.ai/models/qwen3-14b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 195.06 | [SVG](plots/models/qwen3-14b-instruct-reasoning.svg) |
-| [Qwen3 8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-8b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 187.76 | [SVG](plots/models/qwen3-8b-instruct-reasoning.svg) |
-| [Qwen3 VL 8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-8b-reasoning) | 2025-10-14 | Small | Open weights | 185.64 | [SVG](plots/models/qwen3-vl-8b-reasoning.svg) |
-| [Qwen3 Coder 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-coder-30b-a3b-instruct) | 2025-07-31 | Small | Open weights | 179.61 | [SVG](plots/models/qwen3-coder-30b-a3b-instruct.svg) |
-| [Qwen3 Omni 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-omni-30b-a3b-instruct) | 2025-09-22 | Small | Open weights | 179.31 | [SVG](plots/models/qwen3-omni-30b-a3b-instruct.svg) |
-| [Qwen3 VL 8B Instruct](https://artificialanalysis.ai/models/qwen3-vl-8b-instruct) | 2025-10-14 | Small | Open weights | 171.91 | [SVG](plots/models/qwen3-vl-8b-instruct.svg) |
-| [Qwen3 14B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-14b-instruct) | 2025-04-28 | Small | Open weights | 171.40 | [SVG](plots/models/qwen3-14b-instruct.svg) |
-| [Qwen3 32B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-32b-instruct) | 2025-04-28 | Small | Open weights | 169.66 | [SVG](plots/models/qwen3-32b-instruct.svg) |
-| [Qwen3 30B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-instruct) | 2025-04-28 | Small | Open weights | 167.01 | [SVG](plots/models/qwen3-30b-a3b-instruct.svg) |
-| [Qwen3 8B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-8b-instruct) | 2025-04-28 | Small | Open weights | 161.66 | [SVG](plots/models/qwen3-8b-instruct.svg) |
+| [Qwen3 VL 32B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-32b-reasoning) | 2025-10-21 | Small | Open weights | 225.02 | [SVG](plots/models/qwen3-vl-32b-reasoning.svg) |
+| [Qwen3 30B A3B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-2507-reasoning) | 2025-07-30 | Small | Open weights | 214.35 | [SVG](plots/models/qwen3-30b-a3b-2507-reasoning.svg) |
+| [Qwen3 VL 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-30b-a3b-reasoning) | 2025-10-03 | Small | Open weights | 213.41 | [SVG](plots/models/qwen3-vl-30b-a3b-reasoning.svg) |
+| [Qwen3 32B (Reasoning)](https://artificialanalysis.ai/models/qwen3-32b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 201.62 | [SVG](plots/models/qwen3-32b-instruct-reasoning.svg) |
+| [Qwen3 Omni 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-omni-30b-a3b-reasoning) | 2025-09-22 | Small | Open weights | 201.34 | [SVG](plots/models/qwen3-omni-30b-a3b-reasoning.svg) |
+| [Qwen3 VL 32B Instruct](https://artificialanalysis.ai/models/qwen3-vl-32b-instruct) | 2025-10-21 | Small | Open weights | 199.99 | [SVG](plots/models/qwen3-vl-32b-instruct.svg) |
+| [Qwen3 30B A3B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-30b-a3b-2507) | 2025-07-29 | Small | Open weights | 199.28 | [SVG](plots/models/qwen3-30b-a3b-2507.svg) |
+| [Qwen3 30B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 198.94 | [SVG](plots/models/qwen3-30b-a3b-instruct-reasoning.svg) |
+| [Qwen3 VL 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-vl-30b-a3b-instruct) | 2025-10-03 | Small | Open weights | 196.64 | [SVG](plots/models/qwen3-vl-30b-a3b-instruct.svg) |
+| [Qwen3 14B (Reasoning)](https://artificialanalysis.ai/models/qwen3-14b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 195.09 | [SVG](plots/models/qwen3-14b-instruct-reasoning.svg) |
+| [Qwen3 8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-8b-instruct-reasoning) | 2025-04-28 | Small | Open weights | 187.80 | [SVG](plots/models/qwen3-8b-instruct-reasoning.svg) |
+| [Qwen3 VL 8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-8b-reasoning) | 2025-10-14 | Small | Open weights | 185.70 | [SVG](plots/models/qwen3-vl-8b-reasoning.svg) |
+| [Qwen3 Coder 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-coder-30b-a3b-instruct) | 2025-07-31 | Small | Open weights | 179.67 | [SVG](plots/models/qwen3-coder-30b-a3b-instruct.svg) |
+| [Qwen3 Omni 30B A3B Instruct](https://artificialanalysis.ai/models/qwen3-omni-30b-a3b-instruct) | 2025-09-22 | Small | Open weights | 179.37 | [SVG](plots/models/qwen3-omni-30b-a3b-instruct.svg) |
+| [Qwen3 VL 8B Instruct](https://artificialanalysis.ai/models/qwen3-vl-8b-instruct) | 2025-10-14 | Small | Open weights | 171.98 | [SVG](plots/models/qwen3-vl-8b-instruct.svg) |
+| [Qwen3 14B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-14b-instruct) | 2025-04-28 | Small | Open weights | 171.46 | [SVG](plots/models/qwen3-14b-instruct.svg) |
+| [Qwen3 32B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-32b-instruct) | 2025-04-28 | Small | Open weights | 169.73 | [SVG](plots/models/qwen3-32b-instruct.svg) |
+| [Qwen3 30B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-30b-a3b-instruct) | 2025-04-28 | Small | Open weights | 167.08 | [SVG](plots/models/qwen3-30b-a3b-instruct.svg) |
+| [Qwen3 8B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-8b-instruct) | 2025-04-28 | Small | Open weights | 161.74 | [SVG](plots/models/qwen3-8b-instruct.svg) |
 
 ##### Individual plots — Qwen3 · Small
 
@@ -386,8 +386,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Qwen3 Coder Next](https://artificialanalysis.ai/models/qwen3-coder-next) | 2026-02-03 | Medium | Open weights | 227.29 | [SVG](plots/models/qwen3-coder-next.svg) |
-| [Qwen3 Next 80B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-next-80b-a3b-reasoning) | 2025-09-11 | Medium | Open weights | 225.43 | [SVG](plots/models/qwen3-next-80b-a3b-reasoning.svg) |
-| [Qwen3 Next 80B A3B Instruct](https://artificialanalysis.ai/models/qwen3-next-80b-a3b-instruct) | 2025-09-11 | Medium | Open weights | 211.55 | [SVG](plots/models/qwen3-next-80b-a3b-instruct.svg) |
+| [Qwen3 Next 80B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-next-80b-a3b-reasoning) | 2025-09-11 | Medium | Open weights | 225.44 | [SVG](plots/models/qwen3-next-80b-a3b-reasoning.svg) |
+| [Qwen3 Next 80B A3B Instruct](https://artificialanalysis.ai/models/qwen3-next-80b-a3b-instruct) | 2025-09-11 | Medium | Open weights | 211.58 | [SVG](plots/models/qwen3-next-80b-a3b-instruct.svg) |
 
 ##### Individual plots — Qwen3 · Medium
 
@@ -409,13 +409,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3 235B A22B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-2507-reasoning) | 2025-07-25 | Large | Open weights | 237.09 | [SVG](plots/models/qwen3-235b-a22b-instruct-2507-reasoning.svg) |
-| [Qwen3 VL 235B A22B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-235b-a22b-reasoning) | 2025-09-23 | Large | Open weights | 230.38 | [SVG](plots/models/qwen3-vl-235b-a22b-reasoning.svg) |
-| [Qwen3 235B A22B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-2507) | 2025-07-21 | Large | Open weights | 215.47 | [SVG](plots/models/qwen3-235b-a22b-instruct-2507.svg) |
-| [Qwen3 235B A22B (Reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-reasoning) | 2025-04-28 | Large | Open weights | 209.40 | [SVG](plots/models/qwen3-235b-a22b-instruct-reasoning.svg) |
-| [Qwen3 VL 235B A22B Instruct](https://artificialanalysis.ai/models/qwen3-vl-235b-a22b-instruct) | 2025-09-23 | Large | Open weights | 208.63 | [SVG](plots/models/qwen3-vl-235b-a22b-instruct.svg) |
-| [Qwen3 Coder 480B A35B Instruct](https://artificialanalysis.ai/models/qwen3-coder-480b-a35b-instruct) | 2025-07-22 | Large | Open weights | 198.21 | [SVG](plots/models/qwen3-coder-480b-a35b-instruct.svg) |
-| [Qwen3 235B A22B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct) | 2025-04-28 | Large | Open weights | 176.51 | [SVG](plots/models/qwen3-235b-a22b-instruct.svg) |
+| [Qwen3 235B A22B 2507 (Reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-2507-reasoning) | 2025-07-25 | Large | Open weights | 237.08 | [SVG](plots/models/qwen3-235b-a22b-instruct-2507-reasoning.svg) |
+| [Qwen3 VL 235B A22B (Reasoning)](https://artificialanalysis.ai/models/qwen3-vl-235b-a22b-reasoning) | 2025-09-23 | Large | Open weights | 230.39 | [SVG](plots/models/qwen3-vl-235b-a22b-reasoning.svg) |
+| [Qwen3 235B A22B 2507 Instruct](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-2507) | 2025-07-21 | Large | Open weights | 215.50 | [SVG](plots/models/qwen3-235b-a22b-instruct-2507.svg) |
+| [Qwen3 235B A22B (Reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct-reasoning) | 2025-04-28 | Large | Open weights | 209.43 | [SVG](plots/models/qwen3-235b-a22b-instruct-reasoning.svg) |
+| [Qwen3 VL 235B A22B Instruct](https://artificialanalysis.ai/models/qwen3-vl-235b-a22b-instruct) | 2025-09-23 | Large | Open weights | 208.66 | [SVG](plots/models/qwen3-vl-235b-a22b-instruct.svg) |
+| [Qwen3 Coder 480B A35B Instruct](https://artificialanalysis.ai/models/qwen3-coder-480b-a35b-instruct) | 2025-07-22 | Large | Open weights | 198.25 | [SVG](plots/models/qwen3-coder-480b-a35b-instruct.svg) |
+| [Qwen3 235B A22B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-235b-a22b-instruct) | 2025-04-28 | Large | Open weights | 176.57 | [SVG](plots/models/qwen3-235b-a22b-instruct.svg) |
 
 ##### Individual plots — Qwen3 · Large
 
@@ -453,10 +453,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3 Max Thinking](https://artificialanalysis.ai/models/qwen3-max-thinking) | 2026-01-26 | Unclassified | Proprietary | 264.56 | [SVG](plots/models/qwen3-max-thinking.svg) |
+| [Qwen3 Max Thinking](https://artificialanalysis.ai/models/qwen3-max-thinking) | 2026-01-26 | Unclassified | Proprietary | 264.55 | [SVG](plots/models/qwen3-max-thinking.svg) |
 | [Qwen3 Max](https://artificialanalysis.ai/models/qwen3-max) | 2025-09-23 | Unclassified | Proprietary | 234.04 | [SVG](plots/models/qwen3-max.svg) |
-| [Qwen3 Max Thinking (Preview)](https://artificialanalysis.ai/models/qwen3-max-thinking-preview) | 2025-11-03 | Unclassified | Proprietary | 232.34 | [SVG](plots/models/qwen3-max-thinking-preview.svg) |
-| [Qwen3 Max (Preview)](https://artificialanalysis.ai/models/qwen3-max-preview) | 2025-09-05 | Unclassified | Proprietary | 220.04 | [SVG](plots/models/qwen3-max-preview.svg) |
+| [Qwen3 Max Thinking (Preview)](https://artificialanalysis.ai/models/qwen3-max-thinking-preview) | 2025-11-03 | Unclassified | Proprietary | 232.35 | [SVG](plots/models/qwen3-max-thinking-preview.svg) |
+| [Qwen3 Max (Preview)](https://artificialanalysis.ai/models/qwen3-max-preview) | 2025-09-05 | Unclassified | Proprietary | 220.06 | [SVG](plots/models/qwen3-max-preview.svg) |
 
 ##### Individual plots — Qwen3 · Unclassified
 
@@ -482,10 +482,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.5 2B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-2b) | 2026-03-02 | Tiny | Open weights | 177.84 | [SVG](plots/models/qwen3-5-2b.svg) |
-| [Qwen3.5 2B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-2b-non-reasoning) | 2026-03-02 | Tiny | Open weights | 171.69 | [SVG](plots/models/qwen3-5-2b-non-reasoning.svg) |
-| [Qwen3.5 0.8B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-0-8b-non-reasoning) | 2026-03-02 | Tiny | Open weights | 141.55 | [SVG](plots/models/qwen3-5-0-8b-non-reasoning.svg) |
-| [Qwen3.5 0.8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-0-8b) | 2026-03-02 | Tiny | Open weights | 131.36 | [SVG](plots/models/qwen3-5-0-8b.svg) |
+| [Qwen3.5 2B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-2b) | 2026-03-02 | Tiny | Open weights | 177.89 | [SVG](plots/models/qwen3-5-2b.svg) |
+| [Qwen3.5 2B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-2b-non-reasoning) | 2026-03-02 | Tiny | Open weights | 171.73 | [SVG](plots/models/qwen3-5-2b-non-reasoning.svg) |
+| [Qwen3.5 0.8B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-0-8b-non-reasoning) | 2026-03-02 | Tiny | Open weights | 141.63 | [SVG](plots/models/qwen3-5-0-8b-non-reasoning.svg) |
+| [Qwen3.5 0.8B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-0-8b) | 2026-03-02 | Tiny | Open weights | 131.45 | [SVG](plots/models/qwen3-5-0-8b.svg) |
 
 ##### Individual plots — Qwen3.5 · Tiny
 
@@ -511,14 +511,14 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.5 27B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-27b) | 2026-02-24 | Small | Open weights | 266.78 | [SVG](plots/models/qwen3-5-27b.svg) |
-| [Qwen3.5 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-27b-non-reasoning) | 2026-02-24 | Small | Open weights | 249.96 | [SVG](plots/models/qwen3-5-27b-non-reasoning.svg) |
-| [Qwen3.5 35B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-35b-a3b) | 2026-02-24 | Small | Open weights | 245.21 | [SVG](plots/models/qwen3-5-35b-a3b.svg) |
-| [Qwen3.5 9B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-9b) | 2026-03-02 | Small | Open weights | 239.50 | [SVG](plots/models/qwen3-5-9b.svg) |
-| [Qwen3.5 35B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-35b-a3b-non-reasoning) | 2026-02-24 | Small | Open weights | 237.87 | [SVG](plots/models/qwen3-5-35b-a3b-non-reasoning.svg) |
-| [Qwen3.5 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-4b) | 2026-03-02 | Small | Open weights | 231.12 | [SVG](plots/models/qwen3-5-4b.svg) |
-| [Qwen3.5 9B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-9b-non-reasoning) | 2026-03-02 | Small | Open weights | 225.03 | [SVG](plots/models/qwen3-5-9b-non-reasoning.svg) |
-| [Qwen3.5 4B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-4b-non-reasoning) | 2026-03-02 | Small | Open weights | 212.62 | [SVG](plots/models/qwen3-5-4b-non-reasoning.svg) |
+| [Qwen3.5 27B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-27b) | 2026-02-24 | Small | Open weights | 266.77 | [SVG](plots/models/qwen3-5-27b.svg) |
+| [Qwen3.5 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-27b-non-reasoning) | 2026-02-24 | Small | Open weights | 249.95 | [SVG](plots/models/qwen3-5-27b-non-reasoning.svg) |
+| [Qwen3.5 35B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-35b-a3b) | 2026-02-24 | Small | Open weights | 245.23 | [SVG](plots/models/qwen3-5-35b-a3b.svg) |
+| [Qwen3.5 9B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-9b) | 2026-03-02 | Small | Open weights | 239.49 | [SVG](plots/models/qwen3-5-9b.svg) |
+| [Qwen3.5 35B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-35b-a3b-non-reasoning) | 2026-02-24 | Small | Open weights | 237.86 | [SVG](plots/models/qwen3-5-35b-a3b-non-reasoning.svg) |
+| [Qwen3.5 4B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-4b) | 2026-03-02 | Small | Open weights | 231.14 | [SVG](plots/models/qwen3-5-4b.svg) |
+| [Qwen3.5 9B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-9b-non-reasoning) | 2026-03-02 | Small | Open weights | 225.04 | [SVG](plots/models/qwen3-5-9b-non-reasoning.svg) |
+| [Qwen3.5 4B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-4b-non-reasoning) | 2026-03-02 | Small | Open weights | 212.65 | [SVG](plots/models/qwen3-5-4b-non-reasoning.svg) |
 
 ##### Individual plots — Qwen3.5 · Small
 
@@ -560,9 +560,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.5 122B A10B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-122b-a10b) | 2026-02-24 | Medium | Open weights | 261.28 | [SVG](plots/models/qwen3-5-122b-a10b.svg) |
-| [Qwen3.5 122B A10B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-122b-a10b-non-reasoning) | 2026-02-24 | Medium | Open weights | 249.27 | [SVG](plots/models/qwen3-5-122b-a10b-non-reasoning.svg) |
-| [Qwen3.5 Omni Flash](https://artificialanalysis.ai/models/qwen3-5-omni-flash) | 2026-03-30 | Medium | Proprietary | 223.77 | [SVG](plots/models/qwen3-5-omni-flash.svg) |
+| [Qwen3.5 122B A10B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-122b-a10b) | 2026-02-24 | Medium | Open weights | 261.29 | [SVG](plots/models/qwen3-5-122b-a10b.svg) |
+| [Qwen3.5 122B A10B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-122b-a10b-non-reasoning) | 2026-02-24 | Medium | Open weights | 249.24 | [SVG](plots/models/qwen3-5-122b-a10b-non-reasoning.svg) |
+| [Qwen3.5 Omni Flash](https://artificialanalysis.ai/models/qwen3-5-omni-flash) | 2026-03-30 | Medium | Proprietary | 223.79 | [SVG](plots/models/qwen3-5-omni-flash.svg) |
 
 ##### Individual plots — Qwen3.5 · Medium
 
@@ -584,8 +584,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.5 397B A17B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-397b-a17b) | 2026-02-16 | Large | Open weights | 271.43 | [SVG](plots/models/qwen3-5-397b-a17b.svg) |
-| [Qwen3.5 397B A17B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-397b-a17b-non-reasoning) | 2026-02-16 | Large | Open weights | 252.50 | [SVG](plots/models/qwen3-5-397b-a17b-non-reasoning.svg) |
+| [Qwen3.5 397B A17B (Reasoning)](https://artificialanalysis.ai/models/qwen3-5-397b-a17b) | 2026-02-16 | Large | Open weights | 271.45 | [SVG](plots/models/qwen3-5-397b-a17b.svg) |
+| [Qwen3.5 397B A17B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-5-397b-a17b-non-reasoning) | 2026-02-16 | Large | Open weights | 252.49 | [SVG](plots/models/qwen3-5-397b-a17b-non-reasoning.svg) |
 | [Qwen3.5 Omni Plus](https://artificialanalysis.ai/models/qwen3-5-omni-plus) | 2026-03-30 | Large | Proprietary | 249.12 | [SVG](plots/models/qwen3-5-omni-plus.svg) |
 
 ##### Individual plots — Qwen3.5 · Large
@@ -608,12 +608,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.6 Max Preview](https://artificialanalysis.ai/models/qwen3-6-max) | 2026-04-20 | Unclassified | Proprietary | 296.11 | [SVG](plots/models/qwen3-6-max.svg) |
-| [Qwen3.6 Plus](https://artificialanalysis.ai/models/qwen3-6-plus) | 2026-04-02 | Large | Proprietary | 282.41 | [SVG](plots/models/qwen3-6-plus.svg) |
-| [Qwen3.6 27B (Reasoning)](https://artificialanalysis.ai/models/qwen3-6-27b) | 2026-04-22 | Small | Open weights | 270.84 | [SVG](plots/models/qwen3-6-27b.svg) |
-| [Qwen3.6 35B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-6-35b-a3b) | 2026-04-16 | Small | Open weights | 260.13 | [SVG](plots/models/qwen3-6-35b-a3b.svg) |
-| [Qwen3.6 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-6-27b-non-reasoning) | 2026-04-22 | Small | Open weights | 256.90 | [SVG](plots/models/qwen3-6-27b-non-reasoning.svg) |
-| [Qwen3.6 35B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-6-35b-a3b-non-reasoning) | 2026-04-16 | Small | Open weights | 245.74 | [SVG](plots/models/qwen3-6-35b-a3b-non-reasoning.svg) |
+| [Qwen3.6 Max Preview](https://artificialanalysis.ai/models/qwen3-6-max) | 2026-04-20 | Unclassified | Proprietary | 296.08 | [SVG](plots/models/qwen3-6-max.svg) |
+| [Qwen3.6 Plus](https://artificialanalysis.ai/models/qwen3-6-plus) | 2026-04-02 | Large | Proprietary | 282.40 | [SVG](plots/models/qwen3-6-plus.svg) |
+| [Qwen3.6 27B (Reasoning)](https://artificialanalysis.ai/models/qwen3-6-27b) | 2026-04-22 | Small | Open weights | 270.77 | [SVG](plots/models/qwen3-6-27b.svg) |
+| [Qwen3.6 35B A3B (Reasoning)](https://artificialanalysis.ai/models/qwen3-6-35b-a3b) | 2026-04-16 | Small | Open weights | 260.10 | [SVG](plots/models/qwen3-6-35b-a3b.svg) |
+| [Qwen3.6 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-6-27b-non-reasoning) | 2026-04-22 | Small | Open weights | 256.82 | [SVG](plots/models/qwen3-6-27b-non-reasoning.svg) |
+| [Qwen3.6 35B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-6-35b-a3b-non-reasoning) | 2026-04-16 | Small | Open weights | 245.66 | [SVG](plots/models/qwen3-6-35b-a3b-non-reasoning.svg) |
 
 ##### Individual plots — Qwen3.6
 
@@ -647,8 +647,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.7 Max](https://artificialanalysis.ai/models/qwen3-7-max) | 2026-05-19 | Large | Proprietary | 292.11 | [SVG](plots/models/qwen3-7-max.svg) |
-| [Qwen3.7 Plus](https://artificialanalysis.ai/models/qwen3-7-plus) | 2026-06-01 | Medium | Proprietary | 282.73 | [SVG](plots/models/qwen3-7-plus.svg) |
+| [Qwen3.7 Max](https://artificialanalysis.ai/models/qwen3-7-max) | 2026-05-19 | Large | Proprietary | 292.15 | [SVG](plots/models/qwen3-7-max.svg) |
+| [Qwen3.7 Plus](https://artificialanalysis.ai/models/qwen3-7-plus) | 2026-06-01 | Medium | Proprietary | 282.81 | [SVG](plots/models/qwen3-7-plus.svg) |
 
 ##### Individual plots — Qwen3.7
 
@@ -666,14 +666,14 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen3.8 Max (0902)](https://artificialanalysis.ai/models/qwen3-8-max) | 2026-09-02 | Large | Proprietary | 322.02 | [SVG](plots/models/qwen3-8-max.svg) |
-| [Qwen3.8 Max](https://artificialanalysis.ai/models/qwen3-8-max-0803) | 2026-08-03 | Large | Proprietary | 319.10 | [SVG](plots/models/qwen3-8-max-0803.svg) |
-| [Qwen3.8 2.4T A95B](https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b) | 2026-08-12 | Large | Open weights | 315.55 | [SVG](plots/models/qwen3-8-2-4t-a95b.svg) |
-| [Qwen3.8-Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next) | 2026-08-26 | Large | Open weights | 313.35 | [SVG](plots/models/qwen3-8-flash-next.svg) |
-| [Qwen3.8 27B (Xhigh)](https://artificialanalysis.ai/models/qwen3-8-27b) | 2026-08-14 | Small | Open weights | 298.32 | [SVG](plots/models/qwen3-8-27b.svg) |
-| [Qwen3.8 27B (Medium)](https://artificialanalysis.ai/models/qwen3-8-27b-medium) | 2026-08-14 | Small | Open weights | 286.33 | [SVG](plots/models/qwen3-8-27b-medium.svg) |
-| [Qwen3.8 27B (Low)](https://artificialanalysis.ai/models/qwen3-8-27b-low) | 2026-08-14 | Small | Open weights | 279.90 | [SVG](plots/models/qwen3-8-27b-low.svg) |
-| [Qwen3.8 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-8-27b-non-reasoning) | 2026-08-14 | Small | Open weights | 256.04 | [SVG](plots/models/qwen3-8-27b-non-reasoning.svg) |
+| [Qwen3.8 Max (0902)](https://artificialanalysis.ai/models/qwen3-8-max) | 2026-09-02 | Large | Proprietary | 321.85 | [SVG](plots/models/qwen3-8-max.svg) |
+| [Qwen3.8 Max](https://artificialanalysis.ai/models/qwen3-8-max-0803) | 2026-08-03 | Large | Proprietary | 319.05 | [SVG](plots/models/qwen3-8-max-0803.svg) |
+| [Qwen3.8 2.4T A95B](https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b) | 2026-08-12 | Large | Open weights | 315.39 | [SVG](plots/models/qwen3-8-2-4t-a95b.svg) |
+| [Qwen3.8-Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next) | 2026-08-26 | Large | Open weights | 313.25 | [SVG](plots/models/qwen3-8-flash-next.svg) |
+| [Qwen3.8 27B (Xhigh)](https://artificialanalysis.ai/models/qwen3-8-27b) | 2026-08-14 | Small | Open weights | 298.28 | [SVG](plots/models/qwen3-8-27b.svg) |
+| [Qwen3.8 27B (Medium)](https://artificialanalysis.ai/models/qwen3-8-27b-medium) | 2026-08-14 | Small | Open weights | 286.18 | [SVG](plots/models/qwen3-8-27b-medium.svg) |
+| [Qwen3.8 27B (Low)](https://artificialanalysis.ai/models/qwen3-8-27b-low) | 2026-08-14 | Small | Open weights | 279.80 | [SVG](plots/models/qwen3-8-27b-low.svg) |
+| [Qwen3.8 27B (Non-reasoning)](https://artificialanalysis.ai/models/qwen3-8-27b-non-reasoning) | 2026-08-14 | Small | Open weights | 256.02 | [SVG](plots/models/qwen3-8-27b-non-reasoning.svg) |
 
 ##### Individual plots — Qwen3.8
 
@@ -715,10 +715,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Qwen4 Max](https://artificialanalysis.ai/models/qwen4-max) | 2026-11-16 | Large | Proprietary | 334.25 | [SVG](plots/models/qwen4-max.svg) |
-| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | 2026-12-04 | Small | Open weights | 304.74 | [SVG](plots/models/qwen4-35b-a3b.svg) |
-| [Qwen4 35B A3B (Low)](https://artificialanalysis.ai/models/qwen4-35b-a3b-low) | 2026-12-04 | Small | Open weights | 301.27 | [SVG](plots/models/qwen4-35b-a3b-low.svg) |
-| [Qwen4 35B A3B (High)](https://artificialanalysis.ai/models/qwen4-35b-a3b-high) | 2026-12-04 | Small | Open weights | 300.65 | [SVG](plots/models/qwen4-35b-a3b-high.svg) |
+| [Qwen4 Max](https://artificialanalysis.ai/models/qwen4-max) | 2026-11-16 | Large | Proprietary | 333.94 | [SVG](plots/models/qwen4-max.svg) |
+| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | 2026-12-04 | Small | Open weights | 304.68 | [SVG](plots/models/qwen4-35b-a3b.svg) |
+| [Qwen4 35B A3B (Low)](https://artificialanalysis.ai/models/qwen4-35b-a3b-low) | 2026-12-04 | Small | Open weights | 301.20 | [SVG](plots/models/qwen4-35b-a3b-low.svg) |
+| [Qwen4 35B A3B (High)](https://artificialanalysis.ai/models/qwen4-35b-a3b-high) | 2026-12-04 | Small | Open weights | 300.66 | [SVG](plots/models/qwen4-35b-a3b-high.svg) |
 | [Qwen4 35B A3B (Non-reasoning)](https://artificialanalysis.ai/models/qwen4-35b-a3b-non-reasoning) | 2026-12-04 | Small | Open weights | 267.13 | [SVG](plots/models/qwen4-35b-a3b-non-reasoning.svg) |
 
 ##### Individual plots — Qwen4
@@ -749,8 +749,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [QwQ 32B](https://artificialanalysis.ai/models/qwq-32b) | 2025-03-05 | Small | Open weights | 202.54 | [SVG](plots/models/qwq-32b.svg) |
-| [QwQ 32B-Preview](https://artificialanalysis.ai/models/QwQ-32B-Preview) | 2024-11-27 | Small | Open weights | 174.97 | [SVG](plots/models/qwq-32b-preview.svg) |
+| [QwQ 32B](https://artificialanalysis.ai/models/qwq-32b) | 2025-03-05 | Small | Open weights | 202.58 | [SVG](plots/models/qwq-32b.svg) |
+| [QwQ 32B-Preview](https://artificialanalysis.ai/models/QwQ-32B-Preview) | 2024-11-27 | Small | Open weights | 175.04 | [SVG](plots/models/qwq-32b-preview.svg) |
 
 ##### Individual plots — QwQ
 
@@ -776,16 +776,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Olmo 3.1 32B Think](https://artificialanalysis.ai/models/olmo-3-1-32b-think) | 2025-12-12 | Small | Open weights | 203.75 | [SVG](plots/models/olmo-3-1-32b-think.svg) |
-| [Olmo 3 32B Think](https://artificialanalysis.ai/models/olmo-3-32b-think) | 2025-11-20 | Small | Open weights | 198.83 | [SVG](plots/models/olmo-3-32b-think.svg) |
-| [Olmo 3 7B Think](https://artificialanalysis.ai/models/olmo-3-7b-think) | 2025-11-20 | Small | Open weights | 188.58 | [SVG](plots/models/olmo-3-7b-think.svg) |
-| [Llama 3.1 Tulu3 405B](https://artificialanalysis.ai/models/tulu3-405b) | 2025-01-30 | Large | Open weights | 163.59 | [SVG](plots/models/tulu3-405b.svg) |
-| [Olmo 3.1 32B Instruct](https://artificialanalysis.ai/models/olmo-3-1-32b-instruct) | 2026-01-13 | Small | Open weights | 161.29 | [SVG](plots/models/olmo-3-1-32b-instruct.svg) |
-| [Olmo 3 7B Instruct](https://artificialanalysis.ai/models/olmo-3-7b-instruct) | 2025-11-20 | Small | Open weights | 152.70 | [SVG](plots/models/olmo-3-7b-instruct.svg) |
-| [Molmo2-8B](https://artificialanalysis.ai/models/molmo2-8b) | 2025-12-11 | Small | Open weights | 143.25 | [SVG](plots/models/molmo2-8b.svg) |
-| [OLMo 2 32B](https://artificialanalysis.ai/models/olmo-2-32b) | 2025-03-13 | Small | Open weights | 127.74 | [SVG](plots/models/olmo-2-32b.svg) |
-| [Molmo 7B-D](https://artificialanalysis.ai/models/molmo-7b-d) | 2024-09-25 | Small | Open weights | 107.42 | [SVG](plots/models/molmo-7b-d.svg) |
-| [OLMo 2 7B](https://artificialanalysis.ai/models/olmo-2-7b) | 2024-11-26 | Small | Open weights | 102.71 | [SVG](plots/models/olmo-2-7b.svg) |
+| [Olmo 3.1 32B Think](https://artificialanalysis.ai/models/olmo-3-1-32b-think) | 2025-12-12 | Small | Open weights | 203.79 | [SVG](plots/models/olmo-3-1-32b-think.svg) |
+| [Olmo 3 32B Think](https://artificialanalysis.ai/models/olmo-3-32b-think) | 2025-11-20 | Small | Open weights | 198.87 | [SVG](plots/models/olmo-3-32b-think.svg) |
+| [Olmo 3 7B Think](https://artificialanalysis.ai/models/olmo-3-7b-think) | 2025-11-20 | Small | Open weights | 188.63 | [SVG](plots/models/olmo-3-7b-think.svg) |
+| [Llama 3.1 Tulu3 405B](https://artificialanalysis.ai/models/tulu3-405b) | 2025-01-30 | Large | Open weights | 163.66 | [SVG](plots/models/tulu3-405b.svg) |
+| [Olmo 3.1 32B Instruct](https://artificialanalysis.ai/models/olmo-3-1-32b-instruct) | 2026-01-13 | Small | Open weights | 161.37 | [SVG](plots/models/olmo-3-1-32b-instruct.svg) |
+| [Olmo 3 7B Instruct](https://artificialanalysis.ai/models/olmo-3-7b-instruct) | 2025-11-20 | Small | Open weights | 152.79 | [SVG](plots/models/olmo-3-7b-instruct.svg) |
+| [Molmo2-8B](https://artificialanalysis.ai/models/molmo2-8b) | 2025-12-11 | Small | Open weights | 143.35 | [SVG](plots/models/molmo2-8b.svg) |
+| [OLMo 2 32B](https://artificialanalysis.ai/models/olmo-2-32b) | 2025-03-13 | Small | Open weights | 127.85 | [SVG](plots/models/olmo-2-32b.svg) |
+| [Molmo 7B-D](https://artificialanalysis.ai/models/molmo-7b-d) | 2024-09-25 | Small | Open weights | 107.56 | [SVG](plots/models/molmo-7b-d.svg) |
+| [OLMo 2 7B](https://artificialanalysis.ai/models/olmo-2-7b) | 2024-11-26 | Small | Open weights | 102.85 | [SVG](plots/models/olmo-2-7b.svg) |
 
 ##### Individual plots — All models
 
@@ -843,21 +843,21 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Amazon Ergo](https://artificialanalysis.ai/models/amazon-ergo) | 2026-12-01 | Large | Open weights | 326.53 | [SVG](plots/models/amazon-ergo.svg) |
-| [Nova 2.0 Pro Preview (Medium)](https://artificialanalysis.ai/models/nova-2-0-pro-reasoning-medium) | 2025-11-27 | Large | Proprietary | 244.12 | [SVG](plots/models/nova-2-0-pro-reasoning-medium.svg) |
+| [Amazon Ergo](https://artificialanalysis.ai/models/amazon-ergo) | 2026-12-01 | Large | Open weights | 326.17 | [SVG](plots/models/amazon-ergo.svg) |
+| [Nova 2.0 Pro Preview (Medium)](https://artificialanalysis.ai/models/nova-2-0-pro-reasoning-medium) | 2025-11-27 | Large | Proprietary | 244.14 | [SVG](plots/models/nova-2-0-pro-reasoning-medium.svg) |
 | [Nova 2.0 Lite (High)](https://artificialanalysis.ai/models/nova-2-0-lite-reasoning) | 2025-10-29 | Medium | Proprietary | 234.28 | [SVG](plots/models/nova-2-0-lite-reasoning.svg) |
-| [Nova 2.0 Lite (Medium)](https://artificialanalysis.ai/models/nova-2-0-lite-reasoning-medium) | 2025-10-29 | Medium | Proprietary | 232.55 | [SVG](plots/models/nova-2-0-lite-reasoning-medium.svg) |
-| [Nova 2.0 Omni (Medium)](https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-medium) | 2025-11-26 | Unclassified | Proprietary | 229.52 | [SVG](plots/models/nova-2-0-omni-reasoning-medium.svg) |
-| [Nova 2.0 Pro Preview (Low)](https://artificialanalysis.ai/models/nova-2-0-pro-reasoning-low) | 2025-11-27 | Large | Proprietary | 229.45 | [SVG](plots/models/nova-2-0-pro-reasoning-low.svg) |
-| [Nova 2.0 Omni (Low)](https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-low) | 2025-11-26 | Unclassified | Proprietary | 213.53 | [SVG](plots/models/nova-2-0-omni-reasoning-low.svg) |
-| [Nova 2.0 Lite (Low)](https://artificialanalysis.ai/models/nova-2-0-lite-reasoning-low) | 2025-10-29 | Medium | Proprietary | 207.55 | [SVG](plots/models/nova-2-0-lite-reasoning-low.svg) |
-| [Nova 2.0 Pro Preview (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-pro) | 2025-11-27 | Large | Proprietary | 196.51 | [SVG](plots/models/nova-2-0-pro.svg) |
-| [Nova 2.0 Lite (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-lite) | 2025-10-29 | Medium | Proprietary | 182.35 | [SVG](plots/models/nova-2-0-lite.svg) |
-| [Nova 2.0 Omni (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-omni) | 2025-11-26 | Unclassified | Proprietary | 178.62 | [SVG](plots/models/nova-2-0-omni.svg) |
-| [Nova Premier](https://artificialanalysis.ai/models/nova-premier) | 2025-04-30 | Unclassified | Proprietary | 172.77 | [SVG](plots/models/nova-premier.svg) |
-| [Nova Pro](https://artificialanalysis.ai/models/nova-pro) | 2024-12-03 | Large | Proprietary | 157.05 | [SVG](plots/models/nova-pro.svg) |
-| [Nova Lite](https://artificialanalysis.ai/models/nova-lite) | 2024-12-03 | Small | Proprietary | 150.12 | [SVG](plots/models/nova-lite.svg) |
-| [Nova Micro](https://artificialanalysis.ai/models/nova-micro) | 2024-12-03 | Small | Proprietary | 141.58 | [SVG](plots/models/nova-micro.svg) |
+| [Nova 2.0 Lite (Medium)](https://artificialanalysis.ai/models/nova-2-0-lite-reasoning-medium) | 2025-10-29 | Medium | Proprietary | 232.56 | [SVG](plots/models/nova-2-0-lite-reasoning-medium.svg) |
+| [Nova 2.0 Omni (Medium)](https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-medium) | 2025-11-26 | Unclassified | Proprietary | 229.53 | [SVG](plots/models/nova-2-0-omni-reasoning-medium.svg) |
+| [Nova 2.0 Pro Preview (Low)](https://artificialanalysis.ai/models/nova-2-0-pro-reasoning-low) | 2025-11-27 | Large | Proprietary | 229.46 | [SVG](plots/models/nova-2-0-pro-reasoning-low.svg) |
+| [Nova 2.0 Omni (Low)](https://artificialanalysis.ai/models/nova-2-0-omni-reasoning-low) | 2025-11-26 | Unclassified | Proprietary | 213.55 | [SVG](plots/models/nova-2-0-omni-reasoning-low.svg) |
+| [Nova 2.0 Lite (Low)](https://artificialanalysis.ai/models/nova-2-0-lite-reasoning-low) | 2025-10-29 | Medium | Proprietary | 207.58 | [SVG](plots/models/nova-2-0-lite-reasoning-low.svg) |
+| [Nova 2.0 Pro Preview (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-pro) | 2025-11-27 | Large | Proprietary | 196.54 | [SVG](plots/models/nova-2-0-pro.svg) |
+| [Nova 2.0 Lite (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-lite) | 2025-10-29 | Medium | Proprietary | 182.40 | [SVG](plots/models/nova-2-0-lite.svg) |
+| [Nova 2.0 Omni (Non-reasoning)](https://artificialanalysis.ai/models/nova-2-0-omni) | 2025-11-26 | Unclassified | Proprietary | 178.68 | [SVG](plots/models/nova-2-0-omni.svg) |
+| [Nova Premier](https://artificialanalysis.ai/models/nova-premier) | 2025-04-30 | Unclassified | Proprietary | 172.83 | [SVG](plots/models/nova-premier.svg) |
+| [Nova Pro](https://artificialanalysis.ai/models/nova-pro) | 2024-12-03 | Large | Proprietary | 157.13 | [SVG](plots/models/nova-pro.svg) |
+| [Nova Lite](https://artificialanalysis.ai/models/nova-lite) | 2024-12-03 | Small | Proprietary | 150.21 | [SVG](plots/models/nova-lite.svg) |
+| [Nova Micro](https://artificialanalysis.ai/models/nova-micro) | 2024-12-03 | Small | Proprietary | 141.68 | [SVG](plots/models/nova-micro.svg) |
 
 ##### Individual plots — All models
 
@@ -925,7 +925,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-anthropic"></a>
 <details>
-<summary><strong>Anthropic</strong> — 67 models · 27 group plots</summary>
+<summary><strong>Anthropic</strong> — 77 models · 29 group plots</summary>
 
 ### Anthropic
 
@@ -935,7 +935,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 2.0](https://artificialanalysis.ai/models/claude-2) | 2023-07-11 | Unclassified | Proprietary | 129.92 | [SVG](plots/models/claude-2.svg) |
+| [Claude 2.0](https://artificialanalysis.ai/models/claude-2) | 2023-07-11 | Unclassified | Proprietary | 130.04 | [SVG](plots/models/claude-2.svg) |
 
 ##### Individual plots — Claude 2.0
 
@@ -949,7 +949,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 2.1](https://artificialanalysis.ai/models/claude-21) | 2023-11-21 | Unclassified | Proprietary | 117.48 | [SVG](plots/models/claude-21.svg) |
+| [Claude 2.1](https://artificialanalysis.ai/models/claude-21) | 2023-11-21 | Unclassified | Proprietary | 117.61 | [SVG](plots/models/claude-21.svg) |
 
 ##### Individual plots — Claude 2.1
 
@@ -963,7 +963,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3 Haiku](https://artificialanalysis.ai/models/claude-3-haiku) | 2024-03-04 | Medium | Proprietary | 139.20 | [SVG](plots/models/claude-3-haiku.svg) |
+| [Claude 3 Haiku](https://artificialanalysis.ai/models/claude-3-haiku) | 2024-03-04 | Medium | Proprietary | 139.31 | [SVG](plots/models/claude-3-haiku.svg) |
 
 ##### Individual plots — Claude 3 Haiku
 
@@ -977,7 +977,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3 Opus](https://artificialanalysis.ai/models/claude-3-opus) | 2024-03-04 | Large | Proprietary | 152.85 | [SVG](plots/models/claude-3-opus.svg) |
+| [Claude 3 Opus](https://artificialanalysis.ai/models/claude-3-opus) | 2024-03-04 | Large | Proprietary | 152.94 | [SVG](plots/models/claude-3-opus.svg) |
 
 ##### Individual plots — Claude 3 Opus
 
@@ -991,7 +991,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3 Sonnet](https://artificialanalysis.ai/models/claude-3-sonnet) | 2024-03-04 | Unclassified | Proprietary | 136.14 | [SVG](plots/models/claude-3-sonnet.svg) |
+| [Claude 3 Sonnet](https://artificialanalysis.ai/models/claude-3-sonnet) | 2024-03-04 | Unclassified | Proprietary | 136.25 | [SVG](plots/models/claude-3-sonnet.svg) |
 
 ##### Individual plots — Claude 3 Sonnet
 
@@ -1005,7 +1005,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3.5 Haiku](https://artificialanalysis.ai/models/claude-3-5-haiku) | 2024-10-22 | Unclassified | Proprietary | 161.03 | [SVG](plots/models/claude-3-5-haiku.svg) |
+| [Claude 3.5 Haiku](https://artificialanalysis.ai/models/claude-3-5-haiku) | 2024-10-22 | Unclassified | Proprietary | 161.10 | [SVG](plots/models/claude-3-5-haiku.svg) |
 
 ##### Individual plots — Claude 3.5 Haiku
 
@@ -1019,8 +1019,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | 2024-10-22 | Large | Proprietary | 170.27 | [SVG](plots/models/claude-35-sonnet.svg) |
-| [Claude 3.5 Sonnet (June '24)](https://artificialanalysis.ai/models/claude-35-sonnet-june-24) | 2024-06-21 | Large | Proprietary | 160.89 | [SVG](plots/models/claude-35-sonnet-june-24.svg) |
+| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | 2024-10-22 | Large | Proprietary | 170.33 | [SVG](plots/models/claude-35-sonnet.svg) |
+| [Claude 3.5 Sonnet (June '24)](https://artificialanalysis.ai/models/claude-35-sonnet-june-24) | 2024-06-21 | Large | Proprietary | 160.97 | [SVG](plots/models/claude-35-sonnet-june-24.svg) |
 
 ##### Individual plots — Claude 3.5 Sonnet
 
@@ -1038,8 +1038,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 3.7 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-3-7-sonnet-thinking) | 2025-02-24 | Unclassified | Proprietary | 206.74 | [SVG](plots/models/claude-3-7-sonnet-thinking.svg) |
-| [Claude 3.7 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-3-7-sonnet) | 2025-02-24 | Large | Proprietary | 189.90 | [SVG](plots/models/claude-3-7-sonnet.svg) |
+| [Claude 3.7 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-3-7-sonnet-thinking) | 2025-02-24 | Unclassified | Proprietary | 206.77 | [SVG](plots/models/claude-3-7-sonnet-thinking.svg) |
+| [Claude 3.7 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-3-7-sonnet) | 2025-02-24 | Large | Proprietary | 189.94 | [SVG](plots/models/claude-3-7-sonnet.svg) |
 
 ##### Individual plots — Claude 3.7 Sonnet
 
@@ -1057,8 +1057,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 4 Opus (Reasoning)](https://artificialanalysis.ai/models/claude-4-opus-thinking) | 2025-05-22 | Large | Proprietary | 233.89 | [SVG](plots/models/claude-4-opus-thinking.svg) |
-| [Claude 4 Opus (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-opus) | 2025-05-22 | Large | Proprietary | 199.10 | [SVG](plots/models/claude-4-opus.svg) |
+| [Claude 4 Opus (Reasoning)](https://artificialanalysis.ai/models/claude-4-opus-thinking) | 2025-05-22 | Large | Proprietary | 233.90 | [SVG](plots/models/claude-4-opus-thinking.svg) |
+| [Claude 4 Opus (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-opus) | 2025-05-22 | Large | Proprietary | 199.14 | [SVG](plots/models/claude-4-opus.svg) |
 
 ##### Individual plots — Claude 4 Opus
 
@@ -1076,8 +1076,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 4 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-4-sonnet-thinking) | 2025-05-22 | Unclassified | Proprietary | 237.62 | [SVG](plots/models/claude-4-sonnet-thinking.svg) |
-| [Claude 4 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-sonnet) | 2025-05-22 | Unclassified | Proprietary | 201.75 | [SVG](plots/models/claude-4-sonnet.svg) |
+| [Claude 4 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-4-sonnet-thinking) | 2025-05-22 | Unclassified | Proprietary | 237.59 | [SVG](plots/models/claude-4-sonnet-thinking.svg) |
+| [Claude 4 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-sonnet) | 2025-05-22 | Unclassified | Proprietary | 201.78 | [SVG](plots/models/claude-4-sonnet.svg) |
 
 ##### Individual plots — Claude 4 Sonnet
 
@@ -1109,8 +1109,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 4.5 Haiku (Reasoning)](https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning) | 2025-10-15 | Large | Proprietary | 245.49 | [SVG](plots/models/claude-4-5-haiku-reasoning.svg) |
-| [Claude 4.5 Haiku (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-5-haiku) | 2025-10-15 | Large | Proprietary | 206.38 | [SVG](plots/models/claude-4-5-haiku.svg) |
+| [Claude 4.5 Haiku (Reasoning)](https://artificialanalysis.ai/models/claude-4-5-haiku-reasoning) | 2025-10-15 | Large | Proprietary | 245.53 | [SVG](plots/models/claude-4-5-haiku-reasoning.svg) |
+| [Claude 4.5 Haiku (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-5-haiku) | 2025-10-15 | Large | Proprietary | 206.41 | [SVG](plots/models/claude-4-5-haiku.svg) |
 
 ##### Individual plots — Claude 4.5 Haiku
 
@@ -1128,8 +1128,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude 4.5 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-4-5-sonnet-thinking) | 2025-09-29 | Large | Proprietary | 261.62 | [SVG](plots/models/claude-4-5-sonnet-thinking.svg) |
-| [Claude 4.5 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-5-sonnet) | 2025-09-29 | Large | Proprietary | 222.75 | [SVG](plots/models/claude-4-5-sonnet.svg) |
+| [Claude 4.5 Sonnet (Reasoning)](https://artificialanalysis.ai/models/claude-4-5-sonnet-thinking) | 2025-09-29 | Large | Proprietary | 261.54 | [SVG](plots/models/claude-4-5-sonnet-thinking.svg) |
+| [Claude 4.5 Sonnet (Non-reasoning)](https://artificialanalysis.ai/models/claude-4-5-sonnet) | 2025-09-29 | Large | Proprietary | 222.77 | [SVG](plots/models/claude-4-5-sonnet.svg) |
 
 ##### Individual plots — Claude 4.5 Sonnet
 
@@ -1161,11 +1161,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Fable 5.1 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1) | 2026-09-01 | Large | Proprietary | 343.23 | [SVG](plots/models/claude-fable-5-1.svg) |
-| [Claude Fable 5.1 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-xhigh) | 2026-09-01 | Large | Proprietary | 343.19 | [SVG](plots/models/claude-fable-5-1-xhigh.svg) |
-| [Claude Fable 5.1 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-high) | 2026-09-01 | Large | Proprietary | 339.67 | [SVG](plots/models/claude-fable-5-1-high.svg) |
-| [Claude Fable 5.1 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-medium) | 2026-09-01 | Large | Proprietary | 334.33 | [SVG](plots/models/claude-fable-5-1-medium.svg) |
-| [Claude Fable 5.1 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-low) | 2026-09-01 | Large | Proprietary | 329.49 | [SVG](plots/models/claude-fable-5-1-low.svg) |
+| [Claude Fable 5.1 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-xhigh) | 2026-09-01 | Large | Proprietary | 343.00 | [SVG](plots/models/claude-fable-5-1-xhigh.svg) |
+| [Claude Fable 5.1 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1) | 2026-09-01 | Large | Proprietary | 342.99 | [SVG](plots/models/claude-fable-5-1.svg) |
+| [Claude Fable 5.1 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-high) | 2026-09-01 | Large | Proprietary | 339.48 | [SVG](plots/models/claude-fable-5-1-high.svg) |
+| [Claude Fable 5.1 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-medium) | 2026-09-01 | Large | Proprietary | 334.23 | [SVG](plots/models/claude-fable-5-1-medium.svg) |
+| [Claude Fable 5.1 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-1-low) | 2026-09-01 | Large | Proprietary | 329.48 | [SVG](plots/models/claude-fable-5-1-low.svg) |
 
 ##### Individual plots — Claude Fable 5.1
 
@@ -1195,11 +1195,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 2026-11-09 | Large | Proprietary | 366.24 | [SVG](plots/models/claude-fable-5-2.svg) |
-| [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | 2026-11-09 | Large | Proprietary | 362.14 | [SVG](plots/models/claude-fable-5-2-xhigh.svg) |
-| [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 2026-11-09 | Large | Proprietary | 360.66 | [SVG](plots/models/claude-fable-5-2-high.svg) |
-| [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 2026-11-09 | Large | Proprietary | 352.94 | [SVG](plots/models/claude-fable-5-2-medium.svg) |
-| [Claude Fable 5.2 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-low) | 2026-11-09 | Large | Proprietary | 349.31 | [SVG](plots/models/claude-fable-5-2-low.svg) |
+| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | 2026-11-09 | Large | Proprietary | 366.40 | [SVG](plots/models/claude-fable-5-2.svg) |
+| [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | 2026-11-09 | Large | Proprietary | 362.21 | [SVG](plots/models/claude-fable-5-2-xhigh.svg) |
+| [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | 2026-11-09 | Large | Proprietary | 360.57 | [SVG](plots/models/claude-fable-5-2-high.svg) |
+| [Claude Fable 5.2 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-medium) | 2026-11-09 | Large | Proprietary | 352.80 | [SVG](plots/models/claude-fable-5-2-medium.svg) |
+| [Claude Fable 5.2 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-low) | 2026-11-09 | Large | Proprietary | 349.26 | [SVG](plots/models/claude-fable-5-2-low.svg) |
 
 ##### Individual plots — Claude Fable 5.2
 
@@ -1229,11 +1229,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 2026-10-07 | Medium | Proprietary | 326.55 | [SVG](plots/models/claude-haiku-5-5.svg) |
-| [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 2026-10-07 | Medium | Proprietary | 322.30 | [SVG](plots/models/claude-haiku-5-5-xhigh.svg) |
-| [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 2026-10-07 | Medium | Proprietary | 316.01 | [SVG](plots/models/claude-haiku-5-5-high.svg) |
-| [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 2026-10-07 | Medium | Proprietary | 308.11 | [SVG](plots/models/claude-haiku-5-5-medium.svg) |
-| [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 2026-10-07 | Medium | Proprietary | 296.12 | [SVG](plots/models/claude-haiku-5-5-low.svg) |
+| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | 2026-10-07 | Medium | Proprietary | 326.50 | [SVG](plots/models/claude-haiku-5-5.svg) |
+| [Claude Haiku 5.5 (Xhigh)](https://artificialanalysis.ai/models/claude-haiku-5-5-xhigh) | 2026-10-07 | Medium | Proprietary | 322.26 | [SVG](plots/models/claude-haiku-5-5-xhigh.svg) |
+| [Claude Haiku 5.5 (High)](https://artificialanalysis.ai/models/claude-haiku-5-5-high) | 2026-10-07 | Medium | Proprietary | 316.02 | [SVG](plots/models/claude-haiku-5-5-high.svg) |
+| [Claude Haiku 5.5 (Medium)](https://artificialanalysis.ai/models/claude-haiku-5-5-medium) | 2026-10-07 | Medium | Proprietary | 308.13 | [SVG](plots/models/claude-haiku-5-5-medium.svg) |
+| [Claude Haiku 5.5 (Low)](https://artificialanalysis.ai/models/claude-haiku-5-5-low) | 2026-10-07 | Medium | Proprietary | 296.25 | [SVG](plots/models/claude-haiku-5-5-low.svg) |
 
 ##### Individual plots — Claude Haiku 5.5
 
@@ -1263,7 +1263,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Instant](https://artificialanalysis.ai/models/claude-instant) | 2023-03-14 | Unclassified | Proprietary | 101.49 | [SVG](plots/models/claude-instant.svg) |
+| [Claude Instant](https://artificialanalysis.ai/models/claude-instant) | 2023-03-14 | Unclassified | Proprietary | 101.64 | [SVG](plots/models/claude-instant.svg) |
 
 ##### Individual plots — Claude Instant
 
@@ -1277,8 +1277,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 4.5 (Reasoning)](https://artificialanalysis.ai/models/claude-opus-4-5-thinking) | 2025-11-24 | Large | Proprietary | 283.54 | [SVG](plots/models/claude-opus-4-5-thinking.svg) |
-| [Claude Opus 4.5 (Non-reasoning)](https://artificialanalysis.ai/models/claude-opus-4-5) | 2025-11-24 | Large | Proprietary | 250.85 | [SVG](plots/models/claude-opus-4-5.svg) |
+| [Claude Opus 4.5 (Reasoning)](https://artificialanalysis.ai/models/claude-opus-4-5-thinking) | 2025-11-24 | Large | Proprietary | 283.51 | [SVG](plots/models/claude-opus-4-5-thinking.svg) |
+| [Claude Opus 4.5 (Non-reasoning)](https://artificialanalysis.ai/models/claude-opus-4-5) | 2025-11-24 | Large | Proprietary | 250.84 | [SVG](plots/models/claude-opus-4-5.svg) |
 
 ##### Individual plots — Claude Opus 4.5
 
@@ -1296,8 +1296,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 4.6 (Max)](https://artificialanalysis.ai/models/claude-opus-4-6-adaptive) | 2026-02-05 | Large | Proprietary | 295.08 | [SVG](plots/models/claude-opus-4-6-adaptive.svg) |
-| [Claude Opus 4.6 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-opus-4-6) | 2026-02-05 | Large | Proprietary | 273.86 | [SVG](plots/models/claude-opus-4-6.svg) |
+| [Claude Opus 4.6 (Max)](https://artificialanalysis.ai/models/claude-opus-4-6-adaptive) | 2026-02-05 | Large | Proprietary | 295.05 | [SVG](plots/models/claude-opus-4-6-adaptive.svg) |
+| [Claude Opus 4.6 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-opus-4-6) | 2026-02-05 | Large | Proprietary | 273.84 | [SVG](plots/models/claude-opus-4-6.svg) |
 
 ##### Individual plots — Claude Opus 4.6
 
@@ -1315,8 +1315,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 4.7 (Max)](https://artificialanalysis.ai/models/claude-opus-4-7) | 2026-04-16 | Large | Proprietary | 311.23 | [SVG](plots/models/claude-opus-4-7.svg) |
-| [Claude Opus 4.7 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-opus-4-7-non-reasoning) | 2026-04-16 | Large | Proprietary | 285.74 | [SVG](plots/models/claude-opus-4-7-non-reasoning.svg) |
+| [Claude Opus 4.7 (Max)](https://artificialanalysis.ai/models/claude-opus-4-7) | 2026-04-16 | Large | Proprietary | 311.26 | [SVG](plots/models/claude-opus-4-7.svg) |
+| [Claude Opus 4.7 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-opus-4-7-non-reasoning) | 2026-04-16 | Large | Proprietary | 285.68 | [SVG](plots/models/claude-opus-4-7-non-reasoning.svg) |
 
 ##### Individual plots — Claude Opus 4.7
 
@@ -1334,7 +1334,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 4.8 (Max)](https://artificialanalysis.ai/models/claude-opus-4-8) | 2026-05-28 | Large | Proprietary | 317.24 | [SVG](plots/models/claude-opus-4-8.svg) |
+| [Claude Opus 4.8 (Max)](https://artificialanalysis.ai/models/claude-opus-4-8) | 2026-05-28 | Large | Proprietary | 317.29 | [SVG](plots/models/claude-opus-4-8.svg) |
 
 ##### Individual plots — Claude Opus 4.8
 
@@ -1348,11 +1348,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 5 (Max)](https://artificialanalysis.ai/models/claude-opus-5) | 2026-07-24 | Large | Proprietary | 334.99 | [SVG](plots/models/claude-opus-5.svg) |
-| [Claude Opus 5 (Xhigh)](https://artificialanalysis.ai/models/claude-opus-5-xhigh) | 2026-07-24 | Large | Proprietary | 332.60 | [SVG](plots/models/claude-opus-5-xhigh.svg) |
+| [Claude Opus 5 (Max)](https://artificialanalysis.ai/models/claude-opus-5) | 2026-07-24 | Large | Proprietary | 334.71 | [SVG](plots/models/claude-opus-5.svg) |
+| [Claude Opus 5 (Xhigh)](https://artificialanalysis.ai/models/claude-opus-5-xhigh) | 2026-07-24 | Large | Proprietary | 332.52 | [SVG](plots/models/claude-opus-5-xhigh.svg) |
 | [Claude Opus 5 (High)](https://artificialanalysis.ai/models/claude-opus-5-high) | 2026-07-24 | Large | Proprietary | 330.43 | [SVG](plots/models/claude-opus-5-high.svg) |
-| [Claude Opus 5 (Medium)](https://artificialanalysis.ai/models/claude-opus-5-medium) | 2026-07-24 | Large | Proprietary | 324.26 | [SVG](plots/models/claude-opus-5-medium.svg) |
-| [Claude Opus 5 (Low)](https://artificialanalysis.ai/models/claude-opus-5-low) | 2026-07-24 | Large | Proprietary | 314.73 | [SVG](plots/models/claude-opus-5-low.svg) |
+| [Claude Opus 5 (Medium)](https://artificialanalysis.ai/models/claude-opus-5-medium) | 2026-07-24 | Large | Proprietary | 324.32 | [SVG](plots/models/claude-opus-5-medium.svg) |
+| [Claude Opus 5 (Low)](https://artificialanalysis.ai/models/claude-opus-5-low) | 2026-07-24 | Large | Proprietary | 314.80 | [SVG](plots/models/claude-opus-5-low.svg) |
 
 ##### Individual plots — Claude Opus 5
 
@@ -1382,11 +1382,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | 2026-09-22 | Large | Proprietary | 354.36 | [SVG](plots/models/claude-opus-5-5-xhigh.svg) |
-| [Claude Opus 5.5 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5) | 2026-09-22 | Large | Proprietary | 353.84 | [SVG](plots/models/claude-opus-5-5.svg) |
-| [Claude Opus 5.5 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-high) | 2026-09-22 | Large | Proprietary | 346.35 | [SVG](plots/models/claude-opus-5-5-high.svg) |
-| [Claude Opus 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-medium) | 2026-09-22 | Large | Proprietary | 342.80 | [SVG](plots/models/claude-opus-5-5-medium.svg) |
-| [Claude Opus 5.5 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-low) | 2026-09-22 | Large | Proprietary | 327.93 | [SVG](plots/models/claude-opus-5-5-low.svg) |
+| [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | 2026-09-22 | Large | Proprietary | 353.95 | [SVG](plots/models/claude-opus-5-5-xhigh.svg) |
+| [Claude Opus 5.5 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5) | 2026-09-22 | Large | Proprietary | 353.64 | [SVG](plots/models/claude-opus-5-5.svg) |
+| [Claude Opus 5.5 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-high) | 2026-09-22 | Large | Proprietary | 346.16 | [SVG](plots/models/claude-opus-5-5-high.svg) |
+| [Claude Opus 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-medium) | 2026-09-22 | Large | Proprietary | 342.66 | [SVG](plots/models/claude-opus-5-5-medium.svg) |
+| [Claude Opus 5.5 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-low) | 2026-09-22 | Large | Proprietary | 328.10 | [SVG](plots/models/claude-opus-5-5-low.svg) |
 
 ##### Individual plots — Claude Opus 5.5
 
@@ -1410,15 +1410,49 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Claude Opus 5.5 (Xhigh, Default Fallback) Progress Index history](plots/models/claude-opus-5-5-xhigh.svg)
 
+#### Claude Opus 5.6
+
+![Anthropic Claude Opus 5.6](plots/creators/anthropic/claude-opus-5.6.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Claude Opus 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6) | 2026-12-21 | Large | Proprietary | 366.77 | [SVG](plots/models/claude-opus-5-6.svg) |
+| [Claude Opus 5.6 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-xhigh) | 2026-12-21 | Large | Proprietary | 363.72 | [SVG](plots/models/claude-opus-5-6-xhigh.svg) |
+| [Claude Opus 5.6 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-high) | 2026-12-21 | Large | Proprietary | 361.90 | [SVG](plots/models/claude-opus-5-6-high.svg) |
+| [Claude Opus 5.6 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-medium) | 2026-12-21 | Large | Proprietary | 359.44 | [SVG](plots/models/claude-opus-5-6-medium.svg) |
+| [Claude Opus 5.6 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-low) | 2026-12-21 | Large | Proprietary | 359.14 | [SVG](plots/models/claude-opus-5-6-low.svg) |
+
+##### Individual plots — Claude Opus 5.6
+
+###### Claude Opus 5.6 (High, Default Fallback)
+
+![Claude Opus 5.6 (High, Default Fallback) Progress Index history](plots/models/claude-opus-5-6-high.svg)
+
+###### Claude Opus 5.6 (Low, Default Fallback)
+
+![Claude Opus 5.6 (Low, Default Fallback) Progress Index history](plots/models/claude-opus-5-6-low.svg)
+
+###### Claude Opus 5.6 (Max, Default Fallback)
+
+![Claude Opus 5.6 (Max, Default Fallback) Progress Index history](plots/models/claude-opus-5-6.svg)
+
+###### Claude Opus 5.6 (Medium, Default Fallback)
+
+![Claude Opus 5.6 (Medium, Default Fallback) Progress Index history](plots/models/claude-opus-5-6-medium.svg)
+
+###### Claude Opus 5.6 (Xhigh, Default Fallback)
+
+![Claude Opus 5.6 (Xhigh, Default Fallback) Progress Index history](plots/models/claude-opus-5-6-xhigh.svg)
+
 #### Claude Sonnet 4.6
 
 ![Anthropic Claude Sonnet 4.6](plots/creators/anthropic/claude-sonnet-4.6.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Sonnet 4.6 (Max)](https://artificialanalysis.ai/models/claude-sonnet-4-6-adaptive) | 2026-02-17 | Large | Proprietary | 291.75 | [SVG](plots/models/claude-sonnet-4-6-adaptive.svg) |
-| [Claude Sonnet 4.6 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-sonnet-4-6) | 2026-02-17 | Large | Proprietary | 266.66 | [SVG](plots/models/claude-sonnet-4-6.svg) |
-| [Claude Sonnet 4.6 (Non-reasoning, Low)](https://artificialanalysis.ai/models/claude-sonnet-4-6-non-reasoning-low-effort) | 2026-02-17 | Large | Proprietary | 260.92 | [SVG](plots/models/claude-sonnet-4-6-non-reasoning-low-effort.svg) |
+| [Claude Sonnet 4.6 (Max)](https://artificialanalysis.ai/models/claude-sonnet-4-6-adaptive) | 2026-02-17 | Large | Proprietary | 291.74 | [SVG](plots/models/claude-sonnet-4-6-adaptive.svg) |
+| [Claude Sonnet 4.6 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-sonnet-4-6) | 2026-02-17 | Large | Proprietary | 266.64 | [SVG](plots/models/claude-sonnet-4-6.svg) |
+| [Claude Sonnet 4.6 (Non-reasoning, Low)](https://artificialanalysis.ai/models/claude-sonnet-4-6-non-reasoning-low-effort) | 2026-02-17 | Large | Proprietary | 260.90 | [SVG](plots/models/claude-sonnet-4-6-non-reasoning-low-effort.svg) |
 
 ##### Individual plots — Claude Sonnet 4.6
 
@@ -1440,12 +1474,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Sonnet 5 (Max)](https://artificialanalysis.ai/models/claude-sonnet-5) | 2026-06-30 | Large | Proprietary | 310.48 | [SVG](plots/models/claude-sonnet-5.svg) |
-| [Claude Sonnet 5 (Xhigh)](https://artificialanalysis.ai/models/claude-sonnet-5-xhigh) | 2026-06-30 | Large | Proprietary | 300.40 | [SVG](plots/models/claude-sonnet-5-xhigh.svg) |
-| [Claude Sonnet 5 (High)](https://artificialanalysis.ai/models/claude-sonnet-5-high) | 2026-06-30 | Large | Proprietary | 293.97 | [SVG](plots/models/claude-sonnet-5-high.svg) |
-| [Claude Sonnet 5 (Medium)](https://artificialanalysis.ai/models/claude-sonnet-5-medium) | 2026-06-30 | Large | Proprietary | 285.71 | [SVG](plots/models/claude-sonnet-5-medium.svg) |
-| [Claude Sonnet 5 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-sonnet-5-non-reasoning) | 2026-06-30 | Large | Proprietary | 280.09 | [SVG](plots/models/claude-sonnet-5-non-reasoning.svg) |
-| [Claude Sonnet 5 (Low)](https://artificialanalysis.ai/models/claude-sonnet-5-low) | 2026-06-30 | Large | Proprietary | 274.53 | [SVG](plots/models/claude-sonnet-5-low.svg) |
+| [Claude Sonnet 5 (Max)](https://artificialanalysis.ai/models/claude-sonnet-5) | 2026-06-30 | Large | Proprietary | 310.54 | [SVG](plots/models/claude-sonnet-5.svg) |
+| [Claude Sonnet 5 (Xhigh)](https://artificialanalysis.ai/models/claude-sonnet-5-xhigh) | 2026-06-30 | Large | Proprietary | 300.43 | [SVG](plots/models/claude-sonnet-5-xhigh.svg) |
+| [Claude Sonnet 5 (High)](https://artificialanalysis.ai/models/claude-sonnet-5-high) | 2026-06-30 | Large | Proprietary | 294.06 | [SVG](plots/models/claude-sonnet-5-high.svg) |
+| [Claude Sonnet 5 (Medium)](https://artificialanalysis.ai/models/claude-sonnet-5-medium) | 2026-06-30 | Large | Proprietary | 285.65 | [SVG](plots/models/claude-sonnet-5-medium.svg) |
+| [Claude Sonnet 5 (Non-reasoning, High)](https://artificialanalysis.ai/models/claude-sonnet-5-non-reasoning) | 2026-06-30 | Large | Proprietary | 280.00 | [SVG](plots/models/claude-sonnet-5-non-reasoning.svg) |
+| [Claude Sonnet 5 (Low)](https://artificialanalysis.ai/models/claude-sonnet-5-low) | 2026-06-30 | Large | Proprietary | 274.43 | [SVG](plots/models/claude-sonnet-5-low.svg) |
 
 ##### Individual plots — Claude Sonnet 5
 
@@ -1479,11 +1513,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Claude Sonnet 5.5 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5) | 2026-09-28 | Large | Proprietary | 351.05 | [SVG](plots/models/claude-sonnet-5-5.svg) |
-| [Claude Sonnet 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh) | 2026-09-28 | Large | Proprietary | 344.69 | [SVG](plots/models/claude-sonnet-5-5-xhigh.svg) |
-| [Claude Sonnet 5.5 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-high) | 2026-09-28 | Large | Proprietary | 334.89 | [SVG](plots/models/claude-sonnet-5-5-high.svg) |
-| [Claude Sonnet 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-medium) | 2026-09-28 | Large | Proprietary | 320.35 | [SVG](plots/models/claude-sonnet-5-5-medium.svg) |
-| [Claude Sonnet 5.5 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-low) | 2026-09-28 | Large | Proprietary | 312.53 | [SVG](plots/models/claude-sonnet-5-5-low.svg) |
+| [Claude Sonnet 5.5 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5) | 2026-09-28 | Large | Proprietary | 350.54 | [SVG](plots/models/claude-sonnet-5-5.svg) |
+| [Claude Sonnet 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-xhigh) | 2026-09-28 | Large | Proprietary | 344.33 | [SVG](plots/models/claude-sonnet-5-5-xhigh.svg) |
+| [Claude Sonnet 5.5 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-high) | 2026-09-28 | Large | Proprietary | 334.83 | [SVG](plots/models/claude-sonnet-5-5-high.svg) |
+| [Claude Sonnet 5.5 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-medium) | 2026-09-28 | Large | Proprietary | 320.44 | [SVG](plots/models/claude-sonnet-5-5-medium.svg) |
+| [Claude Sonnet 5.5 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-5-low) | 2026-09-28 | Large | Proprietary | 312.70 | [SVG](plots/models/claude-sonnet-5-5-low.svg) |
 
 ##### Individual plots — Claude Sonnet 5.5
 
@@ -1507,6 +1541,40 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Claude Sonnet 5.5 (Xhigh, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-5-xhigh.svg)
 
+#### Claude Sonnet 5.6
+
+![Anthropic Claude Sonnet 5.6](plots/creators/anthropic/claude-sonnet-5.6.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Claude Sonnet 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6) | 2026-12-21 | Large | Proprietary | 358.47 | [SVG](plots/models/claude-sonnet-5-6.svg) |
+| [Claude Sonnet 5.6 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-xhigh) | 2026-12-21 | Large | Proprietary | 355.86 | [SVG](plots/models/claude-sonnet-5-6-xhigh.svg) |
+| [Claude Sonnet 5.6 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-high) | 2026-12-21 | Large | Proprietary | 352.57 | [SVG](plots/models/claude-sonnet-5-6-high.svg) |
+| [Claude Sonnet 5.6 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-medium) | 2026-12-21 | Large | Proprietary | 346.11 | [SVG](plots/models/claude-sonnet-5-6-medium.svg) |
+| [Claude Sonnet 5.6 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-low) | 2026-12-21 | Large | Proprietary | 342.43 | [SVG](plots/models/claude-sonnet-5-6-low.svg) |
+
+##### Individual plots — Claude Sonnet 5.6
+
+###### Claude Sonnet 5.6 (High, Default Fallback)
+
+![Claude Sonnet 5.6 (High, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-6-high.svg)
+
+###### Claude Sonnet 5.6 (Low, Default Fallback)
+
+![Claude Sonnet 5.6 (Low, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-6-low.svg)
+
+###### Claude Sonnet 5.6 (Max, Default Fallback)
+
+![Claude Sonnet 5.6 (Max, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-6.svg)
+
+###### Claude Sonnet 5.6 (Medium, Default Fallback)
+
+![Claude Sonnet 5.6 (Medium, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-6-medium.svg)
+
+###### Claude Sonnet 5.6 (Xhigh, Default Fallback)
+
+![Claude Sonnet 5.6 (Xhigh, Default Fallback) Progress Index history](plots/models/claude-sonnet-5-6-xhigh.svg)
+
 </details>
 
 <a id="creator-apodex"></a>
@@ -1521,7 +1589,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Apodex 1.1](https://artificialanalysis.ai/models/apodex-1-1) | 2026-08-30 | Medium | Proprietary | 290.23 | [SVG](plots/models/apodex-1-1.svg) |
+| [Apodex 1.1](https://artificialanalysis.ai/models/apodex-1-1) | 2026-08-30 | Medium | Proprietary | 290.19 | [SVG](plots/models/apodex-1-1.svg) |
 
 ##### Individual plots — All models
 
@@ -1543,7 +1611,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Trinity Large Thinking](https://artificialanalysis.ai/models/trinity-large-thinking) | 2026-04-01 | Large | Open weights | 229.53 | [SVG](plots/models/trinity-large-thinking.svg) |
+| [Trinity Large Thinking](https://artificialanalysis.ai/models/trinity-large-thinking) | 2026-04-01 | Large | Open weights | 229.55 | [SVG](plots/models/trinity-large-thinking.svg) |
 
 ##### Individual plots — All models
 
@@ -1565,9 +1633,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [ERNIE 5.5 Flash Preview](https://artificialanalysis.ai/models/ernie-5-5-flash) | 2026-11-23 | Large | Open weights | 319.82 | [SVG](plots/models/ernie-5-5-flash.svg) |
+| [ERNIE 5.5 Flash Preview](https://artificialanalysis.ai/models/ernie-5-5-flash) | 2026-11-23 | Large | Open weights | 319.68 | [SVG](plots/models/ernie-5-5-flash.svg) |
 | [ERNIE 5.0 Thinking Preview](https://artificialanalysis.ai/models/ernie-5-0-thinking-preview) | 2025-11-13 | Unclassified | Proprietary | 237.80 | [SVG](plots/models/ernie-5-0-thinking-preview.svg) |
-| [ERNIE 4.5 300B A47B](https://artificialanalysis.ai/models/ernie-4-5-300b-a47b) | 2025-06-30 | Large | Open weights | 191.52 | [SVG](plots/models/ernie-4-5-300b-a47b.svg) |
+| [ERNIE 4.5 300B A47B](https://artificialanalysis.ai/models/ernie-4-5-300b-a47b) | 2025-06-30 | Large | Open weights | 191.56 | [SVG](plots/models/ernie-4-5-300b-a47b.svg) |
 
 ##### Individual plots — All models
 
@@ -1598,7 +1666,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Doubao Seed Code](https://artificialanalysis.ai/models/doubao-seed-code) | 2025-11-11 | Unclassified | Proprietary | 240.35 | [SVG](plots/models/doubao-seed-code.svg) |
-| [Seed-OSS-36B-Instruct](https://artificialanalysis.ai/models/seed-oss-36b-instruct) | 2025-08-20 | Small | Open weights | 229.26 | [SVG](plots/models/seed-oss-36b-instruct.svg) |
+| [Seed-OSS-36B-Instruct](https://artificialanalysis.ai/models/seed-oss-36b-instruct) | 2025-08-20 | Small | Open weights | 229.27 | [SVG](plots/models/seed-oss-36b-instruct.svg) |
 
 ##### Individual plots — All models
 
@@ -1624,7 +1692,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Celeris-1](https://artificialanalysis.ai/models/celeris-1) | 2026-07-24 | Medium | Proprietary | 196.51 | [SVG](plots/models/celeris-1.svg) |
+| [Celeris-1](https://artificialanalysis.ai/models/celeris-1) | 2026-07-24 | Medium | Proprietary | 196.57 | [SVG](plots/models/celeris-1.svg) |
 
 ##### Individual plots — All models
 
@@ -1646,11 +1714,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [JT-4.1 Flash 236B A21B 0709 (Reasoning)](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b-0709) | 2026-07-09 | Large | Proprietary | 299.71 | [SVG](plots/models/jt-4-1-flash-236b-a21b-0709.svg) |
-| [JT-4.1 Flash 236B A21B](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b) | 2026-11-11 | Large | Proprietary | 295.44 | [SVG](plots/models/jt-4-1-flash-236b-a21b.svg) |
-| [JT-4.1 Flash 236B A21B 0709 (Non-reasoning)](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b-0709-non-reasoning) | 2026-07-09 | Large | Proprietary | 265.96 | [SVG](plots/models/jt-4-1-flash-236b-a21b-0709-non-reasoning.svg) |
-| [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) | 2026-05-14 | Small | Proprietary | 246.30 | [SVG](plots/models/jt-35b-flash.svg) |
-| [JT-MINI](https://artificialanalysis.ai/models/jt-mini) | 2026-04-15 | Unclassified | Proprietary | 208.71 | [SVG](plots/models/jt-mini.svg) |
+| [JT-4.1 Flash 236B A21B 0709 (Reasoning)](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b-0709) | 2026-07-09 | Large | Proprietary | 299.80 | [SVG](plots/models/jt-4-1-flash-236b-a21b-0709.svg) |
+| [JT-4.1 Flash 236B A21B](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b) | 2026-11-11 | Large | Proprietary | 295.59 | [SVG](plots/models/jt-4-1-flash-236b-a21b.svg) |
+| [JT-4.1 Flash 236B A21B 0709 (Non-reasoning)](https://artificialanalysis.ai/models/jt-4-1-flash-236b-a21b-0709-non-reasoning) | 2026-07-09 | Large | Proprietary | 265.80 | [SVG](plots/models/jt-4-1-flash-236b-a21b-0709-non-reasoning.svg) |
+| [JT-35B-Flash](https://artificialanalysis.ai/models/jt-35b-flash) | 2026-05-14 | Small | Proprietary | 246.29 | [SVG](plots/models/jt-35b-flash.svg) |
+| [JT-MINI](https://artificialanalysis.ai/models/jt-mini) | 2026-04-15 | Unclassified | Proprietary | 208.73 | [SVG](plots/models/jt-mini.svg) |
 
 ##### Individual plots — All models
 
@@ -1688,12 +1756,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Command A+](https://artificialanalysis.ai/models/command-a-plus) | 2026-05-20 | Large | Open weights | 235.75 | [SVG](plots/models/command-a-plus.svg) |
-| [North Mini Code](https://artificialanalysis.ai/models/north-mini-code) | 2026-06-09 | Small | Open weights | 226.32 | [SVG](plots/models/north-mini-code.svg) |
-| [Command A](https://artificialanalysis.ai/models/command-a) | 2025-03-13 | Medium | Open weights | 159.47 | [SVG](plots/models/command-a.svg) |
-| [Command-R+ (Apr '24)](https://artificialanalysis.ai/models/command-r-plus-04-2024) | 2024-04-04 | Medium | Open weights | 120.23 | [SVG](plots/models/command-r-plus-04-2024.svg) |
-| [Tiny Aya Global](https://artificialanalysis.ai/models/tiny-aya-global) | 2026-02-17 | Tiny | Open weights | 109.52 | [SVG](plots/models/tiny-aya-global.svg) |
-| [Command-R (Mar '24)](https://artificialanalysis.ai/models/command-r-03-2024) | 2024-03-12 | Small | Open weights | 102.55 | [SVG](plots/models/command-r-03-2024.svg) |
+| [Command A+](https://artificialanalysis.ai/models/command-a-plus) | 2026-05-20 | Large | Open weights | 235.89 | [SVG](plots/models/command-a-plus.svg) |
+| [North Mini Code](https://artificialanalysis.ai/models/north-mini-code) | 2026-06-09 | Small | Open weights | 226.39 | [SVG](plots/models/north-mini-code.svg) |
+| [Command A](https://artificialanalysis.ai/models/command-a) | 2025-03-13 | Medium | Open weights | 159.55 | [SVG](plots/models/command-a.svg) |
+| [Command-R+ (Apr '24)](https://artificialanalysis.ai/models/command-r-plus-04-2024) | 2024-04-04 | Medium | Open weights | 120.35 | [SVG](plots/models/command-r-plus-04-2024.svg) |
+| [Tiny Aya Global](https://artificialanalysis.ai/models/tiny-aya-global) | 2026-02-17 | Tiny | Open weights | 109.66 | [SVG](plots/models/tiny-aya-global.svg) |
+| [Command-R (Mar '24)](https://artificialanalysis.ai/models/command-r-03-2024) | 2024-03-12 | Small | Open weights | 102.69 | [SVG](plots/models/command-r-03-2024.svg) |
 
 ##### Individual plots — All models
 
@@ -1735,7 +1803,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DBRX Instruct](https://artificialanalysis.ai/models/dbrx) | 2024-03-27 | Medium | Open weights | 118.74 | [SVG](plots/models/dbrx.svg) |
+| [DBRX Instruct](https://artificialanalysis.ai/models/dbrx) | 2024-03-27 | Medium | Open weights | 118.87 | [SVG](plots/models/dbrx.svg) |
 
 ##### Individual plots — All models
 
@@ -1757,7 +1825,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Cogito v2.1 (Reasoning)](https://artificialanalysis.ai/models/cogito-v2-1-reasoning) | 2025-11-18 | Large | Open weights | 220.06 | [SVG](plots/models/cogito-v2-1-reasoning.svg) |
+| [Cogito v2.1 (Reasoning)](https://artificialanalysis.ai/models/cogito-v2-1-reasoning) | 2025-11-18 | Large | Open weights | 220.08 | [SVG](plots/models/cogito-v2-1-reasoning.svg) |
 
 ##### Individual plots — All models
 
@@ -1779,7 +1847,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek Coder V2 Lite Instruct](https://artificialanalysis.ai/models/deepseek-coder-v2-lite) | 2024-06-17 | Small | Open weights | 130.65 | [SVG](plots/models/deepseek-coder-v2-lite.svg) |
+| [DeepSeek Coder V2 Lite Instruct](https://artificialanalysis.ai/models/deepseek-coder-v2-lite) | 2024-06-17 | Small | Open weights | 130.76 | [SVG](plots/models/deepseek-coder-v2-lite.svg) |
 
 ##### Individual plots — DeepSeek Coder
 
@@ -1793,14 +1861,14 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek R1 0528 (May '25)](https://artificialanalysis.ai/models/deepseek-r1) | 2025-05-28 | Large | Open weights | 230.89 | [SVG](plots/models/deepseek-r1.svg) |
-| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | 2025-01-20 | Large | Open weights | 209.02 | [SVG](plots/models/deepseek-r1-0120.svg) |
-| [DeepSeek R1 0528 Qwen3 8B](https://artificialanalysis.ai/models/deepseek-r1-qwen3-8b) | 2025-05-29 | Small | Open weights | 192.61 | [SVG](plots/models/deepseek-r1-qwen3-8b.svg) |
-| [DeepSeek R1 Distill Qwen 32B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-32b) | 2025-01-20 | Small | Open weights | 190.89 | [SVG](plots/models/deepseek-r1-distill-qwen-32b.svg) |
-| [DeepSeek R1 Distill Qwen 14B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-14b) | 2025-01-20 | Small | Open weights | 188.93 | [SVG](plots/models/deepseek-r1-distill-qwen-14b.svg) |
-| [DeepSeek R1 Distill Llama 70B](https://artificialanalysis.ai/models/deepseek-r1-distill-llama-70b) | 2025-01-20 | Medium | Open weights | 185.89 | [SVG](plots/models/deepseek-r1-distill-llama-70b.svg) |
-| [DeepSeek R1 Distill Llama 8B](https://artificialanalysis.ai/models/deepseek-r1-distill-llama-8b) | 2025-01-20 | Small | Open weights | 164.11 | [SVG](plots/models/deepseek-r1-distill-llama-8b.svg) |
-| [DeepSeek R1 Distill Qwen 1.5B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-1-5b) | 2025-01-20 | Tiny | Open weights | 127.38 | [SVG](plots/models/deepseek-r1-distill-qwen-1-5b.svg) |
+| [DeepSeek R1 0528 (May '25)](https://artificialanalysis.ai/models/deepseek-r1) | 2025-05-28 | Large | Open weights | 230.90 | [SVG](plots/models/deepseek-r1.svg) |
+| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | 2025-01-20 | Large | Open weights | 209.03 | [SVG](plots/models/deepseek-r1-0120.svg) |
+| [DeepSeek R1 0528 Qwen3 8B](https://artificialanalysis.ai/models/deepseek-r1-qwen3-8b) | 2025-05-29 | Small | Open weights | 192.65 | [SVG](plots/models/deepseek-r1-qwen3-8b.svg) |
+| [DeepSeek R1 Distill Qwen 32B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-32b) | 2025-01-20 | Small | Open weights | 190.94 | [SVG](plots/models/deepseek-r1-distill-qwen-32b.svg) |
+| [DeepSeek R1 Distill Qwen 14B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-14b) | 2025-01-20 | Small | Open weights | 188.97 | [SVG](plots/models/deepseek-r1-distill-qwen-14b.svg) |
+| [DeepSeek R1 Distill Llama 70B](https://artificialanalysis.ai/models/deepseek-r1-distill-llama-70b) | 2025-01-20 | Medium | Open weights | 185.94 | [SVG](plots/models/deepseek-r1-distill-llama-70b.svg) |
+| [DeepSeek R1 Distill Llama 8B](https://artificialanalysis.ai/models/deepseek-r1-distill-llama-8b) | 2025-01-20 | Small | Open weights | 164.18 | [SVG](plots/models/deepseek-r1-distill-llama-8b.svg) |
+| [DeepSeek R1 Distill Qwen 1.5B](https://artificialanalysis.ai/models/deepseek-r1-distill-qwen-1-5b) | 2025-01-20 | Tiny | Open weights | 127.50 | [SVG](plots/models/deepseek-r1-distill-qwen-1-5b.svg) |
 
 ##### Individual plots — DeepSeek R1
 
@@ -1842,8 +1910,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek V3 0324](https://artificialanalysis.ai/models/deepseek-v3-0324) | 2025-03-25 | Large | Open weights | 195.30 | [SVG](plots/models/deepseek-v3-0324.svg) |
-| [DeepSeek V3 (Dec '24)](https://artificialanalysis.ai/models/deepseek-v3) | 2024-12-26 | Large | Open weights | 177.97 | [SVG](plots/models/deepseek-v3.svg) |
+| [DeepSeek V3 0324](https://artificialanalysis.ai/models/deepseek-v3-0324) | 2025-03-25 | Large | Open weights | 195.33 | [SVG](plots/models/deepseek-v3-0324.svg) |
+| [DeepSeek V3 (Dec '24)](https://artificialanalysis.ai/models/deepseek-v3) | 2024-12-26 | Large | Open weights | 178.02 | [SVG](plots/models/deepseek-v3.svg) |
 
 ##### Individual plots — DeepSeek V3
 
@@ -1861,10 +1929,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek V3.1 Terminus (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-terminus-reasoning) | 2025-09-22 | Large | Open weights | 247.69 | [SVG](plots/models/deepseek-v3-1-terminus-reasoning.svg) |
-| [DeepSeek V3.1 (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-reasoning) | 2025-08-21 | Large | Open weights | 233.73 | [SVG](plots/models/deepseek-v3-1-reasoning.svg) |
-| [DeepSeek V3.1 Terminus (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-terminus) | 2025-09-22 | Large | Open weights | 213.88 | [SVG](plots/models/deepseek-v3-1-terminus.svg) |
-| [DeepSeek V3.1 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1) | 2025-08-21 | Large | Open weights | 213.13 | [SVG](plots/models/deepseek-v3-1.svg) |
+| [DeepSeek V3.1 Terminus (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-terminus-reasoning) | 2025-09-22 | Large | Open weights | 247.64 | [SVG](plots/models/deepseek-v3-1-terminus-reasoning.svg) |
+| [DeepSeek V3.1 (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-reasoning) | 2025-08-21 | Large | Open weights | 233.74 | [SVG](plots/models/deepseek-v3-1-reasoning.svg) |
+| [DeepSeek V3.1 Terminus (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1-terminus) | 2025-09-22 | Large | Open weights | 213.91 | [SVG](plots/models/deepseek-v3-1-terminus.svg) |
+| [DeepSeek V3.1 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-1) | 2025-08-21 | Large | Open weights | 213.15 | [SVG](plots/models/deepseek-v3-1.svg) |
 
 ##### Individual plots — DeepSeek V3.1
 
@@ -1891,10 +1959,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [DeepSeek V3.2 (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2-reasoning) | 2025-12-01 | Large | Open weights | 264.19 | [SVG](plots/models/deepseek-v3-2-reasoning.svg) |
-| [DeepSeek V3.2 Speciale](https://artificialanalysis.ai/models/deepseek-v3-2-speciale) | 2025-12-01 | Large | Open weights | 264.02 | [SVG](plots/models/deepseek-v3-2-speciale.svg) |
+| [DeepSeek V3.2 Speciale](https://artificialanalysis.ai/models/deepseek-v3-2-speciale) | 2025-12-01 | Large | Open weights | 264.01 | [SVG](plots/models/deepseek-v3-2-speciale.svg) |
 | [DeepSeek V3.2 Exp (Reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2-reasoning-0925) | 2025-09-29 | Large | Open weights | 243.19 | [SVG](plots/models/deepseek-v3-2-reasoning-0925.svg) |
-| [DeepSeek V3.2 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2) | 2025-12-01 | Large | Open weights | 226.38 | [SVG](plots/models/deepseek-v3-2.svg) |
-| [DeepSeek V3.2 Exp (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2-0925) | 2025-09-29 | Large | Open weights | 214.83 | [SVG](plots/models/deepseek-v3-2-0925.svg) |
+| [DeepSeek V3.2 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2) | 2025-12-01 | Large | Open weights | 226.39 | [SVG](plots/models/deepseek-v3-2.svg) |
+| [DeepSeek V3.2 Exp (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v3-2-0925) | 2025-09-29 | Large | Open weights | 214.85 | [SVG](plots/models/deepseek-v3-2-0925.svg) |
 
 ##### Individual plots — DeepSeek V3.2
 
@@ -1924,11 +1992,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek V4 Pro 0813 (Max)](https://artificialanalysis.ai/models/deepseek-v4-pro) | 2026-08-13 | Large | Open weights | 309.08 | [SVG](plots/models/deepseek-v4-pro.svg) |
-| [DeepSeek V4 Pro 0813 (High)](https://artificialanalysis.ai/models/deepseek-v4-pro-high) | 2026-08-13 | Large | Open weights | 305.51 | [SVG](plots/models/deepseek-v4-pro-high.svg) |
+| [DeepSeek V4 Pro 0813 (Max)](https://artificialanalysis.ai/models/deepseek-v4-pro) | 2026-08-13 | Large | Open weights | 308.99 | [SVG](plots/models/deepseek-v4-pro.svg) |
+| [DeepSeek V4 Pro 0813 (High)](https://artificialanalysis.ai/models/deepseek-v4-pro-high) | 2026-08-13 | Large | Open weights | 305.46 | [SVG](plots/models/deepseek-v4-pro-high.svg) |
 | [DeepSeek V4 Pro 0424 (Max)](https://artificialanalysis.ai/models/deepseek-v4-pro-0424) | 2026-04-24 | Large | Open weights | 291.54 | [SVG](plots/models/deepseek-v4-pro-0424.svg) |
-| [DeepSeek V4 Pro 0424 (High)](https://artificialanalysis.ai/models/deepseek-v4-pro-0424-high) | 2026-04-24 | Large | Open weights | 286.59 | [SVG](plots/models/deepseek-v4-pro-0424-high.svg) |
-| [DeepSeek V4 Pro 0813 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-pro-non-reasoning) | 2026-08-13 | Large | Open weights | 271.09 | [SVG](plots/models/deepseek-v4-pro-non-reasoning.svg) |
+| [DeepSeek V4 Pro 0424 (High)](https://artificialanalysis.ai/models/deepseek-v4-pro-0424-high) | 2026-04-24 | Large | Open weights | 286.56 | [SVG](plots/models/deepseek-v4-pro-0424-high.svg) |
+| [DeepSeek V4 Pro 0813 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-pro-non-reasoning) | 2026-08-13 | Large | Open weights | 271.10 | [SVG](plots/models/deepseek-v4-pro-non-reasoning.svg) |
 | [DeepSeek V4 Pro 0424 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-pro-0424-non-reasoning) | 2026-04-24 | Large | Open weights | 249.10 | [SVG](plots/models/deepseek-v4-pro-0424-non-reasoning.svg) |
 
 ##### Individual plots — DeepSeek V4
@@ -1964,9 +2032,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [DeepSeek V4 Flash 0731 (Max)](https://artificialanalysis.ai/models/deepseek-v4-flash) | 2026-07-31 | Large | Open weights | 307.70 | [SVG](plots/models/deepseek-v4-flash.svg) |
-| [DeepSeek V4 Flash Vision (Max)](https://artificialanalysis.ai/models/deepseek-v4-flash-vision) | 2026-08-21 | Large | Proprietary | 306.25 | [SVG](plots/models/deepseek-v4-flash-vision.svg) |
-| [DeepSeek V4 Flash 0420 (Max)](https://artificialanalysis.ai/models/deepseek-v4-flash-0420) | 2026-04-24 | Large | Open weights | 283.18 | [SVG](plots/models/deepseek-v4-flash-0420.svg) |
-| [DeepSeek V4 Flash 0420 (High)](https://artificialanalysis.ai/models/deepseek-v4-flash-0420-high) | 2026-04-24 | Large | Open weights | 279.87 | [SVG](plots/models/deepseek-v4-flash-0420-high.svg) |
+| [DeepSeek V4 Flash Vision (Max)](https://artificialanalysis.ai/models/deepseek-v4-flash-vision) | 2026-08-21 | Large | Proprietary | 306.21 | [SVG](plots/models/deepseek-v4-flash-vision.svg) |
+| [DeepSeek V4 Flash 0420 (Max)](https://artificialanalysis.ai/models/deepseek-v4-flash-0420) | 2026-04-24 | Large | Open weights | 283.17 | [SVG](plots/models/deepseek-v4-flash-0420.svg) |
+| [DeepSeek V4 Flash 0420 (High)](https://artificialanalysis.ai/models/deepseek-v4-flash-0420-high) | 2026-04-24 | Large | Open weights | 279.78 | [SVG](plots/models/deepseek-v4-flash-0420-high.svg) |
 | [DeepSeek V4 Flash 0420 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-flash-0420-non-reasoning) | 2026-04-24 | Large | Open weights | 241.48 | [SVG](plots/models/deepseek-v4-flash-0420-non-reasoning.svg) |
 
 ##### Individual plots — DeepSeek V4 Flash
@@ -1997,13 +2065,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek V4.1 Flash 1214 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | 2026-12-14 | Large | Open weights | 333.37 | [SVG](plots/models/deepseek-v4-1-flash-80ecf181.svg) |
-| [DeepSeek V4.1 Flash 1214 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high) | 2026-12-14 | Large | Open weights | 330.48 | [SVG](plots/models/deepseek-v4-1-flash-1214-high.svg) |
-| [DeepSeek V4.1 Flash 1017 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017) | 2026-10-17 | Large | Open weights | 321.28 | [SVG](plots/models/deepseek-v4-1-flash-1017.svg) |
-| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | 2026-09-10 | Large | Open weights | 318.16 | [SVG](plots/models/deepseek-v4-1-flash.svg) |
-| [DeepSeek V4.1 Flash 1017 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high) | 2026-10-17 | Large | Open weights | 317.08 | [SVG](plots/models/deepseek-v4-1-flash-1017-high.svg) |
-| [DeepSeek V4.1 Flash 1017 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning) | 2026-10-17 | Large | Open weights | 276.40 | [SVG](plots/models/deepseek-v4-1-flash-1017-non-reasoning.svg) |
-| [DeepSeek V4.1 Flash (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning) | 2026-09-10 | Large | Open weights | 272.40 | [SVG](plots/models/deepseek-v4-1-flash-non-reasoning.svg) |
+| [DeepSeek V4.1 Flash 1214 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash) | 2026-12-14 | Large | Open weights | 332.87 | [SVG](plots/models/deepseek-v4-1-flash-80ecf181.svg) |
+| [DeepSeek V4.1 Flash 1214 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high) | 2026-12-14 | Large | Open weights | 330.04 | [SVG](plots/models/deepseek-v4-1-flash-1214-high.svg) |
+| [DeepSeek V4.1 Flash 1017 (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017) | 2026-10-17 | Large | Open weights | 321.12 | [SVG](plots/models/deepseek-v4-1-flash-1017.svg) |
+| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | 2026-09-10 | Large | Open weights | 318.08 | [SVG](plots/models/deepseek-v4-1-flash.svg) |
+| [DeepSeek V4.1 Flash 1017 (High)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-high) | 2026-10-17 | Large | Open weights | 316.91 | [SVG](plots/models/deepseek-v4-1-flash-1017-high.svg) |
+| [DeepSeek V4.1 Flash 1017 (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning) | 2026-10-17 | Large | Open weights | 276.35 | [SVG](plots/models/deepseek-v4-1-flash-1017-non-reasoning.svg) |
+| [DeepSeek V4.1 Flash (Non-reasoning)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning) | 2026-09-10 | Large | Open weights | 272.18 | [SVG](plots/models/deepseek-v4-1-flash-non-reasoning.svg) |
 
 ##### Individual plots — DeepSeek V4.1 Flash
 
@@ -2041,7 +2109,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DeepSeek-V2.5 (Dec '24)](https://artificialanalysis.ai/models/deepseek-v2-5) | 2024-12-10 | Large | Open weights | 161.51 | [SVG](plots/models/deepseek-v2-5.svg) |
+| [DeepSeek-V2.5 (Dec '24)](https://artificialanalysis.ai/models/deepseek-v2-5) | 2024-12-10 | Large | Open weights | 161.58 | [SVG](plots/models/deepseek-v2-5.svg) |
 
 ##### Individual plots — DeepSeek-V2.5
 
@@ -2063,7 +2131,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [DiffusionGemma 26B A4B](https://artificialanalysis.ai/models/diffusiongemma-26b-a4b) | 2026-06-10 | Small | Open weights | 207.19 | [SVG](plots/models/diffusiongemma-26b-a4b.svg) |
+| [DiffusionGemma 26B A4B](https://artificialanalysis.ai/models/diffusiongemma-26b-a4b) | 2026-06-10 | Small | Open weights | 207.20 | [SVG](plots/models/diffusiongemma-26b-a4b.svg) |
 
 ##### Individual plots — DiffusionGemma 26B
 
@@ -2077,7 +2145,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 1.0 Pro](https://artificialanalysis.ai/models/gemini-1-0-pro) | 2023-12-06 | Unclassified | Proprietary | 105.88 | [SVG](plots/models/gemini-1-0-pro.svg) |
+| [Gemini 1.0 Pro](https://artificialanalysis.ai/models/gemini-1-0-pro) | 2023-12-06 | Unclassified | Proprietary | 106.02 | [SVG](plots/models/gemini-1-0-pro.svg) |
 
 ##### Individual plots — Gemini 1.0 Pro
 
@@ -2091,9 +2159,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 1.5 Flash (Sep '24)](https://artificialanalysis.ai/models/gemini-1-5-flash) | 2024-09-24 | Unclassified | Proprietary | 162.66 | [SVG](plots/models/gemini-1-5-flash.svg) |
-| [Gemini 1.5 Flash (May '24)](https://artificialanalysis.ai/models/gemini-1-5-flash-may-2024) | 2024-05-14 | Unclassified | Proprietary | 141.13 | [SVG](plots/models/gemini-1-5-flash-may-2024.svg) |
-| [Gemini 1.5 Flash-8B](https://artificialanalysis.ai/models/gemini-1-5-flash-8b) | 2024-10-03 | Small | Proprietary | 130.74 | [SVG](plots/models/gemini-1-5-flash-8b.svg) |
+| [Gemini 1.5 Flash (Sep '24)](https://artificialanalysis.ai/models/gemini-1-5-flash) | 2024-09-24 | Unclassified | Proprietary | 162.74 | [SVG](plots/models/gemini-1-5-flash.svg) |
+| [Gemini 1.5 Flash (May '24)](https://artificialanalysis.ai/models/gemini-1-5-flash-may-2024) | 2024-05-14 | Unclassified | Proprietary | 141.23 | [SVG](plots/models/gemini-1-5-flash-may-2024.svg) |
+| [Gemini 1.5 Flash-8B](https://artificialanalysis.ai/models/gemini-1-5-flash-8b) | 2024-10-03 | Small | Proprietary | 130.85 | [SVG](plots/models/gemini-1-5-flash-8b.svg) |
 
 ##### Individual plots — Gemini 1.5 Flash
 
@@ -2115,8 +2183,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 1.5 Pro (Sep '24)](https://artificialanalysis.ai/models/gemini-1-5-pro) | 2024-09-24 | Unclassified | Proprietary | 172.77 | [SVG](plots/models/gemini-1-5-pro.svg) |
-| [Gemini 1.5 Pro (May '24)](https://artificialanalysis.ai/models/gemini-1-5-pro-may-2024) | 2024-05-15 | Unclassified | Proprietary | 151.13 | [SVG](plots/models/gemini-1-5-pro-may-2024.svg) |
+| [Gemini 1.5 Pro (Sep '24)](https://artificialanalysis.ai/models/gemini-1-5-pro) | 2024-09-24 | Unclassified | Proprietary | 172.83 | [SVG](plots/models/gemini-1-5-pro.svg) |
+| [Gemini 1.5 Pro (May '24)](https://artificialanalysis.ai/models/gemini-1-5-pro-may-2024) | 2024-05-15 | Unclassified | Proprietary | 151.22 | [SVG](plots/models/gemini-1-5-pro-may-2024.svg) |
 
 ##### Individual plots — Gemini 1.5 Pro
 
@@ -2134,11 +2202,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 2.0 Flash Thinking Experimental (Jan '25)](https://artificialanalysis.ai/models/gemini-2-0-flash-thinking-exp-0121) | 2025-01-21 | Unclassified | Proprietary | 190.71 | [SVG](plots/models/gemini-2-0-flash-thinking-exp-0121.svg) |
-| [Gemini 2.0 Flash (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-flash) | 2025-02-05 | Unclassified | Proprietary | 180.01 | [SVG](plots/models/gemini-2-0-flash.svg) |
-| [Gemini 2.0 Flash (experimental)](https://artificialanalysis.ai/models/gemini-2-0-flash-experimental) | 2024-12-11 | Small | Proprietary | 175.60 | [SVG](plots/models/gemini-2-0-flash-experimental.svg) |
-| [Gemini 2.0 Flash-Lite (Preview)](https://artificialanalysis.ai/models/gemini-2-0-flash-lite-preview) | 2025-02-05 | Unclassified | Proprietary | 169.62 | [SVG](plots/models/gemini-2-0-flash-lite-preview.svg) |
-| [Gemini 2.0 Flash-Lite (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-flash-lite-001) | 2025-02-25 | Unclassified | Proprietary | 168.89 | [SVG](plots/models/gemini-2-0-flash-lite-001.svg) |
+| [Gemini 2.0 Flash Thinking Experimental (Jan '25)](https://artificialanalysis.ai/models/gemini-2-0-flash-thinking-exp-0121) | 2025-01-21 | Unclassified | Proprietary | 190.75 | [SVG](plots/models/gemini-2-0-flash-thinking-exp-0121.svg) |
+| [Gemini 2.0 Flash (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-flash) | 2025-02-05 | Unclassified | Proprietary | 180.07 | [SVG](plots/models/gemini-2-0-flash.svg) |
+| [Gemini 2.0 Flash (experimental)](https://artificialanalysis.ai/models/gemini-2-0-flash-experimental) | 2024-12-11 | Small | Proprietary | 175.66 | [SVG](plots/models/gemini-2-0-flash-experimental.svg) |
+| [Gemini 2.0 Flash-Lite (Preview)](https://artificialanalysis.ai/models/gemini-2-0-flash-lite-preview) | 2025-02-05 | Unclassified | Proprietary | 169.69 | [SVG](plots/models/gemini-2-0-flash-lite-preview.svg) |
+| [Gemini 2.0 Flash-Lite (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-flash-lite-001) | 2025-02-25 | Unclassified | Proprietary | 168.95 | [SVG](plots/models/gemini-2-0-flash-lite-001.svg) |
 
 ##### Individual plots — Gemini 2.0 Flash
 
@@ -2168,7 +2236,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 2.0 Pro Experimental (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-pro-experimental-02-05) | 2025-02-05 | Unclassified | Proprietary | 182.81 | [SVG](plots/models/gemini-2-0-pro-experimental-02-05.svg) |
+| [Gemini 2.0 Pro Experimental (Feb '25)](https://artificialanalysis.ai/models/gemini-2-0-pro-experimental-02-05) | 2025-02-05 | Unclassified | Proprietary | 182.87 | [SVG](plots/models/gemini-2-0-pro-experimental-02-05.svg) |
 
 ##### Individual plots — Gemini 2.0 Pro
 
@@ -2182,16 +2250,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 2.5 Flash Preview (Sep '25) (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-preview-09-2025-reasoning) | 2025-09-25 | Unclassified | Proprietary | 235.40 | [SVG](plots/models/gemini-2-5-flash-preview-09-2025-reasoning.svg) |
-| [Gemini 2.5 Flash (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-reasoning) | 2025-05-20 | Medium | Proprietary | 226.27 | [SVG](plots/models/gemini-2-5-flash-reasoning.svg) |
-| [Gemini 2.5 Flash-Lite Preview (Sep '25) (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-preview-09-2025-reasoning) | 2025-09-25 | Medium | Proprietary | 217.70 | [SVG](plots/models/gemini-2-5-flash-lite-preview-09-2025-reasoning.svg) |
-| [Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-preview-09-2025) | 2025-09-25 | Unclassified | Proprietary | 217.46 | [SVG](plots/models/gemini-2-5-flash-preview-09-2025.svg) |
-| [Gemini 2.5 Flash Preview (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-reasoning-04-2025) | 2025-04-17 | Unclassified | Proprietary | 215.14 | [SVG](plots/models/gemini-2-5-flash-reasoning-04-2025.svg) |
-| [Gemini 2.5 Flash-Lite Preview (Sep '25) (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-preview-09-2025) | 2025-09-25 | Medium | Proprietary | 203.56 | [SVG](plots/models/gemini-2-5-flash-lite-preview-09-2025.svg) |
-| [Gemini 2.5 Flash-Lite (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-reasoning) | 2025-06-17 | Medium | Proprietary | 202.98 | [SVG](plots/models/gemini-2-5-flash-lite-reasoning.svg) |
-| [Gemini 2.5 Flash (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash) | 2025-05-20 | Medium | Proprietary | 200.99 | [SVG](plots/models/gemini-2-5-flash.svg) |
-| [Gemini 2.5 Flash Preview (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-04-2025) | 2025-04-17 | Unclassified | Proprietary | 188.03 | [SVG](plots/models/gemini-2-5-flash-04-2025.svg) |
-| [Gemini 2.5 Flash-Lite (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite) | 2025-06-17 | Medium | Proprietary | 182.86 | [SVG](plots/models/gemini-2-5-flash-lite.svg) |
+| [Gemini 2.5 Flash Preview (Sep '25) (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-preview-09-2025-reasoning) | 2025-09-25 | Unclassified | Proprietary | 235.41 | [SVG](plots/models/gemini-2-5-flash-preview-09-2025-reasoning.svg) |
+| [Gemini 2.5 Flash (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-reasoning) | 2025-05-20 | Medium | Proprietary | 226.29 | [SVG](plots/models/gemini-2-5-flash-reasoning.svg) |
+| [Gemini 2.5 Flash-Lite Preview (Sep '25) (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-preview-09-2025-reasoning) | 2025-09-25 | Medium | Proprietary | 217.73 | [SVG](plots/models/gemini-2-5-flash-lite-preview-09-2025-reasoning.svg) |
+| [Gemini 2.5 Flash Preview (Sep '25) (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-preview-09-2025) | 2025-09-25 | Unclassified | Proprietary | 217.49 | [SVG](plots/models/gemini-2-5-flash-preview-09-2025.svg) |
+| [Gemini 2.5 Flash Preview (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-reasoning-04-2025) | 2025-04-17 | Unclassified | Proprietary | 215.16 | [SVG](plots/models/gemini-2-5-flash-reasoning-04-2025.svg) |
+| [Gemini 2.5 Flash-Lite Preview (Sep '25) (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-preview-09-2025) | 2025-09-25 | Medium | Proprietary | 203.60 | [SVG](plots/models/gemini-2-5-flash-lite-preview-09-2025.svg) |
+| [Gemini 2.5 Flash-Lite (Reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite-reasoning) | 2025-06-17 | Medium | Proprietary | 203.02 | [SVG](plots/models/gemini-2-5-flash-lite-reasoning.svg) |
+| [Gemini 2.5 Flash (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash) | 2025-05-20 | Medium | Proprietary | 201.03 | [SVG](plots/models/gemini-2-5-flash.svg) |
+| [Gemini 2.5 Flash Preview (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-04-2025) | 2025-04-17 | Unclassified | Proprietary | 188.08 | [SVG](plots/models/gemini-2-5-flash-04-2025.svg) |
+| [Gemini 2.5 Flash-Lite (Non-reasoning)](https://artificialanalysis.ai/models/gemini-2-5-flash-lite) | 2025-06-17 | Medium | Proprietary | 182.91 | [SVG](plots/models/gemini-2-5-flash-lite.svg) |
 
 ##### Individual plots — Gemini 2.5 Flash
 
@@ -2241,8 +2309,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 2.5 Pro Preview (Mar' 25)](https://artificialanalysis.ai/models/gemini-2-5-pro-03-25) | 2025-03-25 | Unclassified | Proprietary | 245.66 | [SVG](plots/models/gemini-2-5-pro-03-25.svg) |
-| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | 2025-06-05 | Large | Proprietary | 244.99 | [SVG](plots/models/gemini-2-5-pro.svg) |
+| [Gemini 2.5 Pro Preview (Mar' 25)](https://artificialanalysis.ai/models/gemini-2-5-pro-03-25) | 2025-03-25 | Unclassified | Proprietary | 245.65 | [SVG](plots/models/gemini-2-5-pro-03-25.svg) |
+| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | 2025-06-05 | Large | Proprietary | 244.96 | [SVG](plots/models/gemini-2-5-pro.svg) |
 | [Gemini 2.5 Pro Preview (May' 25)](https://artificialanalysis.ai/models/gemini-2-5-pro-05-06) | 2025-05-06 | Large | Proprietary | 242.40 | [SVG](plots/models/gemini-2-5-pro-05-06.svg) |
 
 ##### Individual plots — Gemini 2.5 Pro
@@ -2265,7 +2333,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3 Flash Preview (Reasoning)](https://artificialanalysis.ai/models/gemini-3-flash-reasoning) | 2025-12-17 | Large | Proprietary | 289.26 | [SVG](plots/models/gemini-3-flash-reasoning.svg) |
+| [Gemini 3 Flash Preview (Reasoning)](https://artificialanalysis.ai/models/gemini-3-flash-reasoning) | 2025-12-17 | Large | Proprietary | 289.24 | [SVG](plots/models/gemini-3-flash-reasoning.svg) |
 | [Gemini 3 Flash Preview (Non-reasoning)](https://artificialanalysis.ai/models/gemini-3-flash) | 2025-12-17 | Large | Proprietary | 241.19 | [SVG](plots/models/gemini-3-flash.svg) |
 
 ##### Individual plots — Gemini 3 Flash
@@ -2284,8 +2352,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3 Pro Preview (High)](https://artificialanalysis.ai/models/gemini-3-pro) | 2025-11-18 | Large | Proprietary | 289.92 | [SVG](plots/models/gemini-3-pro.svg) |
-| [Gemini 3 Pro Preview (Low)](https://artificialanalysis.ai/models/gemini-3-pro-low) | 2025-11-18 | Large | Proprietary | 264.52 | [SVG](plots/models/gemini-3-pro-low.svg) |
+| [Gemini 3 Pro Preview (High)](https://artificialanalysis.ai/models/gemini-3-pro) | 2025-11-18 | Large | Proprietary | 289.89 | [SVG](plots/models/gemini-3-pro.svg) |
+| [Gemini 3 Pro Preview (Low)](https://artificialanalysis.ai/models/gemini-3-pro-low) | 2025-11-18 | Large | Proprietary | 264.51 | [SVG](plots/models/gemini-3-pro-low.svg) |
 
 ##### Individual plots — Gemini 3 Pro
 
@@ -2303,7 +2371,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.1 Flash-Lite](https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview) | 2026-03-03 | Medium | Proprietary | 245.63 | [SVG](plots/models/gemini-3-1-flash-lite-preview.svg) |
+| [Gemini 3.1 Flash-Lite](https://artificialanalysis.ai/models/gemini-3-1-flash-lite-preview) | 2026-03-03 | Medium | Proprietary | 245.69 | [SVG](plots/models/gemini-3-1-flash-lite-preview.svg) |
 
 ##### Individual plots — Gemini 3.1 Flash
 
@@ -2317,7 +2385,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.1 Pro Preview](https://artificialanalysis.ai/models/gemini-3-1-pro-preview) | 2026-02-19 | Large | Proprietary | 298.61 | [SVG](plots/models/gemini-3-1-pro-preview.svg) |
+| [Gemini 3.1 Pro Preview](https://artificialanalysis.ai/models/gemini-3-1-pro-preview) | 2026-02-19 | Large | Proprietary | 298.86 | [SVG](plots/models/gemini-3-1-pro-preview.svg) |
 
 ##### Individual plots — Gemini 3.1 Pro
 
@@ -2331,10 +2399,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.5 Flash (High)](https://artificialanalysis.ai/models/gemini-3-5-flash) | 2026-05-19 | Large | Proprietary | 304.41 | [SVG](plots/models/gemini-3-5-flash.svg) |
-| [Gemini 3.5 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-5-flash-medium) | 2026-05-19 | Large | Proprietary | 297.83 | [SVG](plots/models/gemini-3-5-flash-medium.svg) |
-| [Gemini 3.5 Flash-Lite](https://artificialanalysis.ai/models/gemini-3-5-flash-lite) | 2026-07-21 | Medium | Proprietary | 272.82 | [SVG](plots/models/gemini-3-5-flash-lite.svg) |
-| [Gemini 3.5 Flash (Minimal)](https://artificialanalysis.ai/models/gemini-3-5-flash-minimal) | 2026-05-19 | Large | Proprietary | 266.80 | [SVG](plots/models/gemini-3-5-flash-minimal.svg) |
+| [Gemini 3.5 Flash (High)](https://artificialanalysis.ai/models/gemini-3-5-flash) | 2026-05-19 | Large | Proprietary | 304.44 | [SVG](plots/models/gemini-3-5-flash.svg) |
+| [Gemini 3.5 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-5-flash-medium) | 2026-05-19 | Large | Proprietary | 297.84 | [SVG](plots/models/gemini-3-5-flash-medium.svg) |
+| [Gemini 3.5 Flash-Lite](https://artificialanalysis.ai/models/gemini-3-5-flash-lite) | 2026-07-21 | Medium | Proprietary | 272.93 | [SVG](plots/models/gemini-3-5-flash-lite.svg) |
+| [Gemini 3.5 Flash (Minimal)](https://artificialanalysis.ai/models/gemini-3-5-flash-minimal) | 2026-05-19 | Large | Proprietary | 266.78 | [SVG](plots/models/gemini-3-5-flash-minimal.svg) |
 
 ##### Individual plots — Gemini 3.5 Flash
 
@@ -2360,7 +2428,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.6 Flash (High)](https://artificialanalysis.ai/models/gemini-3-6-flash) | 2026-07-21 | Large | Proprietary | 304.45 | [SVG](plots/models/gemini-3-6-flash.svg) |
+| [Gemini 3.6 Flash (High)](https://artificialanalysis.ai/models/gemini-3-6-flash) | 2026-07-21 | Large | Proprietary | 304.47 | [SVG](plots/models/gemini-3-6-flash.svg) |
 
 ##### Individual plots — Gemini 3.6 Flash
 
@@ -2374,9 +2442,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.7 Flash (High)](https://artificialanalysis.ai/models/gemini-3-7-flash) | 2026-08-13 | Unclassified | Proprietary | 316.73 | [SVG](plots/models/gemini-3-7-flash.svg) |
-| [Gemini 3.7 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-7-flash-medium) | 2026-08-13 | Unclassified | Proprietary | 314.15 | [SVG](plots/models/gemini-3-7-flash-medium.svg) |
-| [Gemini 3.7 Flash (Low)](https://artificialanalysis.ai/models/gemini-3-7-flash-low) | 2026-08-13 | Unclassified | Proprietary | 306.79 | [SVG](plots/models/gemini-3-7-flash-low.svg) |
+| [Gemini 3.7 Flash (High)](https://artificialanalysis.ai/models/gemini-3-7-flash) | 2026-08-13 | Unclassified | Proprietary | 316.71 | [SVG](plots/models/gemini-3-7-flash.svg) |
+| [Gemini 3.7 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-7-flash-medium) | 2026-08-13 | Unclassified | Proprietary | 314.25 | [SVG](plots/models/gemini-3-7-flash-medium.svg) |
+| [Gemini 3.7 Flash (Low)](https://artificialanalysis.ai/models/gemini-3-7-flash-low) | 2026-08-13 | Unclassified | Proprietary | 306.84 | [SVG](plots/models/gemini-3-7-flash-low.svg) |
 
 ##### Individual plots — Gemini 3.7 Flash
 
@@ -2398,9 +2466,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 3.8 Flash (High)](https://artificialanalysis.ai/models/gemini-3-8-flash) | 2026-09-02 | Large | Proprietary | 321.45 | [SVG](plots/models/gemini-3-8-flash.svg) |
-| [Gemini 3.8 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-8-flash-medium) | 2026-09-02 | Large | Proprietary | 319.40 | [SVG](plots/models/gemini-3-8-flash-medium.svg) |
-| [Gemini 3.8 Flash (Low)](https://artificialanalysis.ai/models/gemini-3-8-flash-low) | 2026-09-02 | Large | Proprietary | 309.64 | [SVG](plots/models/gemini-3-8-flash-low.svg) |
+| [Gemini 3.8 Flash (High)](https://artificialanalysis.ai/models/gemini-3-8-flash) | 2026-09-02 | Large | Proprietary | 321.41 | [SVG](plots/models/gemini-3-8-flash.svg) |
+| [Gemini 3.8 Flash (Medium)](https://artificialanalysis.ai/models/gemini-3-8-flash-medium) | 2026-09-02 | Large | Proprietary | 319.29 | [SVG](plots/models/gemini-3-8-flash-medium.svg) |
+| [Gemini 3.8 Flash (Low)](https://artificialanalysis.ai/models/gemini-3-8-flash-low) | 2026-09-02 | Large | Proprietary | 309.65 | [SVG](plots/models/gemini-3-8-flash-low.svg) |
 
 ##### Individual plots — Gemini 3.8 Flash
 
@@ -2422,8 +2490,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 2026-09-30 | Large | Proprietary | 345.16 | [SVG](plots/models/gemini-4-argon.svg) |
-| [Gemini 4 Argon (Medium)](https://artificialanalysis.ai/models/gemini-4-argon-medium) | 2026-09-30 | Large | Proprietary | 341.43 | [SVG](plots/models/gemini-4-argon-medium.svg) |
+| [Gemini 4 Argon (High)](https://artificialanalysis.ai/models/gemini-4-argon) | 2026-09-30 | Large | Proprietary | 344.76 | [SVG](plots/models/gemini-4-argon.svg) |
+| [Gemini 4 Argon (Medium)](https://artificialanalysis.ai/models/gemini-4-argon-medium) | 2026-09-30 | Large | Proprietary | 341.02 | [SVG](plots/models/gemini-4-argon-medium.svg) |
 
 ##### Individual plots — Gemini 4 Argon
 
@@ -2441,9 +2509,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 4 Carbon (High)](https://artificialanalysis.ai/models/gemini-4-carbon) | 2026-10-28 | Large | Proprietary | 353.89 | [SVG](plots/models/gemini-4-carbon.svg) |
-| [Gemini 4 Carbon (Medium)](https://artificialanalysis.ai/models/gemini-4-carbon-medium) | 2026-10-28 | Large | Proprietary | 352.99 | [SVG](plots/models/gemini-4-carbon-medium.svg) |
-| [Gemini 4 Carbon (Low)](https://artificialanalysis.ai/models/gemini-4-carbon-low) | 2026-10-28 | Large | Proprietary | 349.14 | [SVG](plots/models/gemini-4-carbon-low.svg) |
+| [Gemini 4 Carbon (High)](https://artificialanalysis.ai/models/gemini-4-carbon) | 2026-10-28 | Large | Proprietary | 353.38 | [SVG](plots/models/gemini-4-carbon.svg) |
+| [Gemini 4 Carbon (Medium)](https://artificialanalysis.ai/models/gemini-4-carbon-medium) | 2026-10-28 | Large | Proprietary | 352.26 | [SVG](plots/models/gemini-4-carbon-medium.svg) |
+| [Gemini 4 Carbon (Low)](https://artificialanalysis.ai/models/gemini-4-carbon-low) | 2026-10-28 | Large | Proprietary | 348.43 | [SVG](plots/models/gemini-4-carbon-low.svg) |
 
 ##### Individual plots — Gemini 4 Carbon
 
@@ -2465,10 +2533,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 4 Hydrogen (Xhigh)](https://artificialanalysis.ai/models/gemini-4-hydrogen) | 2026-11-12 | Large | Proprietary | 347.41 | [SVG](plots/models/gemini-4-hydrogen.svg) |
-| [Gemini 4 Hydrogen (High)](https://artificialanalysis.ai/models/gemini-4-hydrogen-high) | 2026-11-12 | Large | Proprietary | 344.11 | [SVG](plots/models/gemini-4-hydrogen-high.svg) |
-| [Gemini 4 Hydrogen (Medium)](https://artificialanalysis.ai/models/gemini-4-hydrogen-medium) | 2026-11-12 | Large | Proprietary | 331.76 | [SVG](plots/models/gemini-4-hydrogen-medium.svg) |
-| [Gemini 4 Hydrogen (Low)](https://artificialanalysis.ai/models/gemini-4-hydrogen-low) | 2026-11-12 | Large | Proprietary | 314.85 | [SVG](plots/models/gemini-4-hydrogen-low.svg) |
+| [Gemini 4 Hydrogen (Xhigh)](https://artificialanalysis.ai/models/gemini-4-hydrogen) | 2026-11-12 | Large | Proprietary | 346.74 | [SVG](plots/models/gemini-4-hydrogen.svg) |
+| [Gemini 4 Hydrogen (High)](https://artificialanalysis.ai/models/gemini-4-hydrogen-high) | 2026-11-12 | Large | Proprietary | 343.50 | [SVG](plots/models/gemini-4-hydrogen-high.svg) |
+| [Gemini 4 Hydrogen (Medium)](https://artificialanalysis.ai/models/gemini-4-hydrogen-medium) | 2026-11-12 | Large | Proprietary | 331.44 | [SVG](plots/models/gemini-4-hydrogen-medium.svg) |
+| [Gemini 4 Hydrogen (Low)](https://artificialanalysis.ai/models/gemini-4-hydrogen-low) | 2026-11-12 | Large | Proprietary | 314.73 | [SVG](plots/models/gemini-4-hydrogen-low.svg) |
 
 ##### Individual plots — Gemini 4 Hydrogen
 
@@ -2494,10 +2562,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | 2026-11-18 | Large | Proprietary | 359.48 | [SVG](plots/models/gemini-4-neon.svg) |
-| [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | 2026-11-18 | Large | Proprietary | 357.22 | [SVG](plots/models/gemini-4-neon-high.svg) |
-| [Gemini 4 Neon (Medium)](https://artificialanalysis.ai/models/gemini-4-neon-medium) | 2026-11-18 | Large | Proprietary | 349.42 | [SVG](plots/models/gemini-4-neon-medium.svg) |
-| [Gemini 4 Neon (Low)](https://artificialanalysis.ai/models/gemini-4-neon-low) | 2026-11-18 | Large | Proprietary | 335.67 | [SVG](plots/models/gemini-4-neon-low.svg) |
+| [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | 2026-11-18 | Large | Proprietary | 358.92 | [SVG](plots/models/gemini-4-neon.svg) |
+| [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | 2026-11-18 | Large | Proprietary | 356.59 | [SVG](plots/models/gemini-4-neon-high.svg) |
+| [Gemini 4 Neon (Medium)](https://artificialanalysis.ai/models/gemini-4-neon-medium) | 2026-11-18 | Large | Proprietary | 348.77 | [SVG](plots/models/gemini-4-neon-medium.svg) |
+| [Gemini 4 Neon (Low)](https://artificialanalysis.ai/models/gemini-4-neon-low) | 2026-11-18 | Large | Proprietary | 335.32 | [SVG](plots/models/gemini-4-neon-low.svg) |
 
 ##### Individual plots — Gemini 4 Neon
 
@@ -2523,11 +2591,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemini Helium (Xhigh)](https://artificialanalysis.ai/models/gemini-helium) | 2026-12-18 | Large | Proprietary | 352.45 | [SVG](plots/models/gemini-helium.svg) |
-| [Gemini Helium (High)](https://artificialanalysis.ai/models/gemini-helium-high) | 2026-12-18 | Large | Proprietary | 347.56 | [SVG](plots/models/gemini-helium-high.svg) |
-| [Gemini Helium (Medium)](https://artificialanalysis.ai/models/gemini-helium-medium) | 2026-12-18 | Large | Proprietary | 336.63 | [SVG](plots/models/gemini-helium-medium.svg) |
-| [Gemini Helium (Low)](https://artificialanalysis.ai/models/gemini-helium-low) | 2026-12-18 | Large | Proprietary | 318.21 | [SVG](plots/models/gemini-helium-low.svg) |
-| [Gemini Helium (Minimal)](https://artificialanalysis.ai/models/gemini-helium-minimal) | 2026-12-18 | Large | Proprietary | 313.42 | [SVG](plots/models/gemini-helium-minimal.svg) |
+| [Gemini Helium (Xhigh)](https://artificialanalysis.ai/models/gemini-helium) | 2026-12-18 | Large | Proprietary | 352.35 | [SVG](plots/models/gemini-helium.svg) |
+| [Gemini Helium (High)](https://artificialanalysis.ai/models/gemini-helium-high) | 2026-12-18 | Large | Proprietary | 346.94 | [SVG](plots/models/gemini-helium-high.svg) |
+| [Gemini Helium (Medium)](https://artificialanalysis.ai/models/gemini-helium-medium) | 2026-12-18 | Large | Proprietary | 336.24 | [SVG](plots/models/gemini-helium-medium.svg) |
+| [Gemini Helium (Low)](https://artificialanalysis.ai/models/gemini-helium-low) | 2026-12-18 | Large | Proprietary | 318.03 | [SVG](plots/models/gemini-helium-low.svg) |
+| [Gemini Helium (Minimal)](https://artificialanalysis.ai/models/gemini-helium-minimal) | 2026-12-18 | Large | Proprietary | 313.27 | [SVG](plots/models/gemini-helium-minimal.svg) |
 
 ##### Individual plots — Gemini Helium
 
@@ -2557,11 +2625,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemma 3 27B Instruct](https://artificialanalysis.ai/models/gemma-3-27b) | 2025-03-12 | Small | Open weights | 161.27 | [SVG](plots/models/gemma-3-27b.svg) |
-| [Gemma 3 12B Instruct](https://artificialanalysis.ai/models/gemma-3-12b) | 2025-03-12 | Small | Open weights | 152.02 | [SVG](plots/models/gemma-3-12b.svg) |
-| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | 2025-03-12 | Tiny | Open weights | 133.41 | [SVG](plots/models/gemma-3-4b.svg) |
-| [Gemma 3 1B Instruct](https://artificialanalysis.ai/models/gemma-3-1b) | 2025-03-13 | Tiny | Open weights | 99.88 | [SVG](plots/models/gemma-3-1b.svg) |
-| [Gemma 3 270M](https://artificialanalysis.ai/models/gemma-3-270m) | 2025-08-14 | Tiny | Open weights | 68.83 | [SVG](plots/models/gemma-3-270m.svg) |
+| [Gemma 3 27B Instruct](https://artificialanalysis.ai/models/gemma-3-27b) | 2025-03-12 | Small | Open weights | 161.34 | [SVG](plots/models/gemma-3-27b.svg) |
+| [Gemma 3 12B Instruct](https://artificialanalysis.ai/models/gemma-3-12b) | 2025-03-12 | Small | Open weights | 152.09 | [SVG](plots/models/gemma-3-12b.svg) |
+| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | 2025-03-12 | Tiny | Open weights | 133.52 | [SVG](plots/models/gemma-3-4b.svg) |
+| [Gemma 3 1B Instruct](https://artificialanalysis.ai/models/gemma-3-1b) | 2025-03-13 | Tiny | Open weights | 100.03 | [SVG](plots/models/gemma-3-1b.svg) |
+| [Gemma 3 270M](https://artificialanalysis.ai/models/gemma-3-270m) | 2025-08-14 | Tiny | Open weights | 69.01 | [SVG](plots/models/gemma-3-270m.svg) |
 
 ##### Individual plots — Gemma 3
 
@@ -2591,9 +2659,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemma 3n E4B Instruct Preview (May '25)](https://artificialanalysis.ai/models/gemma-3n-e4b-preview-0520) | 2025-05-20 | Small | Open weights | 138.58 | [SVG](plots/models/gemma-3n-e4b-preview-0520.svg) |
-| [Gemma 3n E4B Instruct](https://artificialanalysis.ai/models/gemma-3n-e4b) | 2025-06-26 | Small | Open weights | 137.33 | [SVG](plots/models/gemma-3n-e4b.svg) |
-| [Gemma 3n E2B Instruct](https://artificialanalysis.ai/models/gemma-3n-e2b) | 2025-06-26 | Small | Open weights | 127.66 | [SVG](plots/models/gemma-3n-e2b.svg) |
+| [Gemma 3n E4B Instruct Preview (May '25)](https://artificialanalysis.ai/models/gemma-3n-e4b-preview-0520) | 2025-05-20 | Small | Open weights | 138.68 | [SVG](plots/models/gemma-3n-e4b-preview-0520.svg) |
+| [Gemma 3n E4B Instruct](https://artificialanalysis.ai/models/gemma-3n-e4b) | 2025-06-26 | Small | Open weights | 137.44 | [SVG](plots/models/gemma-3n-e4b.svg) |
+| [Gemma 3n E2B Instruct](https://artificialanalysis.ai/models/gemma-3n-e2b) | 2025-06-26 | Small | Open weights | 127.77 | [SVG](plots/models/gemma-3n-e2b.svg) |
 
 ##### Individual plots — Gemma 3n
 
@@ -2615,16 +2683,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Gemma 4 31B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-31b) | 2026-04-02 | Small | Open weights | 252.83 | [SVG](plots/models/gemma-4-31b.svg) |
-| [Gemma 4 26B A4B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-26b-a4b) | 2026-04-02 | Small | Open weights | 243.19 | [SVG](plots/models/gemma-4-26b-a4b.svg) |
-| [Gemma 4 31B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-31b-non-reasoning) | 2026-04-02 | Small | Open weights | 232.93 | [SVG](plots/models/gemma-4-31b-non-reasoning.svg) |
-| [Gemma 4 12B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-12b) | 2026-06-03 | Small | Open weights | 231.97 | [SVG](plots/models/gemma-4-12b.svg) |
-| [Gemma 4 26B A4B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-26b-a4b-non-reasoning) | 2026-04-02 | Small | Open weights | 219.48 | [SVG](plots/models/gemma-4-26b-a4b-non-reasoning.svg) |
-| [Gemma 4 12B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-12b-non-reasoning) | 2026-06-03 | Small | Open weights | 200.31 | [SVG](plots/models/gemma-4-12b-non-reasoning.svg) |
-| [Gemma 4 E4B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-e4b) | 2026-04-03 | Small | Open weights | 187.43 | [SVG](plots/models/gemma-4-e4b.svg) |
-| [Gemma 4 E4B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-e4b-non-reasoning) | 2026-04-03 | Small | Open weights | 177.91 | [SVG](plots/models/gemma-4-e4b-non-reasoning.svg) |
-| [Gemma 4 E2B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-e2b) | 2026-04-02 | Small | Open weights | 165.82 | [SVG](plots/models/gemma-4-e2b.svg) |
-| [Gemma 4 E2B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-e2b-non-reasoning) | 2026-04-02 | Small | Open weights | 159.70 | [SVG](plots/models/gemma-4-e2b-non-reasoning.svg) |
+| [Gemma 4 31B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-31b) | 2026-04-02 | Small | Open weights | 252.86 | [SVG](plots/models/gemma-4-31b.svg) |
+| [Gemma 4 26B A4B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-26b-a4b) | 2026-04-02 | Small | Open weights | 243.24 | [SVG](plots/models/gemma-4-26b-a4b.svg) |
+| [Gemma 4 31B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-31b-non-reasoning) | 2026-04-02 | Small | Open weights | 232.92 | [SVG](plots/models/gemma-4-31b-non-reasoning.svg) |
+| [Gemma 4 12B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-12b) | 2026-06-03 | Small | Open weights | 232.07 | [SVG](plots/models/gemma-4-12b.svg) |
+| [Gemma 4 26B A4B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-26b-a4b-non-reasoning) | 2026-04-02 | Small | Open weights | 219.50 | [SVG](plots/models/gemma-4-26b-a4b-non-reasoning.svg) |
+| [Gemma 4 12B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-12b-non-reasoning) | 2026-06-03 | Small | Open weights | 200.35 | [SVG](plots/models/gemma-4-12b-non-reasoning.svg) |
+| [Gemma 4 E4B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-e4b) | 2026-04-03 | Small | Open weights | 187.65 | [SVG](plots/models/gemma-4-e4b.svg) |
+| [Gemma 4 E4B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-e4b-non-reasoning) | 2026-04-03 | Small | Open weights | 177.98 | [SVG](plots/models/gemma-4-e4b-non-reasoning.svg) |
+| [Gemma 4 E2B (Reasoning)](https://artificialanalysis.ai/models/gemma-4-e2b) | 2026-04-02 | Small | Open weights | 165.88 | [SVG](plots/models/gemma-4-e2b.svg) |
+| [Gemma 4 E2B (Non-reasoning)](https://artificialanalysis.ai/models/gemma-4-e2b-non-reasoning) | 2026-04-02 | Small | Open weights | 159.78 | [SVG](plots/models/gemma-4-e2b-non-reasoning.svg) |
 
 ##### Individual plots — Gemma 4
 
@@ -2682,19 +2750,19 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Granite 4.2 30B](https://artificialanalysis.ai/models/granite-4-2-30b) | 2026-08-25 | Small | Open weights | 228.25 | [SVG](plots/models/granite-4-2-30b.svg) |
-| [Granite 4.2 8B](https://artificialanalysis.ai/models/granite-4-2-8b) | 2026-08-25 | Small | Open weights | 214.93 | [SVG](plots/models/granite-4-2-8b.svg) |
-| [Granite 4.2 3B](https://artificialanalysis.ai/models/granite-4-2-3b) | 2026-08-25 | Tiny | Open weights | 196.42 | [SVG](plots/models/granite-4-2-3b.svg) |
-| [Granite 4.1 30B](https://artificialanalysis.ai/models/granite-4-1-30b) | 2026-04-29 | Small | Open weights | 177.43 | [SVG](plots/models/granite-4-1-30b.svg) |
-| [Granite 4.1 8B](https://artificialanalysis.ai/models/granite-4-1-8b) | 2026-04-29 | Small | Open weights | 163.18 | [SVG](plots/models/granite-4-1-8b.svg) |
-| [Granite 4.0 H Small](https://artificialanalysis.ai/models/granite-4-0-h-small) | 2025-09-22 | Small | Open weights | 153.40 | [SVG](plots/models/granite-4-0-h-small.svg) |
-| [Granite 4.1 3B](https://artificialanalysis.ai/models/granite-4-1-3b) | 2026-04-29 | Tiny | Open weights | 142.70 | [SVG](plots/models/granite-4-1-3b.svg) |
-| [Granite 3.3 8B (Non-reasoning)](https://artificialanalysis.ai/models/granite-3-3-8b-instruct) | 2025-04-16 | Small | Open weights | 132.72 | [SVG](plots/models/granite-3-3-8b-instruct.svg) |
-| [Granite 4.0 Micro](https://artificialanalysis.ai/models/granite-4-0-micro) | 2025-09-22 | Tiny | Open weights | 130.32 | [SVG](plots/models/granite-4-0-micro.svg) |
-| [Granite 4.0 1B](https://artificialanalysis.ai/models/granite-4-0-nano-1b) | 2025-10-28 | Tiny | Open weights | 116.29 | [SVG](plots/models/granite-4-0-nano-1b.svg) |
-| [Granite 4.0 H 1B](https://artificialanalysis.ai/models/granite-4-0-h-nano-1b) | 2025-10-28 | Tiny | Open weights | 115.09 | [SVG](plots/models/granite-4-0-h-nano-1b.svg) |
-| [Granite 4.0 H 350M](https://artificialanalysis.ai/models/granite-4-0-h-350m) | 2025-10-28 | Tiny | Open weights | 87.66 | [SVG](plots/models/granite-4-0-h-350m.svg) |
-| [Granite 4.0 350M](https://artificialanalysis.ai/models/granite-4-0-350m) | 2025-10-28 | Tiny | Open weights | 85.80 | [SVG](plots/models/granite-4-0-350m.svg) |
+| [Granite 4.2 30B](https://artificialanalysis.ai/models/granite-4-2-30b) | 2026-08-25 | Small | Open weights | 228.40 | [SVG](plots/models/granite-4-2-30b.svg) |
+| [Granite 4.2 8B](https://artificialanalysis.ai/models/granite-4-2-8b) | 2026-08-25 | Small | Open weights | 215.14 | [SVG](plots/models/granite-4-2-8b.svg) |
+| [Granite 4.2 3B](https://artificialanalysis.ai/models/granite-4-2-3b) | 2026-08-25 | Tiny | Open weights | 196.72 | [SVG](plots/models/granite-4-2-3b.svg) |
+| [Granite 4.1 30B](https://artificialanalysis.ai/models/granite-4-1-30b) | 2026-04-29 | Small | Open weights | 177.46 | [SVG](plots/models/granite-4-1-30b.svg) |
+| [Granite 4.1 8B](https://artificialanalysis.ai/models/granite-4-1-8b) | 2026-04-29 | Small | Open weights | 163.26 | [SVG](plots/models/granite-4-1-8b.svg) |
+| [Granite 4.0 H Small](https://artificialanalysis.ai/models/granite-4-0-h-small) | 2025-09-22 | Small | Open weights | 153.49 | [SVG](plots/models/granite-4-0-h-small.svg) |
+| [Granite 4.1 3B](https://artificialanalysis.ai/models/granite-4-1-3b) | 2026-04-29 | Tiny | Open weights | 142.77 | [SVG](plots/models/granite-4-1-3b.svg) |
+| [Granite 3.3 8B (Non-reasoning)](https://artificialanalysis.ai/models/granite-3-3-8b-instruct) | 2025-04-16 | Small | Open weights | 132.83 | [SVG](plots/models/granite-3-3-8b-instruct.svg) |
+| [Granite 4.0 Micro](https://artificialanalysis.ai/models/granite-4-0-micro) | 2025-09-22 | Tiny | Open weights | 130.43 | [SVG](plots/models/granite-4-0-micro.svg) |
+| [Granite 4.0 1B](https://artificialanalysis.ai/models/granite-4-0-nano-1b) | 2025-10-28 | Tiny | Open weights | 116.42 | [SVG](plots/models/granite-4-0-nano-1b.svg) |
+| [Granite 4.0 H 1B](https://artificialanalysis.ai/models/granite-4-0-h-nano-1b) | 2025-10-28 | Tiny | Open weights | 115.21 | [SVG](plots/models/granite-4-0-h-nano-1b.svg) |
+| [Granite 4.0 H 350M](https://artificialanalysis.ai/models/granite-4-0-h-350m) | 2025-10-28 | Tiny | Open weights | 87.82 | [SVG](plots/models/granite-4-0-h-350m.svg) |
+| [Granite 4.0 350M](https://artificialanalysis.ai/models/granite-4-0-350m) | 2025-10-28 | Tiny | Open weights | 85.96 | [SVG](plots/models/granite-4-0-350m.svg) |
 
 ##### Individual plots — All models
 
@@ -2764,8 +2832,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mercury 2.5](https://artificialanalysis.ai/models/mercury-2-5) | 2026-09-08 | Medium | Proprietary | 238.61 | [SVG](plots/models/mercury-2-5.svg) |
-| [Mercury 2](https://artificialanalysis.ai/models/mercury-2) | 2026-02-20 | Medium | Proprietary | 235.99 | [SVG](plots/models/mercury-2.svg) |
+| [Mercury 2.5](https://artificialanalysis.ai/models/mercury-2-5) | 2026-09-08 | Medium | Proprietary | 238.65 | [SVG](plots/models/mercury-2-5.svg) |
+| [Mercury 2](https://artificialanalysis.ai/models/mercury-2) | 2026-02-20 | Medium | Proprietary | 235.98 | [SVG](plots/models/mercury-2.svg) |
 
 ##### Individual plots — All models
 
@@ -2791,22 +2859,22 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Ling 3.2 Flash](https://artificialanalysis.ai/models/ling-3-2-flash) | 2026-12-05 | Large | Open weights | 320.21 | [SVG](plots/models/ling-3-2-flash.svg) |
-| [Ling 3.1 Flash](https://artificialanalysis.ai/models/ling-3-1-flash-1001) | 2026-10-01 | Large | Open weights | 317.59 | [SVG](plots/models/ling-3-1-flash-1001.svg) |
-| [Ling 3.1 Flash 1019](https://artificialanalysis.ai/models/ling-3-1-flash) | 2026-10-22 | Large | Open weights | 315.81 | [SVG](plots/models/ling-3-1-flash.svg) |
-| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | 2026-11-23 | Medium | Open weights | 307.57 | [SVG](plots/models/ling-3-2-air.svg) |
-| [Ling-3.0-flash-VL](https://artificialanalysis.ai/models/ling-3-0-flash-vl) | 2026-09-10 | Medium | Open weights | 278.40 | [SVG](plots/models/ling-3-0-flash-vl.svg) |
-| [Ling-3.0-flash-Fin](https://artificialanalysis.ai/models/ling-3-0-flash-fin) | 2026-09-11 | Medium | Open weights | 276.21 | [SVG](plots/models/ling-3-0-flash-fin.svg) |
-| [Ling 3.0 Flash](https://artificialanalysis.ai/models/ling-3-0-flash) | 2026-08-04 | Medium | Open weights | 265.68 | [SVG](plots/models/ling-3-0-flash.svg) |
-| [Ring-2.6-1T](https://artificialanalysis.ai/models/ring-2-6-1t) | 2026-05-08 | Large | Open weights | 253.98 | [SVG](plots/models/ring-2-6-1t.svg) |
+| [Ling 3.2 Flash](https://artificialanalysis.ai/models/ling-3-2-flash) | 2026-12-05 | Large | Open weights | 319.86 | [SVG](plots/models/ling-3-2-flash.svg) |
+| [Ling 3.1 Flash](https://artificialanalysis.ai/models/ling-3-1-flash-1001) | 2026-10-01 | Large | Open weights | 317.47 | [SVG](plots/models/ling-3-1-flash-1001.svg) |
+| [Ling 3.1 Flash 1019](https://artificialanalysis.ai/models/ling-3-1-flash) | 2026-10-22 | Large | Open weights | 315.63 | [SVG](plots/models/ling-3-1-flash.svg) |
+| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | 2026-11-23 | Medium | Open weights | 307.42 | [SVG](plots/models/ling-3-2-air.svg) |
+| [Ling-3.0-flash-VL](https://artificialanalysis.ai/models/ling-3-0-flash-vl) | 2026-09-10 | Medium | Open weights | 278.33 | [SVG](plots/models/ling-3-0-flash-vl.svg) |
+| [Ling-3.0-flash-Fin](https://artificialanalysis.ai/models/ling-3-0-flash-fin) | 2026-09-11 | Medium | Open weights | 276.19 | [SVG](plots/models/ling-3-0-flash-fin.svg) |
+| [Ling 3.0 Flash](https://artificialanalysis.ai/models/ling-3-0-flash) | 2026-08-04 | Medium | Open weights | 265.62 | [SVG](plots/models/ling-3-0-flash.svg) |
+| [Ring-2.6-1T](https://artificialanalysis.ai/models/ring-2-6-1t) | 2026-05-08 | Large | Open weights | 253.99 | [SVG](plots/models/ring-2-6-1t.svg) |
 | [Ling-2.6-1T](https://artificialanalysis.ai/models/ling-2-6-1t) | 2026-04-23 | Large | Open weights | 237.61 | [SVG](plots/models/ling-2-6-1t.svg) |
-| [Ling 3.0 Tiny](https://artificialanalysis.ai/models/ling-3-0-tiny) | 2026-08-06 | Small | Open weights | 236.05 | [SVG](plots/models/ling-3-0-tiny.svg) |
-| [Ring-1T](https://artificialanalysis.ai/models/ring-1t) | 2025-10-13 | Large | Open weights | 222.48 | [SVG](plots/models/ring-1t.svg) |
-| [Ling 2.6 Flash](https://artificialanalysis.ai/models/ling-2-6-flash) | 2026-04-21 | Medium | Open weights | 215.38 | [SVG](plots/models/ling-2-6-flash.svg) |
-| [Ring-flash-2.0](https://artificialanalysis.ai/models/ring-flash-2-0) | 2025-09-19 | Medium | Open weights | 209.84 | [SVG](plots/models/ring-flash-2-0.svg) |
-| [Ling-1T](https://artificialanalysis.ai/models/ling-1t) | 2025-10-08 | Large | Open weights | 209.61 | [SVG](plots/models/ling-1t.svg) |
-| [Ling-flash-2.0](https://artificialanalysis.ai/models/ling-flash-2-0) | 2025-09-17 | Medium | Open weights | 195.63 | [SVG](plots/models/ling-flash-2-0.svg) |
-| [Ling-mini-2.0](https://artificialanalysis.ai/models/ling-mini-2-0) | 2025-09-09 | Small | Open weights | 174.58 | [SVG](plots/models/ling-mini-2-0.svg) |
+| [Ling 3.0 Tiny](https://artificialanalysis.ai/models/ling-3-0-tiny) | 2026-08-06 | Small | Open weights | 236.21 | [SVG](plots/models/ling-3-0-tiny.svg) |
+| [Ring-1T](https://artificialanalysis.ai/models/ring-1t) | 2025-10-13 | Large | Open weights | 222.50 | [SVG](plots/models/ring-1t.svg) |
+| [Ling 2.6 Flash](https://artificialanalysis.ai/models/ling-2-6-flash) | 2026-04-21 | Medium | Open weights | 215.39 | [SVG](plots/models/ling-2-6-flash.svg) |
+| [Ring-flash-2.0](https://artificialanalysis.ai/models/ring-flash-2-0) | 2025-09-19 | Medium | Open weights | 209.87 | [SVG](plots/models/ring-flash-2-0.svg) |
+| [Ling-1T](https://artificialanalysis.ai/models/ling-1t) | 2025-10-08 | Large | Open weights | 209.64 | [SVG](plots/models/ling-1t.svg) |
+| [Ling-flash-2.0](https://artificialanalysis.ai/models/ling-flash-2-0) | 2025-09-17 | Medium | Open weights | 195.67 | [SVG](plots/models/ling-flash-2-0.svg) |
+| [Ling-mini-2.0](https://artificialanalysis.ai/models/ling-mini-2-0) | 2025-09-09 | Small | Open weights | 174.65 | [SVG](plots/models/ling-mini-2-0.svg) |
 
 ##### Individual plots — All models
 
@@ -2888,16 +2956,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [K2 Horizon 375B A23B](https://artificialanalysis.ai/models/k2-horizon-375b-a23b) | 2026-09-03 | Large | Open weights | 291.11 | [SVG](plots/models/k2-horizon-375b-a23b.svg) |
-| [K2 Horizon MoVA 36B A4B](https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b) | 2026-09-03 | Small | Open weights | 275.21 | [SVG](plots/models/k2-horizon-mova-36b-a4b.svg) |
-| [K2 Horizon 32B](https://artificialanalysis.ai/models/k2-horizon-32b) | 2026-09-03 | Small | Open weights | 273.17 | [SVG](plots/models/k2-horizon-32b.svg) |
-| [K2 Horizon 7B](https://artificialanalysis.ai/models/k2-horizon-7b) | 2026-09-03 | Small | Open weights | 255.85 | [SVG](plots/models/k2-horizon-7b.svg) |
-| [K2 Horizon 3.7B](https://artificialanalysis.ai/models/k2-horizon-3-7b) | 2026-09-03 | Tiny | Open weights | 238.82 | [SVG](plots/models/k2-horizon-3-7b.svg) |
-| [K2 Think V2](https://artificialanalysis.ai/models/k2-think-v2) | 2025-12-15 | Medium | Open weights | 215.61 | [SVG](plots/models/k2-think-v2.svg) |
-| [K2-V2 (High)](https://artificialanalysis.ai/models/k2-v2) | 2025-12-05 | Medium | Open weights | 214.47 | [SVG](plots/models/k2-v2.svg) |
-| [K2-V2 (Medium)](https://artificialanalysis.ai/models/k2-v2-medium) | 2025-12-05 | Medium | Open weights | 199.98 | [SVG](plots/models/k2-v2-medium.svg) |
-| [K2-V2 (Low)](https://artificialanalysis.ai/models/k2-v2-low) | 2025-12-05 | Medium | Open weights | 177.74 | [SVG](plots/models/k2-v2-low.svg) |
-| [K2 Horizon 0.9B](https://artificialanalysis.ai/models/k2-horizon-0-9b) | 2026-09-03 | Tiny | Open weights | 135.86 | [SVG](plots/models/k2-horizon-0-9b.svg) |
+| [K2 Horizon 375B A23B](https://artificialanalysis.ai/models/k2-horizon-375b-a23b) | 2026-09-03 | Large | Open weights | 291.07 | [SVG](plots/models/k2-horizon-375b-a23b.svg) |
+| [K2 Horizon MoVA 36B A4B](https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b) | 2026-09-03 | Small | Open weights | 275.11 | [SVG](plots/models/k2-horizon-mova-36b-a4b.svg) |
+| [K2 Horizon 32B](https://artificialanalysis.ai/models/k2-horizon-32b) | 2026-09-03 | Small | Open weights | 273.20 | [SVG](plots/models/k2-horizon-32b.svg) |
+| [K2 Horizon 7B](https://artificialanalysis.ai/models/k2-horizon-7b) | 2026-09-03 | Small | Open weights | 255.78 | [SVG](plots/models/k2-horizon-7b.svg) |
+| [K2 Horizon 3.7B](https://artificialanalysis.ai/models/k2-horizon-3-7b) | 2026-09-03 | Tiny | Open weights | 238.78 | [SVG](plots/models/k2-horizon-3-7b.svg) |
+| [K2 Think V2](https://artificialanalysis.ai/models/k2-think-v2) | 2025-12-15 | Medium | Open weights | 215.62 | [SVG](plots/models/k2-think-v2.svg) |
+| [K2-V2 (High)](https://artificialanalysis.ai/models/k2-v2) | 2025-12-05 | Medium | Open weights | 214.50 | [SVG](plots/models/k2-v2.svg) |
+| [K2-V2 (Medium)](https://artificialanalysis.ai/models/k2-v2-medium) | 2025-12-05 | Medium | Open weights | 200.02 | [SVG](plots/models/k2-v2-medium.svg) |
+| [K2-V2 (Low)](https://artificialanalysis.ai/models/k2-v2-low) | 2025-12-05 | Medium | Open weights | 177.80 | [SVG](plots/models/k2-v2-low.svg) |
+| [K2 Horizon 0.9B](https://artificialanalysis.ai/models/k2-horizon-0-9b) | 2026-09-03 | Tiny | Open weights | 136.35 | [SVG](plots/models/k2-horizon-0-9b.svg) |
 
 ##### Individual plots — All models
 
@@ -2955,7 +3023,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [JoyAI-VL-Preview](https://artificialanalysis.ai/models/joyai-vl) | 2026-11-17 | Large | Proprietary | 314.32 | [SVG](plots/models/joyai-vl.svg) |
+| [JoyAI-VL-Preview](https://artificialanalysis.ai/models/joyai-vl) | 2026-11-17 | Large | Proprietary | 314.19 | [SVG](plots/models/joyai-vl.svg) |
 
 ##### Individual plots — All models
 
@@ -2967,7 +3035,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-kimi"></a>
 <details>
-<summary><strong>Kimi</strong> — 12 models · 1 group plot</summary>
+<summary><strong>Kimi</strong> — 13 models · 1 group plot</summary>
 
 ### Kimi
 
@@ -2977,18 +3045,19 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 2026-10-23 | Large | Open weights | 337.33 | [SVG](plots/models/kimi-k3-1-pro.svg) |
-| [Kimi K3 (Max)](https://artificialanalysis.ai/models/kimi-k3) | 2026-07-16 | Large | Open weights | 319.87 | [SVG](plots/models/kimi-k3.svg) |
-| [Kimi K3 (Low)](https://artificialanalysis.ai/models/kimi-k3-low) | 2026-07-16 | Large | Open weights | 296.71 | [SVG](plots/models/kimi-k3-low.svg) |
-| [Kimi K2.7 Code](https://artificialanalysis.ai/models/kimi-k2-7-code) | 2026-06-12 | Large | Open weights | 286.39 | [SVG](plots/models/kimi-k2-7-code.svg) |
-| [Kimi K2.6 (Reasoning)](https://artificialanalysis.ai/models/kimi-k2-6) | 2026-04-20 | Large | Open weights | 283.78 | [SVG](plots/models/kimi-k2-6.svg) |
-| [Kimi K2.5 (Reasoning)](https://artificialanalysis.ai/models/kimi-k2-5) | 2026-01-27 | Large | Open weights | 269.68 | [SVG](plots/models/kimi-k2-5.svg) |
-| [Kimi K2 Thinking](https://artificialanalysis.ai/models/kimi-k2-thinking) | 2025-11-06 | Large | Open weights | 264.14 | [SVG](plots/models/kimi-k2-thinking.svg) |
-| [Kimi K2.6 (Non-reasoning)](https://artificialanalysis.ai/models/kimi-k2-6-non-reasoning) | 2026-04-20 | Large | Open weights | 263.16 | [SVG](plots/models/kimi-k2-6-non-reasoning.svg) |
+| [Kimi K3.1 Pro (Max)](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 2026-10-23 | Large | Open weights | 336.82 | [SVG](plots/models/kimi-k3-1-pro.svg) |
+| [Kimi K3.2 Flash](https://artificialanalysis.ai/models/kimi-k3-2-flash) | 2026-12-21 | Medium | Proprietary | 334.73 | [SVG](plots/models/kimi-k3-2-flash.svg) |
+| [Kimi K3 (Max)](https://artificialanalysis.ai/models/kimi-k3) | 2026-07-16 | Large | Open weights | 319.73 | [SVG](plots/models/kimi-k3.svg) |
+| [Kimi K3 (Low)](https://artificialanalysis.ai/models/kimi-k3-low) | 2026-07-16 | Large | Open weights | 296.77 | [SVG](plots/models/kimi-k3-low.svg) |
+| [Kimi K2.7 Code](https://artificialanalysis.ai/models/kimi-k2-7-code) | 2026-06-12 | Large | Open weights | 286.45 | [SVG](plots/models/kimi-k2-7-code.svg) |
+| [Kimi K2.6 (Reasoning)](https://artificialanalysis.ai/models/kimi-k2-6) | 2026-04-20 | Large | Open weights | 283.77 | [SVG](plots/models/kimi-k2-6.svg) |
+| [Kimi K2.5 (Reasoning)](https://artificialanalysis.ai/models/kimi-k2-5) | 2026-01-27 | Large | Open weights | 269.66 | [SVG](plots/models/kimi-k2-5.svg) |
+| [Kimi K2 Thinking](https://artificialanalysis.ai/models/kimi-k2-thinking) | 2025-11-06 | Large | Open weights | 264.13 | [SVG](plots/models/kimi-k2-thinking.svg) |
+| [Kimi K2.6 (Non-reasoning)](https://artificialanalysis.ai/models/kimi-k2-6-non-reasoning) | 2026-04-20 | Large | Open weights | 263.15 | [SVG](plots/models/kimi-k2-6-non-reasoning.svg) |
 | [Kimi K2.5 (Non-reasoning)](https://artificialanalysis.ai/models/kimi-k2-5-non-reasoning) | 2026-01-27 | Large | Open weights | 245.31 | [SVG](plots/models/kimi-k2-5-non-reasoning.svg) |
-| [Kimi K2 0905](https://artificialanalysis.ai/models/kimi-k2-0905) | 2025-09-05 | Large | Open weights | 221.02 | [SVG](plots/models/kimi-k2-0905.svg) |
-| [Kimi K2](https://artificialanalysis.ai/models/kimi-k2) | 2025-07-11 | Large | Open weights | 211.99 | [SVG](plots/models/kimi-k2.svg) |
-| [Kimi Linear 48B A3B Instruct](https://artificialanalysis.ai/models/kimi-linear-48b-a3b-instruct) | 2025-10-30 | Medium | Open weights | 175.59 | [SVG](plots/models/kimi-linear-48b-a3b-instruct.svg) |
+| [Kimi K2 0905](https://artificialanalysis.ai/models/kimi-k2-0905) | 2025-09-05 | Large | Open weights | 221.04 | [SVG](plots/models/kimi-k2-0905.svg) |
+| [Kimi K2](https://artificialanalysis.ai/models/kimi-k2) | 2025-07-11 | Large | Open weights | 212.01 | [SVG](plots/models/kimi-k2.svg) |
+| [Kimi Linear 48B A3B Instruct](https://artificialanalysis.ai/models/kimi-linear-48b-a3b-instruct) | 2025-10-30 | Medium | Open weights | 175.66 | [SVG](plots/models/kimi-linear-48b-a3b-instruct.svg) |
 
 ##### Individual plots — All models
 
@@ -3032,9 +3101,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Kimi K3 (Max) Progress Index history](plots/models/kimi-k3.svg)
 
-###### Kimi K3.1 Pro
+###### Kimi K3.1 Pro (Max)
 
-![Kimi K3.1 Pro Progress Index history](plots/models/kimi-k3-1-pro.svg)
+![Kimi K3.1 Pro (Max) Progress Index history](plots/models/kimi-k3-1-pro.svg)
+
+###### Kimi K3.2 Flash
+
+![Kimi K3.2 Flash Progress Index history](plots/models/kimi-k3-2-flash.svg)
 
 ###### Kimi Linear 48B A3B Instruct
 
@@ -3054,9 +3127,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mi:dm K 3.0 Pro](https://artificialanalysis.ai/models/midm-k-3-0-pro) | 2026-11-29 | Medium | Proprietary | 261.67 | [SVG](plots/models/midm-k-3-0-pro.svg) |
-| [Mi:dm K 2.5 Pro](https://artificialanalysis.ai/models/mi-dm-k-2-5-pro-dec28) | 2025-12-11 | Small | Proprietary | 211.75 | [SVG](plots/models/mi-dm-k-2-5-pro-dec28.svg) |
-| [Mi:dm K 2.5 Pro Preview](https://artificialanalysis.ai/models/midm-250-pro-rsnsft) | 2025-12-11 | Unclassified | Proprietary | 206.08 | [SVG](plots/models/midm-250-pro-rsnsft.svg) |
+| [Mi:dm K 3.0 Pro](https://artificialanalysis.ai/models/midm-k-3-0-pro) | 2026-11-29 | Medium | Proprietary | 261.84 | [SVG](plots/models/midm-k-3-0-pro.svg) |
+| [Mi:dm K 2.5 Pro](https://artificialanalysis.ai/models/mi-dm-k-2-5-pro-dec28) | 2025-12-11 | Small | Proprietary | 211.77 | [SVG](plots/models/mi-dm-k-2-5-pro-dec28.svg) |
+| [Mi:dm K 2.5 Pro Preview](https://artificialanalysis.ai/models/midm-250-pro-rsnsft) | 2025-12-11 | Unclassified | Proprietary | 206.12 | [SVG](plots/models/midm-250-pro-rsnsft.svg) |
 
 ##### Individual plots — All models
 
@@ -3087,7 +3160,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [KAT Coder Pro V2](https://artificialanalysis.ai/models/kat-coder-pro-v2) | 2026-03-27 | Unclassified | Proprietary | 269.38 | [SVG](plots/models/kat-coder-pro-v2.svg) |
-| [KAT-Coder-Pro V1](https://artificialanalysis.ai/models/kat-coder-pro-v1) | 2025-11-11 | Unclassified | Proprietary | 239.71 | [SVG](plots/models/kat-coder-pro-v1.svg) |
+| [KAT-Coder-Pro V1](https://artificialanalysis.ai/models/kat-coder-pro-v1) | 2025-11-11 | Unclassified | Proprietary | 239.66 | [SVG](plots/models/kat-coder-pro-v1.svg) |
 
 ##### Individual plots — All models
 
@@ -3113,14 +3186,14 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [K-EXAONE 2.0](https://artificialanalysis.ai/models/k-exaone-2-0) | 2026-08-12 | Large | Open weights | 251.00 | [SVG](plots/models/k-exaone-2-0.svg) |
+| [K-EXAONE 2.0](https://artificialanalysis.ai/models/k-exaone-2-0) | 2026-08-12 | Large | Open weights | 251.07 | [SVG](plots/models/k-exaone-2-0.svg) |
 | [K-EXAONE (Reasoning)](https://artificialanalysis.ai/models/k-exaone) | 2025-12-31 | Large | Open weights | 240.83 | [SVG](plots/models/k-exaone.svg) |
 | [EXAONE 4.5 33B (Reasoning)](https://artificialanalysis.ai/models/exaone-4-5-33b) | 2026-04-09 | Small | Open weights | 231.93 | [SVG](plots/models/exaone-4-5-33b.svg) |
-| [EXAONE 4.0 32B (Reasoning)](https://artificialanalysis.ai/models/exaone-4-0-32b-reasoning) | 2025-07-15 | Small | Open weights | 216.06 | [SVG](plots/models/exaone-4-0-32b-reasoning.svg) |
-| [K-EXAONE (Non-reasoning)](https://artificialanalysis.ai/models/k-exaone-non-reasoning) | 2025-12-31 | Large | Open weights | 207.77 | [SVG](plots/models/k-exaone-non-reasoning.svg) |
-| [EXAONE 4.0 32B (Non-reasoning)](https://artificialanalysis.ai/models/exaone-4-0-32b) | 2025-07-15 | Small | Open weights | 182.16 | [SVG](plots/models/exaone-4-0-32b.svg) |
-| [Exaone 4.0 1.2B (Reasoning)](https://artificialanalysis.ai/models/exaone-4-0-1-2b-reasoning) | 2025-07-15 | Tiny | Open weights | 171.89 | [SVG](plots/models/exaone-4-0-1-2b-reasoning.svg) |
-| [Exaone 4.0 1.2B (Non-reasoning)](https://artificialanalysis.ai/models/exaone-4-0-1-2b) | 2025-07-15 | Tiny | Open weights | 148.19 | [SVG](plots/models/exaone-4-0-1-2b.svg) |
+| [EXAONE 4.0 32B (Reasoning)](https://artificialanalysis.ai/models/exaone-4-0-32b-reasoning) | 2025-07-15 | Small | Open weights | 216.08 | [SVG](plots/models/exaone-4-0-32b-reasoning.svg) |
+| [K-EXAONE (Non-reasoning)](https://artificialanalysis.ai/models/k-exaone-non-reasoning) | 2025-12-31 | Large | Open weights | 207.80 | [SVG](plots/models/k-exaone-non-reasoning.svg) |
+| [EXAONE 4.0 32B (Non-reasoning)](https://artificialanalysis.ai/models/exaone-4-0-32b) | 2025-07-15 | Small | Open weights | 182.21 | [SVG](plots/models/exaone-4-0-32b.svg) |
+| [Exaone 4.0 1.2B (Reasoning)](https://artificialanalysis.ai/models/exaone-4-0-1-2b-reasoning) | 2025-07-15 | Tiny | Open weights | 171.96 | [SVG](plots/models/exaone-4-0-1-2b-reasoning.svg) |
+| [Exaone 4.0 1.2B (Non-reasoning)](https://artificialanalysis.ai/models/exaone-4-0-1-2b) | 2025-07-15 | Tiny | Open weights | 148.29 | [SVG](plots/models/exaone-4-0-1-2b.svg) |
 
 ##### Individual plots — All models
 
@@ -3170,18 +3243,18 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [LFM3-1.7B](https://artificialanalysis.ai/models/lfm3-1-7b) | 2026-10-27 | Tiny | Open weights | 228.83 | [SVG](plots/models/lfm3-1-7b.svg) |
-| [LFM3-VL-2B](https://artificialanalysis.ai/models/lfm3-vl-2b) | 2026-10-27 | Tiny | Open weights | 173.51 | [SVG](plots/models/lfm3-vl-2b.svg) |
-| [LFM2.5-2.6B](https://artificialanalysis.ai/models/lfm2-5-2-6b) | 2026-08-04 | Tiny | Open weights | 172.35 | [SVG](plots/models/lfm2-5-2-6b.svg) |
-| [LFM2.5-8B-A1B](https://artificialanalysis.ai/models/lfm2-5-8b-a1b) | 2026-05-28 | Small | Open weights | 168.80 | [SVG](plots/models/lfm2-5-8b-a1b.svg) |
-| [LFM2 24B A2B](https://artificialanalysis.ai/models/lfm2-24b-a2b) | 2026-02-25 | Small | Open weights | 152.07 | [SVG](plots/models/lfm2-24b-a2b.svg) |
-| [LFM2.5-1.2B-Thinking](https://artificialanalysis.ai/models/lfm2-5-1-2b-thinking) | 2026-01-20 | Tiny | Open weights | 140.07 | [SVG](plots/models/lfm2-5-1-2b-thinking.svg) |
-| [LFM2 8B A1B](https://artificialanalysis.ai/models/lfm2-8b-a1b) | 2025-10-07 | Small | Open weights | 137.34 | [SVG](plots/models/lfm2-8b-a1b.svg) |
-| [LFM2.5-1.2B-Instruct](https://artificialanalysis.ai/models/lfm2-5-1-2b-instruct) | 2026-01-05 | Tiny | Open weights | 132.74 | [SVG](plots/models/lfm2-5-1-2b-instruct.svg) |
-| [LFM2.5-VL-1.6B](https://artificialanalysis.ai/models/lfm2-5-vl-1-6b) | 2026-01-05 | Tiny | Open weights | 120.19 | [SVG](plots/models/lfm2-5-vl-1-6b.svg) |
-| [LFM 40B](https://artificialanalysis.ai/models/lfm-40b) | 2024-09-30 | Medium | Proprietary | 119.60 | [SVG](plots/models/lfm-40b.svg) |
-| [LFM2 2.6B](https://artificialanalysis.ai/models/lfm2-2-6b) | 2025-09-23 | Tiny | Open weights | 114.52 | [SVG](plots/models/lfm2-2-6b.svg) |
-| [LFM2 1.2B](https://artificialanalysis.ai/models/lfm2-1-2b) | 2025-07-10 | Tiny | Open weights | 101.48 | [SVG](plots/models/lfm2-1-2b.svg) |
+| [LFM3-1.7B](https://artificialanalysis.ai/models/lfm3-1-7b) | 2026-10-27 | Tiny | Open weights | 229.83 | [SVG](plots/models/lfm3-1-7b.svg) |
+| [LFM3-VL-2B](https://artificialanalysis.ai/models/lfm3-vl-2b) | 2026-10-27 | Tiny | Open weights | 174.04 | [SVG](plots/models/lfm3-vl-2b.svg) |
+| [LFM2.5-2.6B](https://artificialanalysis.ai/models/lfm2-5-2-6b) | 2026-08-04 | Tiny | Open weights | 172.39 | [SVG](plots/models/lfm2-5-2-6b.svg) |
+| [LFM2.5-8B-A1B](https://artificialanalysis.ai/models/lfm2-5-8b-a1b) | 2026-05-28 | Small | Open weights | 168.87 | [SVG](plots/models/lfm2-5-8b-a1b.svg) |
+| [LFM2 24B A2B](https://artificialanalysis.ai/models/lfm2-24b-a2b) | 2026-02-25 | Small | Open weights | 152.16 | [SVG](plots/models/lfm2-24b-a2b.svg) |
+| [LFM2.5-1.2B-Thinking](https://artificialanalysis.ai/models/lfm2-5-1-2b-thinking) | 2026-01-20 | Tiny | Open weights | 140.17 | [SVG](plots/models/lfm2-5-1-2b-thinking.svg) |
+| [LFM2 8B A1B](https://artificialanalysis.ai/models/lfm2-8b-a1b) | 2025-10-07 | Small | Open weights | 137.44 | [SVG](plots/models/lfm2-8b-a1b.svg) |
+| [LFM2.5-1.2B-Instruct](https://artificialanalysis.ai/models/lfm2-5-1-2b-instruct) | 2026-01-05 | Tiny | Open weights | 132.85 | [SVG](plots/models/lfm2-5-1-2b-instruct.svg) |
+| [LFM2.5-VL-1.6B](https://artificialanalysis.ai/models/lfm2-5-vl-1-6b) | 2026-01-05 | Tiny | Open weights | 120.31 | [SVG](plots/models/lfm2-5-vl-1-6b.svg) |
+| [LFM 40B](https://artificialanalysis.ai/models/lfm-40b) | 2024-09-30 | Medium | Proprietary | 119.72 | [SVG](plots/models/lfm-40b.svg) |
+| [LFM2 2.6B](https://artificialanalysis.ai/models/lfm2-2-6b) | 2025-09-23 | Tiny | Open weights | 114.65 | [SVG](plots/models/lfm2-2-6b.svg) |
+| [LFM2 1.2B](https://artificialanalysis.ai/models/lfm2-1-2b) | 2025-07-10 | Tiny | Open weights | 101.62 | [SVG](plots/models/lfm2-1-2b.svg) |
 
 ##### Individual plots — All models
 
@@ -3247,8 +3320,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [LongCat 2.0](https://artificialanalysis.ai/models/longcat-2-0) | 2026-06-29 | Large | Open weights | 257.75 | [SVG](plots/models/longcat-2-0.svg) |
-| [LongCat Flash Lite](https://artificialanalysis.ai/models/longcat-flash-lite) | 2026-01-28 | Medium | Open weights | 207.40 | [SVG](plots/models/longcat-flash-lite.svg) |
+| [LongCat 2.0](https://artificialanalysis.ai/models/longcat-2-0) | 2026-06-29 | Large | Open weights | 257.68 | [SVG](plots/models/longcat-2-0.svg) |
+| [LongCat Flash Lite](https://artificialanalysis.ai/models/longcat-flash-lite) | 2026-01-28 | Medium | Open weights | 207.43 | [SVG](plots/models/longcat-flash-lite.svg) |
 
 ##### Individual plots — All models
 
@@ -3274,9 +3347,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 2 Chat 70B](https://artificialanalysis.ai/models/llama-2-chat-70b) | 2023-07-18 | Medium | Open weights | 111.53 | [SVG](plots/models/llama-2-chat-70b.svg) |
-| [Llama 2 Chat 13B](https://artificialanalysis.ai/models/llama-2-chat-13b) | 2023-07-18 | Small | Open weights | 101.59 | [SVG](plots/models/llama-2-chat-13b.svg) |
-| [Llama 2 Chat 7B](https://artificialanalysis.ai/models/llama-2-chat-7b) | 2023-07-18 | Small | Open weights | 71.81 | [SVG](plots/models/llama-2-chat-7b.svg) |
+| [Llama 2 Chat 70B](https://artificialanalysis.ai/models/llama-2-chat-70b) | 2023-07-18 | Medium | Open weights | 111.67 | [SVG](plots/models/llama-2-chat-70b.svg) |
+| [Llama 2 Chat 13B](https://artificialanalysis.ai/models/llama-2-chat-13b) | 2023-07-18 | Small | Open weights | 101.74 | [SVG](plots/models/llama-2-chat-13b.svg) |
+| [Llama 2 Chat 7B](https://artificialanalysis.ai/models/llama-2-chat-7b) | 2023-07-18 | Small | Open weights | 71.99 | [SVG](plots/models/llama-2-chat-7b.svg) |
 
 ##### Individual plots — Llama 2
 
@@ -3298,8 +3371,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3 Instruct 70B](https://artificialanalysis.ai/models/llama-3-instruct-70b) | 2024-04-18 | Medium | Open weights | 138.16 | [SVG](plots/models/llama-3-instruct-70b.svg) |
-| [Llama 3 Instruct 8B](https://artificialanalysis.ai/models/llama-3-instruct-8b) | 2024-04-18 | Small | Open weights | 124.03 | [SVG](plots/models/llama-3-instruct-8b.svg) |
+| [Llama 3 Instruct 70B](https://artificialanalysis.ai/models/llama-3-instruct-70b) | 2024-04-18 | Medium | Open weights | 138.27 | [SVG](plots/models/llama-3-instruct-70b.svg) |
+| [Llama 3 Instruct 8B](https://artificialanalysis.ai/models/llama-3-instruct-8b) | 2024-04-18 | Small | Open weights | 124.15 | [SVG](plots/models/llama-3-instruct-8b.svg) |
 
 ##### Individual plots — Llama 3
 
@@ -3317,9 +3390,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3.1 Instruct 405B](https://artificialanalysis.ai/models/llama-3-1-instruct-405b) | 2024-07-23 | Large | Open weights | 164.19 | [SVG](plots/models/llama-3-1-instruct-405b.svg) |
-| [Llama 3.1 Instruct 70B](https://artificialanalysis.ai/models/llama-3-1-instruct-70b) | 2024-07-23 | Medium | Open weights | 152.56 | [SVG](plots/models/llama-3-1-instruct-70b.svg) |
-| [Llama 3.1 Instruct 8B](https://artificialanalysis.ai/models/llama-3-1-instruct-8b) | 2024-07-23 | Small | Open weights | 133.02 | [SVG](plots/models/llama-3-1-instruct-8b.svg) |
+| [Llama 3.1 Instruct 405B](https://artificialanalysis.ai/models/llama-3-1-instruct-405b) | 2024-07-23 | Large | Open weights | 164.27 | [SVG](plots/models/llama-3-1-instruct-405b.svg) |
+| [Llama 3.1 Instruct 70B](https://artificialanalysis.ai/models/llama-3-1-instruct-70b) | 2024-07-23 | Medium | Open weights | 152.65 | [SVG](plots/models/llama-3-1-instruct-70b.svg) |
+| [Llama 3.1 Instruct 8B](https://artificialanalysis.ai/models/llama-3-1-instruct-8b) | 2024-07-23 | Small | Open weights | 133.13 | [SVG](plots/models/llama-3-1-instruct-8b.svg) |
 
 ##### Individual plots — Llama 3.1
 
@@ -3341,10 +3414,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3.2 Instruct 90B (Vision)](https://artificialanalysis.ai/models/llama-3-2-instruct-90b-vision) | 2024-09-25 | Medium | Open weights | 149.02 | [SVG](plots/models/llama-3-2-instruct-90b-vision.svg) |
-| [Llama 3.2 Instruct 11B (Vision)](https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision) | 2024-09-25 | Small | Open weights | 130.94 | [SVG](plots/models/llama-3-2-instruct-11b-vision.svg) |
-| [Llama 3.2 Instruct 3B](https://artificialanalysis.ai/models/llama-3-2-instruct-3b) | 2024-09-25 | Tiny | Open weights | 121.95 | [SVG](plots/models/llama-3-2-instruct-3b.svg) |
-| [Llama 3.2 Instruct 1B](https://artificialanalysis.ai/models/llama-3-2-instruct-1b) | 2024-09-25 | Tiny | Open weights | 94.58 | [SVG](plots/models/llama-3-2-instruct-1b.svg) |
+| [Llama 3.2 Instruct 90B (Vision)](https://artificialanalysis.ai/models/llama-3-2-instruct-90b-vision) | 2024-09-25 | Medium | Open weights | 149.11 | [SVG](plots/models/llama-3-2-instruct-90b-vision.svg) |
+| [Llama 3.2 Instruct 11B (Vision)](https://artificialanalysis.ai/models/llama-3-2-instruct-11b-vision) | 2024-09-25 | Small | Open weights | 131.05 | [SVG](plots/models/llama-3-2-instruct-11b-vision.svg) |
+| [Llama 3.2 Instruct 3B](https://artificialanalysis.ai/models/llama-3-2-instruct-3b) | 2024-09-25 | Tiny | Open weights | 122.07 | [SVG](plots/models/llama-3-2-instruct-3b.svg) |
+| [Llama 3.2 Instruct 1B](https://artificialanalysis.ai/models/llama-3-2-instruct-1b) | 2024-09-25 | Tiny | Open weights | 94.74 | [SVG](plots/models/llama-3-2-instruct-1b.svg) |
 
 ##### Individual plots — Llama 3.2
 
@@ -3370,7 +3443,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3.3 Instruct 70B](https://artificialanalysis.ai/models/llama-3-3-instruct-70b) | 2024-12-06 | Medium | Open weights | 164.53 | [SVG](plots/models/llama-3-3-instruct-70b.svg) |
+| [Llama 3.3 Instruct 70B](https://artificialanalysis.ai/models/llama-3-3-instruct-70b) | 2024-12-06 | Medium | Open weights | 164.60 | [SVG](plots/models/llama-3-3-instruct-70b.svg) |
 
 ##### Individual plots — Llama 3.3
 
@@ -3384,8 +3457,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 4 Maverick](https://artificialanalysis.ai/models/llama-4-maverick) | 2025-04-05 | Large | Open weights | 183.37 | [SVG](plots/models/llama-4-maverick.svg) |
-| [Llama 4 Scout](https://artificialanalysis.ai/models/llama-4-scout) | 2025-04-05 | Medium | Open weights | 169.17 | [SVG](plots/models/llama-4-scout.svg) |
+| [Llama 4 Maverick](https://artificialanalysis.ai/models/llama-4-maverick) | 2025-04-05 | Large | Open weights | 183.40 | [SVG](plots/models/llama-4-maverick.svg) |
+| [Llama 4 Scout](https://artificialanalysis.ai/models/llama-4-scout) | 2025-04-05 | Medium | Open weights | 169.23 | [SVG](plots/models/llama-4-scout.svg) |
 
 ##### Individual plots — Llama 4
 
@@ -3403,11 +3476,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | 2026-12-08 | Small | Proprietary | 332.66 | [SVG](plots/models/muse-ember-1-1.svg) |
-| [Muse Ember 1.1 (Xhigh)](https://artificialanalysis.ai/models/muse-ember-1-1-xhigh) | 2026-12-08 | Small | Proprietary | 330.65 | [SVG](plots/models/muse-ember-1-1-xhigh.svg) |
-| [Muse Ember 1.1 (High)](https://artificialanalysis.ai/models/muse-ember-1-1-high) | 2026-12-08 | Small | Proprietary | 328.18 | [SVG](plots/models/muse-ember-1-1-high.svg) |
-| [Muse Ember (Max)](https://artificialanalysis.ai/models/muse-ember) | 2026-11-09 | Medium | Proprietary | 325.66 | [SVG](plots/models/muse-ember.svg) |
-| [Muse Ember (Xhigh)](https://artificialanalysis.ai/models/muse-ember-xhigh) | 2026-11-09 | Medium | Proprietary | 324.05 | [SVG](plots/models/muse-ember-xhigh.svg) |
+| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | 2026-12-08 | Small | Proprietary | 332.23 | [SVG](plots/models/muse-ember-1-1.svg) |
+| [Muse Ember 1.1 (Xhigh)](https://artificialanalysis.ai/models/muse-ember-1-1-xhigh) | 2026-12-08 | Small | Proprietary | 330.19 | [SVG](plots/models/muse-ember-1-1-xhigh.svg) |
+| [Muse Ember 1.1 (High)](https://artificialanalysis.ai/models/muse-ember-1-1-high) | 2026-12-08 | Small | Proprietary | 327.75 | [SVG](plots/models/muse-ember-1-1-high.svg) |
+| [Muse Ember (Max)](https://artificialanalysis.ai/models/muse-ember) | 2026-11-09 | Medium | Proprietary | 325.29 | [SVG](plots/models/muse-ember.svg) |
+| [Muse Ember (Xhigh)](https://artificialanalysis.ai/models/muse-ember-xhigh) | 2026-11-09 | Medium | Proprietary | 323.69 | [SVG](plots/models/muse-ember-xhigh.svg) |
 
 ##### Individual plots — Muse Ember
 
@@ -3437,8 +3510,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Muse Glimmer 1.5 (Xhigh)](https://artificialanalysis.ai/models/muse-glimmer-1-5) | 2026-12-18 | Small | Open weights | 323.75 | [SVG](plots/models/muse-glimmer-1-5.svg) |
-| [Muse Glimmer (High)](https://artificialanalysis.ai/models/muse-glimmer) | 2026-08-10 | Small | Open weights | 267.96 | [SVG](plots/models/muse-glimmer.svg) |
+| [Muse Glimmer 1.5 (Xhigh)](https://artificialanalysis.ai/models/muse-glimmer-1-5) | 2026-12-18 | Small | Open weights | 323.42 | [SVG](plots/models/muse-glimmer-1-5.svg) |
+| [Muse Glimmer (High)](https://artificialanalysis.ai/models/muse-glimmer) | 2026-08-10 | Small | Open weights | 268.05 | [SVG](plots/models/muse-glimmer.svg) |
 
 ##### Individual plots — Muse Glimmer
 
@@ -3456,12 +3529,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Muse Spark 1.3 (Max)](https://artificialanalysis.ai/models/muse-spark-1-3) | 2026-09-02 | Large | Proprietary | 324.38 | [SVG](plots/models/muse-spark-1-3.svg) |
-| [Muse Spark 1.3 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-3-xhigh) | 2026-09-02 | Large | Proprietary | 318.41 | [SVG](plots/models/muse-spark-1-3-xhigh.svg) |
-| [Muse Spark Open (Xhigh)](https://artificialanalysis.ai/models/muse-spark-open) | 2026-10-15 | Large | Open weights | 308.05 | [SVG](plots/models/muse-spark-open.svg) |
-| [Muse Spark 1.2 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-2) | 2026-08-05 | Large | Proprietary | 307.56 | [SVG](plots/models/muse-spark-1-2.svg) |
-| [Muse Spark 1.1 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-1) | 2026-07-09 | Large | Proprietary | 302.68 | [SVG](plots/models/muse-spark-1-1.svg) |
-| [Muse Spark](https://artificialanalysis.ai/models/muse-spark) | 2026-04-08 | Unclassified | Proprietary | 289.21 | [SVG](plots/models/muse-spark.svg) |
+| [Muse Spark 1.3 (Max)](https://artificialanalysis.ai/models/muse-spark-1-3) | 2026-09-02 | Large | Proprietary | 324.20 | [SVG](plots/models/muse-spark-1-3.svg) |
+| [Muse Spark 1.3 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-3-xhigh) | 2026-09-02 | Large | Proprietary | 318.26 | [SVG](plots/models/muse-spark-1-3-xhigh.svg) |
+| [Muse Spark Open (Xhigh)](https://artificialanalysis.ai/models/muse-spark-open) | 2026-10-15 | Large | Open weights | 308.10 | [SVG](plots/models/muse-spark-open.svg) |
+| [Muse Spark 1.2 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-2) | 2026-08-05 | Large | Proprietary | 307.52 | [SVG](plots/models/muse-spark-1-2.svg) |
+| [Muse Spark 1.1 (Xhigh)](https://artificialanalysis.ai/models/muse-spark-1-1) | 2026-07-09 | Large | Proprietary | 302.75 | [SVG](plots/models/muse-spark-1-1.svg) |
+| [Muse Spark](https://artificialanalysis.ai/models/muse-spark) | 2026-04-08 | Unclassified | Proprietary | 289.25 | [SVG](plots/models/muse-spark.svg) |
 
 ##### Individual plots — Muse Spark
 
@@ -3495,9 +3568,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Muse Wonder Full (Max)](https://artificialanalysis.ai/models/muse-wonder-full) | 2026-10-12 | Unclassified | Proprietary | 342.15 | [SVG](plots/models/muse-wonder-full.svg) |
-| [Muse Wonder (Max)](https://artificialanalysis.ai/models/muse-wonder) | 2026-10-12 | Large | Proprietary | 335.55 | [SVG](plots/models/muse-wonder.svg) |
-| [Muse Wonder (High)](https://artificialanalysis.ai/models/muse-wonder-high) | 2026-10-12 | Large | Proprietary | 330.65 | [SVG](plots/models/muse-wonder-high.svg) |
+| [Muse Wonder Full (Max)](https://artificialanalysis.ai/models/muse-wonder-full) | 2026-10-12 | Unclassified | Proprietary | 341.68 | [SVG](plots/models/muse-wonder-full.svg) |
+| [Muse Wonder (Max)](https://artificialanalysis.ai/models/muse-wonder) | 2026-10-12 | Large | Proprietary | 335.22 | [SVG](plots/models/muse-wonder.svg) |
+| [Muse Wonder (High)](https://artificialanalysis.ai/models/muse-wonder-high) | 2026-10-12 | Large | Proprietary | 330.28 | [SVG](plots/models/muse-wonder-high.svg) |
 
 ##### Individual plots — Muse Wonder
 
@@ -3527,10 +3600,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Phi-4](https://artificialanalysis.ai/models/phi-4) | 2024-12-12 | Small | Open weights | 159.71 | [SVG](plots/models/phi-4.svg) |
-| [Phi-4 Mini Instruct](https://artificialanalysis.ai/models/phi-4-mini) | 2025-02-26 | Tiny | Open weights | 135.06 | [SVG](plots/models/phi-4-mini.svg) |
-| [Phi-4 Multimodal Instruct](https://artificialanalysis.ai/models/phi-4-multimodal) | 2025-02-26 | Small | Open weights | 134.78 | [SVG](plots/models/phi-4-multimodal.svg) |
-| [Phi-3 Mini Instruct 3.8B](https://artificialanalysis.ai/models/phi-3-mini) | 2024-04-23 | Tiny | Open weights | 114.40 | [SVG](plots/models/phi-3-mini.svg) |
+| [Phi-4](https://artificialanalysis.ai/models/phi-4) | 2024-12-12 | Small | Open weights | 159.79 | [SVG](plots/models/phi-4.svg) |
+| [Phi-4 Mini Instruct](https://artificialanalysis.ai/models/phi-4-mini) | 2025-02-26 | Tiny | Open weights | 135.16 | [SVG](plots/models/phi-4-mini.svg) |
+| [Phi-4 Multimodal Instruct](https://artificialanalysis.ai/models/phi-4-multimodal) | 2025-02-26 | Small | Open weights | 134.89 | [SVG](plots/models/phi-4-multimodal.svg) |
+| [Phi-3 Mini Instruct 3.8B](https://artificialanalysis.ai/models/phi-3-mini) | 2024-04-23 | Tiny | Open weights | 114.53 | [SVG](plots/models/phi-3-mini.svg) |
 
 ##### Individual plots — All models
 
@@ -3564,19 +3637,19 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [MiniMax-M4 (Max)](https://artificialanalysis.ai/models/minimax-m4) | 2026-12-03 | Large | Proprietary | 338.44 | [SVG](plots/models/minimax-m4.svg) |
-| [MiniMax-M4 (Medium)](https://artificialanalysis.ai/models/minimax-m4-medium) | 2026-12-03 | Large | Proprietary | 333.67 | [SVG](plots/models/minimax-m4-medium.svg) |
-| [MiniMax-M4 (Xhigh)](https://artificialanalysis.ai/models/minimax-m4-xhigh) | 2026-12-03 | Large | Proprietary | 333.58 | [SVG](plots/models/minimax-m4-xhigh.svg) |
-| [MiniMax-M4 (Low)](https://artificialanalysis.ai/models/minimax-m4-low) | 2026-12-03 | Large | Proprietary | 332.60 | [SVG](plots/models/minimax-m4-low.svg) |
-| [MiniMax-M4 (High)](https://artificialanalysis.ai/models/minimax-m4-high) | 2026-12-03 | Large | Proprietary | 332.27 | [SVG](plots/models/minimax-m4-high.svg) |
-| [MiniMax-M3.1-Flash](https://artificialanalysis.ai/models/minimax-m3-1-flash) | 2026-10-19 | Large | Open weights | 316.74 | [SVG](plots/models/minimax-m3-1-flash.svg) |
-| [MiniMax-M3](https://artificialanalysis.ai/models/minimax-m3) | 2026-06-01 | Large | Open weights | 291.93 | [SVG](plots/models/minimax-m3.svg) |
-| [MiniMax-M2.7](https://artificialanalysis.ai/models/minimax-m2-7) | 2026-03-18 | Large | Open weights | 271.41 | [SVG](plots/models/minimax-m2-7.svg) |
-| [MiniMax-M2.5](https://artificialanalysis.ai/models/minimax-m2-5) | 2026-02-12 | Large | Open weights | 265.38 | [SVG](plots/models/minimax-m2-5.svg) |
-| [MiniMax-M2.1](https://artificialanalysis.ai/models/minimax-m2-1) | 2025-12-23 | Large | Open weights | 253.74 | [SVG](plots/models/minimax-m2-1.svg) |
+| [MiniMax-M4 (Max)](https://artificialanalysis.ai/models/minimax-m4) | 2026-12-03 | Large | Proprietary | 337.95 | [SVG](plots/models/minimax-m4.svg) |
+| [MiniMax-M4 (Medium)](https://artificialanalysis.ai/models/minimax-m4-medium) | 2026-12-03 | Large | Proprietary | 333.20 | [SVG](plots/models/minimax-m4-medium.svg) |
+| [MiniMax-M4 (Xhigh)](https://artificialanalysis.ai/models/minimax-m4-xhigh) | 2026-12-03 | Large | Proprietary | 333.20 | [SVG](plots/models/minimax-m4-xhigh.svg) |
+| [MiniMax-M4 (Low)](https://artificialanalysis.ai/models/minimax-m4-low) | 2026-12-03 | Large | Proprietary | 332.22 | [SVG](plots/models/minimax-m4-low.svg) |
+| [MiniMax-M4 (High)](https://artificialanalysis.ai/models/minimax-m4-high) | 2026-12-03 | Large | Proprietary | 331.92 | [SVG](plots/models/minimax-m4-high.svg) |
+| [MiniMax-M3.1-Flash](https://artificialanalysis.ai/models/minimax-m3-1-flash) | 2026-10-19 | Large | Open weights | 316.62 | [SVG](plots/models/minimax-m3-1-flash.svg) |
+| [MiniMax-M3](https://artificialanalysis.ai/models/minimax-m3) | 2026-06-01 | Large | Open weights | 292.09 | [SVG](plots/models/minimax-m3.svg) |
+| [MiniMax-M2.7](https://artificialanalysis.ai/models/minimax-m2-7) | 2026-03-18 | Large | Open weights | 271.40 | [SVG](plots/models/minimax-m2-7.svg) |
+| [MiniMax-M2.5](https://artificialanalysis.ai/models/minimax-m2-5) | 2026-02-12 | Large | Open weights | 265.37 | [SVG](plots/models/minimax-m2-5.svg) |
+| [MiniMax-M2.1](https://artificialanalysis.ai/models/minimax-m2-1) | 2025-12-23 | Large | Open weights | 253.73 | [SVG](plots/models/minimax-m2-1.svg) |
 | [MiniMax-M2](https://artificialanalysis.ai/models/minimax-m2) | 2025-10-26 | Large | Open weights | 248.03 | [SVG](plots/models/minimax-m2.svg) |
-| [MiniMax M1 80k](https://artificialanalysis.ai/models/minimax-m1-80k) | 2025-06-17 | Large | Open weights | 218.79 | [SVG](plots/models/minimax-m1-80k.svg) |
-| [MiniMax M1 40k](https://artificialanalysis.ai/models/minimax-m1-40k) | 2025-06-17 | Large | Open weights | 202.96 | [SVG](plots/models/minimax-m1-40k.svg) |
+| [MiniMax M1 80k](https://artificialanalysis.ai/models/minimax-m1-80k) | 2025-06-17 | Large | Open weights | 218.81 | [SVG](plots/models/minimax-m1-80k.svg) |
+| [MiniMax M1 40k](https://artificialanalysis.ai/models/minimax-m1-40k) | 2025-06-17 | Large | Open weights | 202.99 | [SVG](plots/models/minimax-m1-40k.svg) |
 
 ##### Individual plots — All models
 
@@ -3646,7 +3719,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Devstral 2](https://artificialanalysis.ai/models/devstral-2) | 2025-12-09 | Medium | Open weights | 198.38 | [SVG](plots/models/devstral-2.svg) |
+| [Devstral 2](https://artificialanalysis.ai/models/devstral-2) | 2025-12-09 | Medium | Open weights | 198.39 | [SVG](plots/models/devstral-2.svg) |
 
 ##### Individual plots — Devstral 2
 
@@ -3660,7 +3733,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Devstral Medium](https://artificialanalysis.ai/models/devstral-medium) | 2025-07-10 | Unclassified | Proprietary | 163.94 | [SVG](plots/models/devstral-medium.svg) |
+| [Devstral Medium](https://artificialanalysis.ai/models/devstral-medium) | 2025-07-10 | Unclassified | Proprietary | 164.01 | [SVG](plots/models/devstral-medium.svg) |
 
 ##### Individual plots — Devstral Medium
 
@@ -3674,9 +3747,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Devstral Small 2](https://artificialanalysis.ai/models/devstral-small-2) | 2025-12-09 | Small | Open weights | 186.77 | [SVG](plots/models/devstral-small-2.svg) |
-| [Devstral Small (May '25)](https://artificialanalysis.ai/models/devstral-small-2505) | 2025-05-21 | Small | Open weights | 160.75 | [SVG](plots/models/devstral-small-2505.svg) |
-| [Devstral Small (Jul '25)](https://artificialanalysis.ai/models/devstral-small) | 2025-07-10 | Small | Open weights | 154.63 | [SVG](plots/models/devstral-small.svg) |
+| [Devstral Small 2](https://artificialanalysis.ai/models/devstral-small-2) | 2025-12-09 | Small | Open weights | 186.79 | [SVG](plots/models/devstral-small-2.svg) |
+| [Devstral Small (May '25)](https://artificialanalysis.ai/models/devstral-small-2505) | 2025-05-21 | Small | Open weights | 160.83 | [SVG](plots/models/devstral-small-2505.svg) |
+| [Devstral Small (Jul '25)](https://artificialanalysis.ai/models/devstral-small) | 2025-07-10 | Small | Open weights | 154.72 | [SVG](plots/models/devstral-small.svg) |
 
 ##### Individual plots — Devstral Small
 
@@ -3698,8 +3771,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Magistral Medium 1.2](https://artificialanalysis.ai/models/magistral-medium-2509) | 2025-09-18 | Unclassified | Proprietary | 221.34 | [SVG](plots/models/magistral-medium-2509.svg) |
-| [Magistral Medium 1](https://artificialanalysis.ai/models/magistral-medium) | 2025-06-10 | Unclassified | Proprietary | 193.99 | [SVG](plots/models/magistral-medium.svg) |
+| [Magistral Medium 1.2](https://artificialanalysis.ai/models/magistral-medium-2509) | 2025-09-18 | Unclassified | Proprietary | 221.35 | [SVG](plots/models/magistral-medium-2509.svg) |
+| [Magistral Medium 1](https://artificialanalysis.ai/models/magistral-medium) | 2025-06-10 | Unclassified | Proprietary | 194.04 | [SVG](plots/models/magistral-medium.svg) |
 
 ##### Individual plots — Magistral Medium
 
@@ -3717,8 +3790,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Magistral Small 1.2](https://artificialanalysis.ai/models/magistral-small-2509) | 2025-09-17 | Small | Open weights | 202.52 | [SVG](plots/models/magistral-small-2509.svg) |
-| [Magistral Small 1](https://artificialanalysis.ai/models/magistral-small) | 2025-06-10 | Small | Open weights | 192.96 | [SVG](plots/models/magistral-small.svg) |
+| [Magistral Small 1.2](https://artificialanalysis.ai/models/magistral-small-2509) | 2025-09-17 | Small | Open weights | 202.54 | [SVG](plots/models/magistral-small-2509.svg) |
+| [Magistral Small 1](https://artificialanalysis.ai/models/magistral-small) | 2025-06-10 | Small | Open weights | 193.01 | [SVG](plots/models/magistral-small.svg) |
 
 ##### Individual plots — Magistral Small
 
@@ -3736,9 +3809,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Ministral 3 14B](https://artificialanalysis.ai/models/ministral-3-14b) | 2025-12-02 | Small | Open weights | 178.04 | [SVG](plots/models/ministral-3-14b.svg) |
-| [Ministral 3 8B](https://artificialanalysis.ai/models/ministral-3-8b) | 2025-12-02 | Small | Open weights | 168.85 | [SVG](plots/models/ministral-3-8b.svg) |
-| [Ministral 3 3B](https://artificialanalysis.ai/models/ministral-3-3b) | 2025-12-02 | Tiny | Open weights | 151.87 | [SVG](plots/models/ministral-3-3b.svg) |
+| [Ministral 3 14B](https://artificialanalysis.ai/models/ministral-3-14b) | 2025-12-02 | Small | Open weights | 178.10 | [SVG](plots/models/ministral-3-14b.svg) |
+| [Ministral 3 8B](https://artificialanalysis.ai/models/ministral-3-8b) | 2025-12-02 | Small | Open weights | 168.92 | [SVG](plots/models/ministral-3-8b.svg) |
+| [Ministral 3 3B](https://artificialanalysis.ai/models/ministral-3-3b) | 2025-12-02 | Tiny | Open weights | 151.96 | [SVG](plots/models/ministral-3-3b.svg) |
 
 ##### Individual plots — Ministral 3
 
@@ -3760,8 +3833,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral 5 Flash (Max)](https://artificialanalysis.ai/models/mistral-5-0-flash) | 2026-12-17 | Large | Open weights | 330.20 | [SVG](plots/models/mistral-5-0-flash.svg) |
-| [Mistral 5 Nano (Max)](https://artificialanalysis.ai/models/mistral-5-0-nano) | 2026-12-17 | Medium | Open weights | 324.03 | [SVG](plots/models/mistral-5-0-nano.svg) |
+| [Mistral 5 Flash (Max)](https://artificialanalysis.ai/models/mistral-5-0-flash) | 2026-12-17 | Large | Open weights | 329.75 | [SVG](plots/models/mistral-5-0-flash.svg) |
+| [Mistral 5 Nano (Max)](https://artificialanalysis.ai/models/mistral-5-0-nano) | 2026-12-17 | Medium | Open weights | 323.67 | [SVG](plots/models/mistral-5-0-nano.svg) |
 
 ##### Individual plots — Mistral 5
 
@@ -3779,7 +3852,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral 7B Instruct](https://artificialanalysis.ai/models/mistral-7b-instruct) | 2023-09-27 | Small | Open weights | 95.58 | [SVG](plots/models/mistral-7b-instruct.svg) |
+| [Mistral 7B Instruct](https://artificialanalysis.ai/models/mistral-7b-instruct) | 2023-09-27 | Small | Open weights | 95.73 | [SVG](plots/models/mistral-7b-instruct.svg) |
 
 ##### Individual plots — Mistral 7B
 
@@ -3793,7 +3866,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Large (Feb '24)](https://artificialanalysis.ai/models/mistral-large) | 2024-02-26 | Large | Proprietary | 134.04 | [SVG](plots/models/mistral-large.svg) |
+| [Mistral Large (Feb '24)](https://artificialanalysis.ai/models/mistral-large) | 2024-02-26 | Large | Proprietary | 134.14 | [SVG](plots/models/mistral-large.svg) |
 
 ##### Individual plots — Mistral Large
 
@@ -3807,8 +3880,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Large 2 (Nov '24)](https://artificialanalysis.ai/models/mistral-large-2) | 2024-11-18 | Medium | Open weights | 161.04 | [SVG](plots/models/mistral-large-2.svg) |
-| [Mistral Large 2 (Jul '24)](https://artificialanalysis.ai/models/mistral-large-2407) | 2024-07-24 | Medium | Open weights | 156.82 | [SVG](plots/models/mistral-large-2407.svg) |
+| [Mistral Large 2 (Nov '24)](https://artificialanalysis.ai/models/mistral-large-2) | 2024-11-18 | Medium | Open weights | 161.12 | [SVG](plots/models/mistral-large-2.svg) |
+| [Mistral Large 2 (Jul '24)](https://artificialanalysis.ai/models/mistral-large-2407) | 2024-07-24 | Medium | Open weights | 156.91 | [SVG](plots/models/mistral-large-2407.svg) |
 
 ##### Individual plots — Mistral Large 2
 
@@ -3826,7 +3899,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Large 3](https://artificialanalysis.ai/models/mistral-large-3) | 2025-12-02 | Large | Open weights | 197.26 | [SVG](plots/models/mistral-large-3.svg) |
+| [Mistral Large 3](https://artificialanalysis.ai/models/mistral-large-3) | 2025-12-02 | Large | Open weights | 197.30 | [SVG](plots/models/mistral-large-3.svg) |
 
 ##### Individual plots — Mistral Large 3
 
@@ -3840,9 +3913,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Large 4 (High)](https://artificialanalysis.ai/models/mistral-large-4) | 2026-10-29 | Large | Open weights | 311.20 | [SVG](plots/models/mistral-large-4.svg) |
-| [Mistral Large 4 Preview](https://artificialanalysis.ai/models/mistral-large-4-preview) | 2026-10-06 | Large | Proprietary | 308.37 | [SVG](plots/models/mistral-large-4-preview.svg) |
-| [Mistral Large 4 (Medium)](https://artificialanalysis.ai/models/mistral-large-4-medium) | 2026-10-29 | Large | Open weights | 306.84 | [SVG](plots/models/mistral-large-4-medium.svg) |
+| [Mistral Large 4 (High)](https://artificialanalysis.ai/models/mistral-large-4) | 2026-10-29 | Large | Open weights | 311.08 | [SVG](plots/models/mistral-large-4.svg) |
+| [Mistral Large 4 Preview](https://artificialanalysis.ai/models/mistral-large-4-preview) | 2026-10-06 | Large | Proprietary | 308.30 | [SVG](plots/models/mistral-large-4-preview.svg) |
+| [Mistral Large 4 (Medium)](https://artificialanalysis.ai/models/mistral-large-4-medium) | 2026-10-29 | Large | Open weights | 306.80 | [SVG](plots/models/mistral-large-4-medium.svg) |
 
 ##### Individual plots — Mistral Large 4
 
@@ -3864,7 +3937,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Medium](https://artificialanalysis.ai/models/mistral-medium) | 2023-12-11 | Unclassified | Proprietary | 124.05 | [SVG](plots/models/mistral-medium.svg) |
+| [Mistral Medium](https://artificialanalysis.ai/models/mistral-medium) | 2023-12-11 | Unclassified | Proprietary | 124.17 | [SVG](plots/models/mistral-medium.svg) |
 
 ##### Individual plots — Mistral Medium
 
@@ -3878,7 +3951,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Medium 3](https://artificialanalysis.ai/models/mistral-medium-3) | 2025-05-07 | Unclassified | Proprietary | 183.30 | [SVG](plots/models/mistral-medium-3.svg) |
+| [Mistral Medium 3](https://artificialanalysis.ai/models/mistral-medium-3) | 2025-05-07 | Unclassified | Proprietary | 183.36 | [SVG](plots/models/mistral-medium-3.svg) |
 
 ##### Individual plots — Mistral Medium 3
 
@@ -3906,7 +3979,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Medium 3.5](https://artificialanalysis.ai/models/mistral-medium-3-5) | 2026-04-29 | Medium | Open weights | 255.05 | [SVG](plots/models/mistral-medium-3-5.svg) |
+| [Mistral Medium 3.5](https://artificialanalysis.ai/models/mistral-medium-3-5) | 2026-04-29 | Medium | Open weights | 255.06 | [SVG](plots/models/mistral-medium-3-5.svg) |
 
 ##### Individual plots — Mistral Medium 3.5
 
@@ -3920,7 +3993,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Saba](https://artificialanalysis.ai/models/mistral-saba) | 2025-02-17 | Small | Proprietary | 151.09 | [SVG](plots/models/mistral-saba.svg) |
+| [Mistral Saba](https://artificialanalysis.ai/models/mistral-saba) | 2025-02-17 | Small | Proprietary | 151.18 | [SVG](plots/models/mistral-saba.svg) |
 
 ##### Individual plots — Mistral Saba
 
@@ -3934,8 +4007,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Small (Sep '24)](https://artificialanalysis.ai/models/mistral-small) | 2024-09-17 | Small | Open weights | 137.68 | [SVG](plots/models/mistral-small.svg) |
-| [Mistral Small (Feb '24)](https://artificialanalysis.ai/models/mistral-small-2402) | 2024-02-26 | Unclassified | Proprietary | 129.40 | [SVG](plots/models/mistral-small-2402.svg) |
+| [Mistral Small (Sep '24)](https://artificialanalysis.ai/models/mistral-small) | 2024-09-17 | Small | Open weights | 137.78 | [SVG](plots/models/mistral-small.svg) |
+| [Mistral Small (Feb '24)](https://artificialanalysis.ai/models/mistral-small-2402) | 2024-02-26 | Unclassified | Proprietary | 129.51 | [SVG](plots/models/mistral-small-2402.svg) |
 
 ##### Individual plots — Mistral Small
 
@@ -3953,7 +4026,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Small 3](https://artificialanalysis.ai/models/mistral-small-3) | 2025-01-30 | Small | Open weights | 149.20 | [SVG](plots/models/mistral-small-3.svg) |
+| [Mistral Small 3](https://artificialanalysis.ai/models/mistral-small-3) | 2025-01-30 | Small | Open weights | 149.29 | [SVG](plots/models/mistral-small-3.svg) |
 
 ##### Individual plots — Mistral Small 3
 
@@ -3967,7 +4040,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Small 3.1](https://artificialanalysis.ai/models/mistral-small-3-1) | 2025-03-17 | Small | Open weights | 159.37 | [SVG](plots/models/mistral-small-3-1.svg) |
+| [Mistral Small 3.1](https://artificialanalysis.ai/models/mistral-small-3-1) | 2025-03-17 | Small | Open weights | 159.43 | [SVG](plots/models/mistral-small-3-1.svg) |
 
 ##### Individual plots — Mistral Small 3.1
 
@@ -3981,7 +4054,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Small 3.2](https://artificialanalysis.ai/models/mistral-small-3-2) | 2025-06-20 | Small | Open weights | 170.96 | [SVG](plots/models/mistral-small-3-2.svg) |
+| [Mistral Small 3.2](https://artificialanalysis.ai/models/mistral-small-3-2) | 2025-06-20 | Small | Open weights | 171.01 | [SVG](plots/models/mistral-small-3-2.svg) |
 
 ##### Individual plots — Mistral Small 3.2
 
@@ -3995,8 +4068,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mistral Small 4 (Reasoning)](https://artificialanalysis.ai/models/mistral-small-4) | 2026-03-16 | Medium | Open weights | 220.37 | [SVG](plots/models/mistral-small-4.svg) |
-| [Mistral Small 4 (Non-reasoning)](https://artificialanalysis.ai/models/mistral-small-4-non-reasoning) | 2026-03-16 | Medium | Open weights | 182.88 | [SVG](plots/models/mistral-small-4-non-reasoning.svg) |
+| [Mistral Small 4 (Reasoning)](https://artificialanalysis.ai/models/mistral-small-4) | 2026-03-16 | Medium | Open weights | 220.47 | [SVG](plots/models/mistral-small-4.svg) |
+| [Mistral Small 4 (Non-reasoning)](https://artificialanalysis.ai/models/mistral-small-4-non-reasoning) | 2026-03-16 | Medium | Open weights | 182.93 | [SVG](plots/models/mistral-small-4-non-reasoning.svg) |
 
 ##### Individual plots — Mistral Small 4
 
@@ -4014,7 +4087,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mixtral 8x22B Instruct](https://artificialanalysis.ai/models/mistral-8x22b-instruct) | 2024-04-17 | Medium | Open weights | 132.84 | [SVG](plots/models/mistral-8x22b-instruct.svg) |
+| [Mixtral 8x22B Instruct](https://artificialanalysis.ai/models/mistral-8x22b-instruct) | 2024-04-17 | Medium | Open weights | 132.95 | [SVG](plots/models/mistral-8x22b-instruct.svg) |
 
 ##### Individual plots — Mixtral 8x22B
 
@@ -4028,7 +4101,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Mixtral 8x7B Instruct](https://artificialanalysis.ai/models/mixtral-8x7b-instruct) | 2023-12-11 | Medium | Open weights | 96.48 | [SVG](plots/models/mixtral-8x7b-instruct.svg) |
+| [Mixtral 8x7B Instruct](https://artificialanalysis.ai/models/mixtral-8x7b-instruct) | 2023-12-11 | Medium | Open weights | 96.63 | [SVG](plots/models/mixtral-8x7b-instruct.svg) |
 
 ##### Individual plots — Mixtral 8x7B
 
@@ -4042,7 +4115,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Pixtral Large](https://artificialanalysis.ai/models/pixtral-large-2411) | 2024-11-18 | Medium | Open weights | 156.65 | [SVG](plots/models/pixtral-large-2411.svg) |
+| [Pixtral Large](https://artificialanalysis.ai/models/pixtral-large-2411) | 2024-11-18 | Medium | Open weights | 156.73 | [SVG](plots/models/pixtral-large-2411.svg) |
 
 ##### Individual plots — Pixtral Large
 
@@ -4064,9 +4137,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Motif 3](https://artificialanalysis.ai/models/motif-3) | 2026-08-12 | Large | Open weights | 291.11 | [SVG](plots/models/motif-3.svg) |
-| [Motif 3 (Beta)](https://artificialanalysis.ai/models/motif-0714) | 2026-07-14 | Large | Proprietary | 289.37 | [SVG](plots/models/motif-0714.svg) |
-| [Motif-2-12.7B-Reasoning](https://artificialanalysis.ai/models/motif-2-12-7b) | 2025-12-04 | Small | Proprietary | 208.70 | [SVG](plots/models/motif-2-12-7b.svg) |
+| [Motif 3](https://artificialanalysis.ai/models/motif-3) | 2026-08-12 | Large | Open weights | 291.16 | [SVG](plots/models/motif-3.svg) |
+| [Motif 3 (Beta)](https://artificialanalysis.ai/models/motif-0714) | 2026-07-14 | Large | Proprietary | 289.38 | [SVG](plots/models/motif-0714.svg) |
+| [Motif-2-12.7B-Reasoning](https://artificialanalysis.ai/models/motif-2-12-7b) | 2025-12-04 | Small | Proprietary | 208.73 | [SVG](plots/models/motif-2-12-7b.svg) |
 
 ##### Individual plots — All models
 
@@ -4096,9 +4169,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Quasar 1.2 358B (Max, Based on GLM-5.3)](https://artificialanalysis.ai/models/quasar-1-2-358b) | 2026-10-07 | Large | Proprietary | 310.29 | [SVG](plots/models/quasar-1-2-358b.svg) |
-| [Quasar 438B (Max, Based on GLM-5.2)](https://artificialanalysis.ai/models/quasar-438b) | 2026-08-10 | Large | Proprietary | 281.51 | [SVG](plots/models/quasar-438b.svg) |
-| [HyperNova 60B 2605 (High, Based on gpt-oss-120b)](https://artificialanalysis.ai/models/hypernova-60b) | 2026-05-26 | Medium | Open weights | 225.01 | [SVG](plots/models/hypernova-60b.svg) |
+| [Quasar 1.2 358B (Max, Based on GLM-5.3)](https://artificialanalysis.ai/models/quasar-1-2-358b) | 2026-10-07 | Large | Proprietary | 310.16 | [SVG](plots/models/quasar-1-2-358b.svg) |
+| [Quasar 438B (Max, Based on GLM-5.2)](https://artificialanalysis.ai/models/quasar-438b) | 2026-08-10 | Large | Proprietary | 281.43 | [SVG](plots/models/quasar-438b.svg) |
+| [HyperNova 60B 2605 (High, Based on gpt-oss-120b)](https://artificialanalysis.ai/models/hypernova-60b) | 2026-05-26 | Medium | Open weights | 225.00 | [SVG](plots/models/hypernova-60b.svg) |
 
 ##### Individual plots — All models
 
@@ -4128,9 +4201,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Nanbeige4.3-33B](https://artificialanalysis.ai/models/nanbeige4-3-33b) | 2026-10-25 | Small | Open weights | 299.08 | [SVG](plots/models/nanbeige4-3-33b.svg) |
-| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | 2026-12-10 | Tiny | Open weights | 280.87 | [SVG](plots/models/nanbeige4-3-3b.svg) |
-| [Nanbeige4.1-3B](https://artificialanalysis.ai/models/nanbeige4-1-3b) | 2026-02-11 | Tiny | Open weights | 181.04 | [SVG](plots/models/nanbeige4-1-3b.svg) |
+| [Nanbeige4.3-33B](https://artificialanalysis.ai/models/nanbeige4-3-33b) | 2026-10-25 | Small | Open weights | 299.04 | [SVG](plots/models/nanbeige4-3-33b.svg) |
+| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | 2026-12-10 | Tiny | Open weights | 280.94 | [SVG](plots/models/nanbeige4-3-3b.svg) |
+| [Nanbeige4.1-3B](https://artificialanalysis.ai/models/nanbeige4-1-3b) | 2026-02-11 | Tiny | Open weights | 181.07 | [SVG](plots/models/nanbeige4-1-3b.svg) |
 
 ##### Individual plots — All models
 
@@ -4160,7 +4233,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [HyperCLOVA X SEED Think (32B)](https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b) | 2025-12-26 | Small | Open weights | 205.85 | [SVG](plots/models/hyperclova-x-seed-think-32b.svg) |
+| [HyperCLOVA X SEED Think (32B)](https://artificialanalysis.ai/models/hyperclova-x-seed-think-32b) | 2025-12-26 | Small | Open weights | 205.88 | [SVG](plots/models/hyperclova-x-seed-think-32b.svg) |
 
 ##### Individual plots — All models
 
@@ -4182,13 +4255,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Hermes 4 - Llama-3.1 405B (Reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-405b-reasoning) | 2025-08-27 | Large | Open weights | 207.37 | [SVG](plots/models/hermes-4-llama-3-1-405b-reasoning.svg) |
-| [Hermes 4 - Llama-3.1 70B (Reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b-reasoning) | 2025-08-27 | Medium | Open weights | 200.44 | [SVG](plots/models/hermes-4-llama-3-1-70b-reasoning.svg) |
-| [Hermes 4 - Llama-3.1 405B (Non-reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-405b) | 2025-08-27 | Large | Open weights | 182.19 | [SVG](plots/models/hermes-4-llama-3-1-405b.svg) |
-| [Hermes 4 - Llama-3.1 70B (Non-reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b) | 2025-08-27 | Medium | Open weights | 157.81 | [SVG](plots/models/hermes-4-llama-3-1-70b.svg) |
-| [DeepHermes 3 - Mistral 24B Preview (Non-reasoning)](https://artificialanalysis.ai/models/deephermes-3-mistral-24b-preview) | 2025-03-13 | Small | Open weights | 141.21 | [SVG](plots/models/deephermes-3-mistral-24b-preview.svg) |
-| [Hermes 3 - Llama-3.1 70B](https://artificialanalysis.ai/models/hermes-3-llama-3-1-70b) | 2024-08-15 | Medium | Open weights | 138.89 | [SVG](plots/models/hermes-3-llama-3-1-70b.svg) |
-| [DeepHermes 3 - Llama-3.1 8B Preview (Non-reasoning)](https://artificialanalysis.ai/models/deephermes-3-llama-3-1-8b-preview) | 2025-02-13 | Small | Open weights | 110.88 | [SVG](plots/models/deephermes-3-llama-3-1-8b-preview.svg) |
+| [Hermes 4 - Llama-3.1 405B (Reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-405b-reasoning) | 2025-08-27 | Large | Open weights | 207.40 | [SVG](plots/models/hermes-4-llama-3-1-405b-reasoning.svg) |
+| [Hermes 4 - Llama-3.1 70B (Reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b-reasoning) | 2025-08-27 | Medium | Open weights | 200.48 | [SVG](plots/models/hermes-4-llama-3-1-70b-reasoning.svg) |
+| [Hermes 4 - Llama-3.1 405B (Non-reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-405b) | 2025-08-27 | Large | Open weights | 182.25 | [SVG](plots/models/hermes-4-llama-3-1-405b.svg) |
+| [Hermes 4 - Llama-3.1 70B (Non-reasoning)](https://artificialanalysis.ai/models/hermes-4-llama-3-1-70b) | 2025-08-27 | Medium | Open weights | 157.89 | [SVG](plots/models/hermes-4-llama-3-1-70b.svg) |
+| [DeepHermes 3 - Mistral 24B Preview (Non-reasoning)](https://artificialanalysis.ai/models/deephermes-3-mistral-24b-preview) | 2025-03-13 | Small | Open weights | 141.31 | [SVG](plots/models/deephermes-3-mistral-24b-preview.svg) |
+| [Hermes 3 - Llama-3.1 70B](https://artificialanalysis.ai/models/hermes-3-llama-3-1-70b) | 2024-08-15 | Medium | Open weights | 138.99 | [SVG](plots/models/hermes-3-llama-3-1-70b.svg) |
+| [DeepHermes 3 - Llama-3.1 8B Preview (Non-reasoning)](https://artificialanalysis.ai/models/deephermes-3-llama-3-1-8b-preview) | 2025-02-13 | Small | Open weights | 111.01 | [SVG](plots/models/deephermes-3-llama-3-1-8b-preview.svg) |
 
 ##### Individual plots — All models
 
@@ -4234,9 +4307,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3.1 Nemotron Ultra 253B v1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-1-nemotron-ultra-253b-v1-reasoning) | 2025-04-07 | Large | Open weights | 205.21 | [SVG](plots/models/llama-3-1-nemotron-ultra-253b-v1-reasoning.svg) |
-| [Llama 3.1 Nemotron Nano 4B v1.1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-1-nemotron-nano-4b-reasoning) | 2025-05-20 | Small | Open weights | 183.73 | [SVG](plots/models/llama-3-1-nemotron-nano-4b-reasoning.svg) |
-| [Llama 3.1 Nemotron Instruct 70B](https://artificialanalysis.ai/models/llama-3-1-nemotron-instruct-70b) | 2024-10-15 | Medium | Open weights | 157.49 | [SVG](plots/models/llama-3-1-nemotron-instruct-70b.svg) |
+| [Llama 3.1 Nemotron Ultra 253B v1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-1-nemotron-ultra-253b-v1-reasoning) | 2025-04-07 | Large | Open weights | 205.24 | [SVG](plots/models/llama-3-1-nemotron-ultra-253b-v1-reasoning.svg) |
+| [Llama 3.1 Nemotron Nano 4B v1.1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-1-nemotron-nano-4b-reasoning) | 2025-05-20 | Small | Open weights | 183.78 | [SVG](plots/models/llama-3-1-nemotron-nano-4b-reasoning.svg) |
+| [Llama 3.1 Nemotron Instruct 70B](https://artificialanalysis.ai/models/llama-3-1-nemotron-instruct-70b) | 2024-10-15 | Medium | Open weights | 157.57 | [SVG](plots/models/llama-3-1-nemotron-instruct-70b.svg) |
 
 ##### Individual plots — Llama 3.1
 
@@ -4258,8 +4331,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama 3.3 Nemotron Super 49B v1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-3-nemotron-super-49b-reasoning) | 2025-03-18 | Medium | Open weights | 189.38 | [SVG](plots/models/llama-3-3-nemotron-super-49b-reasoning.svg) |
-| [Llama 3.3 Nemotron Super 49B v1 (Non-reasoning)](https://artificialanalysis.ai/models/llama-3-3-nemotron-super-49b) | 2025-03-18 | Medium | Open weights | 160.54 | [SVG](plots/models/llama-3-3-nemotron-super-49b.svg) |
+| [Llama 3.3 Nemotron Super 49B v1 (Reasoning)](https://artificialanalysis.ai/models/llama-3-3-nemotron-super-49b-reasoning) | 2025-03-18 | Medium | Open weights | 189.42 | [SVG](plots/models/llama-3-3-nemotron-super-49b-reasoning.svg) |
+| [Llama 3.3 Nemotron Super 49B v1 (Non-reasoning)](https://artificialanalysis.ai/models/llama-3-3-nemotron-super-49b) | 2025-03-18 | Medium | Open weights | 160.62 | [SVG](plots/models/llama-3-3-nemotron-super-49b.svg) |
 
 ##### Individual plots — Llama 3.3
 
@@ -4277,8 +4350,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Llama Nemotron Super 49B v1.5 (Reasoning)](https://artificialanalysis.ai/models/llama-nemotron-super-49b-v1-5-reasoning) | 2025-07-25 | Medium | Open weights | 216.17 | [SVG](plots/models/llama-nemotron-super-49b-v1-5-reasoning.svg) |
-| [Llama Nemotron Super 49B v1.5 (Non-reasoning)](https://artificialanalysis.ai/models/llama-nemotron-super-49b-v1-5) | 2025-07-25 | Medium | Open weights | 160.55 | [SVG](plots/models/llama-nemotron-super-49b-v1-5.svg) |
+| [Llama Nemotron Super 49B v1.5 (Reasoning)](https://artificialanalysis.ai/models/llama-nemotron-super-49b-v1-5-reasoning) | 2025-07-25 | Medium | Open weights | 216.20 | [SVG](plots/models/llama-nemotron-super-49b-v1-5-reasoning.svg) |
+| [Llama Nemotron Super 49B v1.5 (Non-reasoning)](https://artificialanalysis.ai/models/llama-nemotron-super-49b-v1-5) | 2025-07-25 | Medium | Open weights | 160.62 | [SVG](plots/models/llama-nemotron-super-49b-v1-5.svg) |
 
 ##### Individual plots — Llama Nemotron
 
@@ -4296,9 +4369,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Nemotron 3 Ultra 550B A55B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b) | 2026-06-04 | Large | Open weights | 270.63 | [SVG](plots/models/nvidia-nemotron-3-ultra-550b-a55b.svg) |
-| [Nemotron 3 Super 120B A12B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-super-120b-a12b) | 2026-03-11 | Medium | Open weights | 233.06 | [SVG](plots/models/nvidia-nemotron-3-super-120b-a12b.svg) |
-| [Nemotron 3 Nano Omni 30B A3B Reasoning](https://artificialanalysis.ai/models/nemotron-3-nano-omni-30b-a3b) | 2026-04-29 | Small | Open weights | 197.55 | [SVG](plots/models/nemotron-3-nano-omni-30b-a3b.svg) |
+| [Nemotron 3 Ultra 550B A55B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-ultra-550b-a55b) | 2026-06-04 | Large | Open weights | 270.66 | [SVG](plots/models/nvidia-nemotron-3-ultra-550b-a55b.svg) |
+| [Nemotron 3 Super 120B A12B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-super-120b-a12b) | 2026-03-11 | Medium | Open weights | 233.09 | [SVG](plots/models/nvidia-nemotron-3-super-120b-a12b.svg) |
+| [Nemotron 3 Nano Omni 30B A3B Reasoning](https://artificialanalysis.ai/models/nemotron-3-nano-omni-30b-a3b) | 2026-04-29 | Small | Open weights | 197.57 | [SVG](plots/models/nemotron-3-nano-omni-30b-a3b.svg) |
 
 ##### Individual plots — Nemotron 3
 
@@ -4321,8 +4394,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Nemotron 3.5 Super VL](https://artificialanalysis.ai/models/nemotron-3-5-super-vl) | 2026-10-15 | Medium | Open weights | 282.58 | [SVG](plots/models/nemotron-3-5-super-vl.svg) |
-| [Nemotron 3.5 Bolt 74B-A9B](https://artificialanalysis.ai/models/nemotron-3-5-bolt-74b-a9b) | 2026-10-15 | Medium | Open weights | 264.79 | [SVG](plots/models/nemotron-3-5-bolt-74b-a9b.svg) |
-| [Nemotron 3.5 Lightning](https://artificialanalysis.ai/models/nemotron-3-5-lightning) | 2026-08-11 | Small | Open weights | 230.66 | [SVG](plots/models/nemotron-3-5-lightning.svg) |
+| [Nemotron 3.5 Bolt 74B-A9B](https://artificialanalysis.ai/models/nemotron-3-5-bolt-74b-a9b) | 2026-10-15 | Medium | Open weights | 264.55 | [SVG](plots/models/nemotron-3-5-bolt-74b-a9b.svg) |
+| [Nemotron 3.5 Lightning](https://artificialanalysis.ai/models/nemotron-3-5-lightning) | 2026-08-11 | Small | Open weights | 230.79 | [SVG](plots/models/nemotron-3-5-lightning.svg) |
 
 ##### Individual plots — Nemotron 3.5
 
@@ -4344,7 +4417,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Nemotron Cascade 2 30B A3B](https://artificialanalysis.ai/models/nemotron-cascade-2-30b-a3b) | 2026-03-19 | Small | Open weights | 226.12 | [SVG](plots/models/nemotron-cascade-2-30b-a3b.svg) |
+| [Nemotron Cascade 2 30B A3B](https://artificialanalysis.ai/models/nemotron-cascade-2-30b-a3b) | 2026-03-19 | Small | Open weights | 226.13 | [SVG](plots/models/nemotron-cascade-2-30b-a3b.svg) |
 
 ##### Individual plots — Nemotron Cascade
 
@@ -4358,13 +4431,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning) | 2025-12-15 | Small | Open weights | 214.59 | [SVG](plots/models/nvidia-nemotron-3-nano-30b-a3b-reasoning.svg) |
-| [NVIDIA Nemotron Nano 12B v2 VL (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl-reasoning) | 2025-10-28 | Small | Open weights | 201.12 | [SVG](plots/models/nvidia-nemotron-nano-12b-v2-vl-reasoning.svg) |
-| [NVIDIA Nemotron Nano 9B V2 (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-9b-v2-reasoning) | 2025-08-18 | Small | Open weights | 196.85 | [SVG](plots/models/nvidia-nemotron-nano-9b-v2-reasoning.svg) |
-| [NVIDIA Nemotron Nano 9B V2 (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-9b-v2) | 2025-08-18 | Small | Open weights | 192.14 | [SVG](plots/models/nvidia-nemotron-nano-9b-v2.svg) |
-| [NVIDIA Nemotron 3 Nano 4B](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-4b) | 2026-03-16 | Tiny | Open weights | 177.30 | [SVG](plots/models/nvidia-nemotron-3-nano-4b.svg) |
-| [NVIDIA Nemotron Nano 12B v2 VL (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl) | 2025-10-28 | Small | Open weights | 164.12 | [SVG](plots/models/nvidia-nemotron-nano-12b-v2-vl.svg) |
-| [NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b) | 2025-12-15 | Small | Open weights | 160.58 | [SVG](plots/models/nvidia-nemotron-3-nano-30b-a3b.svg) |
+| [NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b-reasoning) | 2025-12-15 | Small | Open weights | 214.61 | [SVG](plots/models/nvidia-nemotron-3-nano-30b-a3b-reasoning.svg) |
+| [NVIDIA Nemotron Nano 12B v2 VL (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl-reasoning) | 2025-10-28 | Small | Open weights | 201.16 | [SVG](plots/models/nvidia-nemotron-nano-12b-v2-vl-reasoning.svg) |
+| [NVIDIA Nemotron Nano 9B V2 (Reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-9b-v2-reasoning) | 2025-08-18 | Small | Open weights | 196.89 | [SVG](plots/models/nvidia-nemotron-nano-9b-v2-reasoning.svg) |
+| [NVIDIA Nemotron Nano 9B V2 (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-9b-v2) | 2025-08-18 | Small | Open weights | 192.18 | [SVG](plots/models/nvidia-nemotron-nano-9b-v2.svg) |
+| [NVIDIA Nemotron 3 Nano 4B](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-4b) | 2026-03-16 | Tiny | Open weights | 177.44 | [SVG](plots/models/nvidia-nemotron-3-nano-4b.svg) |
+| [NVIDIA Nemotron Nano 12B v2 VL (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-nano-12b-v2-vl) | 2025-10-28 | Small | Open weights | 164.19 | [SVG](plots/models/nvidia-nemotron-nano-12b-v2-vl.svg) |
+| [NVIDIA Nemotron 3 Nano 30B A3B (Non-reasoning)](https://artificialanalysis.ai/models/nvidia-nemotron-3-nano-30b-a3b) | 2025-12-15 | Small | Open weights | 160.64 | [SVG](plots/models/nvidia-nemotron-3-nano-30b-a3b.svg) |
 
 ##### Individual plots — NVIDIA Nemotron
 
@@ -4410,7 +4483,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-3.5 Turbo](https://artificialanalysis.ai/models/gpt-35-turbo) | 2022-11-30 | Unclassified | Proprietary | 126.96 | [SVG](plots/models/gpt-35-turbo.svg) |
+| [GPT-3.5 Turbo](https://artificialanalysis.ai/models/gpt-35-turbo) | 2022-11-30 | Unclassified | Proprietary | 127.07 | [SVG](plots/models/gpt-35-turbo.svg) |
 
 ##### Individual plots — GPT-3.5
 
@@ -4424,8 +4497,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-4 Turbo](https://artificialanalysis.ai/models/gpt-4-turbo) | 2023-11-06 | Large | Proprietary | 161.72 | [SVG](plots/models/gpt-4-turbo.svg) |
-| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | 2023-03-14 | Unclassified | Proprietary | 141.79 | [SVG](plots/models/gpt-4.svg) |
+| [GPT-4 Turbo](https://artificialanalysis.ai/models/gpt-4-turbo) | 2023-11-06 | Large | Proprietary | 161.79 | [SVG](plots/models/gpt-4-turbo.svg) |
+| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | 2023-03-14 | Unclassified | Proprietary | 141.88 | [SVG](plots/models/gpt-4.svg) |
 
 ##### Individual plots — GPT-4
 
@@ -4443,9 +4516,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-4.1](https://artificialanalysis.ai/models/gpt-4-1) | 2025-04-14 | Large | Proprietary | 199.32 | [SVG](plots/models/gpt-4-1.svg) |
-| [GPT-4.1 mini](https://artificialanalysis.ai/models/gpt-4-1-mini) | 2025-04-14 | Medium | Proprietary | 196.10 | [SVG](plots/models/gpt-4-1-mini.svg) |
-| [GPT-4.1 nano](https://artificialanalysis.ai/models/gpt-4-1-nano) | 2025-04-14 | Medium | Proprietary | 167.64 | [SVG](plots/models/gpt-4-1-nano.svg) |
+| [GPT-4.1](https://artificialanalysis.ai/models/gpt-4-1) | 2025-04-14 | Large | Proprietary | 199.36 | [SVG](plots/models/gpt-4-1.svg) |
+| [GPT-4.1 mini](https://artificialanalysis.ai/models/gpt-4-1-mini) | 2025-04-14 | Medium | Proprietary | 196.13 | [SVG](plots/models/gpt-4-1-mini.svg) |
+| [GPT-4.1 nano](https://artificialanalysis.ai/models/gpt-4-1-nano) | 2025-04-14 | Medium | Proprietary | 167.71 | [SVG](plots/models/gpt-4-1-nano.svg) |
 
 ##### Individual plots — GPT-4.1
 
@@ -4467,12 +4540,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-4o (March 2025, chatgpt-4o-latest)](https://artificialanalysis.ai/models/gpt-4o-chatgpt-03-25) | 2025-03-27 | Unclassified | Proprietary | 182.34 | [SVG](plots/models/gpt-4o-chatgpt-03-25.svg) |
-| [GPT-4o (ChatGPT)](https://artificialanalysis.ai/models/gpt-4o-chatgpt) | 2025-02-15 | Unclassified | Proprietary | 173.10 | [SVG](plots/models/gpt-4o-chatgpt.svg) |
-| [GPT-4o (Aug '24)](https://artificialanalysis.ai/models/gpt-4o-2024-08-06) | 2024-08-06 | Large | Proprietary | 171.92 | [SVG](plots/models/gpt-4o-2024-08-06.svg) |
-| [GPT-4o (Nov '24)](https://artificialanalysis.ai/models/gpt-4o) | 2024-11-20 | Large | Proprietary | 169.48 | [SVG](plots/models/gpt-4o.svg) |
-| [GPT-4o (May '24)](https://artificialanalysis.ai/models/gpt-4o-2024-05-13) | 2024-05-13 | Large | Proprietary | 165.16 | [SVG](plots/models/gpt-4o-2024-05-13.svg) |
-| [GPT-4o mini](https://artificialanalysis.ai/models/gpt-4o-mini) | 2024-07-18 | Medium | Proprietary | 156.18 | [SVG](plots/models/gpt-4o-mini.svg) |
+| [GPT-4o (March 2025, chatgpt-4o-latest)](https://artificialanalysis.ai/models/gpt-4o-chatgpt-03-25) | 2025-03-27 | Unclassified | Proprietary | 182.40 | [SVG](plots/models/gpt-4o-chatgpt-03-25.svg) |
+| [GPT-4o (ChatGPT)](https://artificialanalysis.ai/models/gpt-4o-chatgpt) | 2025-02-15 | Unclassified | Proprietary | 173.16 | [SVG](plots/models/gpt-4o-chatgpt.svg) |
+| [GPT-4o (Aug '24)](https://artificialanalysis.ai/models/gpt-4o-2024-08-06) | 2024-08-06 | Large | Proprietary | 171.99 | [SVG](plots/models/gpt-4o-2024-08-06.svg) |
+| [GPT-4o (Nov '24)](https://artificialanalysis.ai/models/gpt-4o) | 2024-11-20 | Large | Proprietary | 169.54 | [SVG](plots/models/gpt-4o.svg) |
+| [GPT-4o (May '24)](https://artificialanalysis.ai/models/gpt-4o-2024-05-13) | 2024-05-13 | Large | Proprietary | 165.23 | [SVG](plots/models/gpt-4o-2024-05-13.svg) |
+| [GPT-4o mini](https://artificialanalysis.ai/models/gpt-4o-mini) | 2024-07-18 | Medium | Proprietary | 156.25 | [SVG](plots/models/gpt-4o-mini.svg) |
 
 ##### Individual plots — GPT-4o
 
@@ -4506,18 +4579,18 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5 Codex (High)](https://artificialanalysis.ai/models/gpt-5-codex) | 2025-09-23 | Large | Proprietary | 274.31 | [SVG](plots/models/gpt-5-codex.svg) |
-| [GPT-5 (High)](https://artificialanalysis.ai/models/gpt-5) | 2025-08-07 | Large | Proprietary | 271.12 | [SVG](plots/models/gpt-5.svg) |
-| [GPT-5 (Medium)](https://artificialanalysis.ai/models/gpt-5-medium) | 2025-08-07 | Large | Proprietary | 263.86 | [SVG](plots/models/gpt-5-medium.svg) |
+| [GPT-5 Codex (High)](https://artificialanalysis.ai/models/gpt-5-codex) | 2025-09-23 | Large | Proprietary | 274.28 | [SVG](plots/models/gpt-5-codex.svg) |
+| [GPT-5 (High)](https://artificialanalysis.ai/models/gpt-5) | 2025-08-07 | Large | Proprietary | 271.10 | [SVG](plots/models/gpt-5.svg) |
+| [GPT-5 (Medium)](https://artificialanalysis.ai/models/gpt-5-medium) | 2025-08-07 | Large | Proprietary | 263.84 | [SVG](plots/models/gpt-5-medium.svg) |
 | [GPT-5 (Low)](https://artificialanalysis.ai/models/gpt-5-low) | 2025-08-07 | Large | Proprietary | 250.95 | [SVG](plots/models/gpt-5-low.svg) |
-| [GPT-5 mini (High)](https://artificialanalysis.ai/models/gpt-5-mini) | 2025-08-07 | Medium | Proprietary | 250.64 | [SVG](plots/models/gpt-5-mini.svg) |
-| [GPT-5 mini (Medium)](https://artificialanalysis.ai/models/gpt-5-mini-medium) | 2025-08-07 | Medium | Proprietary | 249.05 | [SVG](plots/models/gpt-5-mini-medium.svg) |
-| [GPT-5 nano (High)](https://artificialanalysis.ai/models/gpt-5-nano) | 2025-08-07 | Small | Proprietary | 225.72 | [SVG](plots/models/gpt-5-nano.svg) |
-| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | 2025-08-07 | Small | Proprietary | 221.54 | [SVG](plots/models/gpt-5-nano-medium.svg) |
-| [GPT-5 (ChatGPT)](https://artificialanalysis.ai/models/gpt-5-chatgpt) | 2025-08-07 | Unclassified | Proprietary | 211.08 | [SVG](plots/models/gpt-5-chatgpt.svg) |
-| [GPT-5 mini (Minimal)](https://artificialanalysis.ai/models/gpt-5-mini-minimal) | 2025-08-07 | Unclassified | Proprietary | 202.29 | [SVG](plots/models/gpt-5-mini-minimal.svg) |
-| [GPT-5 (Minimal)](https://artificialanalysis.ai/models/gpt-5-minimal) | 2025-08-07 | Large | Proprietary | 194.41 | [SVG](plots/models/gpt-5-minimal.svg) |
-| [GPT-5 nano (Minimal)](https://artificialanalysis.ai/models/gpt-5-nano-minimal) | 2025-08-07 | Unclassified | Proprietary | 166.37 | [SVG](plots/models/gpt-5-nano-minimal.svg) |
+| [GPT-5 mini (High)](https://artificialanalysis.ai/models/gpt-5-mini) | 2025-08-07 | Medium | Proprietary | 250.58 | [SVG](plots/models/gpt-5-mini.svg) |
+| [GPT-5 mini (Medium)](https://artificialanalysis.ai/models/gpt-5-mini-medium) | 2025-08-07 | Medium | Proprietary | 249.04 | [SVG](plots/models/gpt-5-mini-medium.svg) |
+| [GPT-5 nano (High)](https://artificialanalysis.ai/models/gpt-5-nano) | 2025-08-07 | Small | Proprietary | 225.74 | [SVG](plots/models/gpt-5-nano.svg) |
+| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | 2025-08-07 | Small | Proprietary | 221.56 | [SVG](plots/models/gpt-5-nano-medium.svg) |
+| [GPT-5 (ChatGPT)](https://artificialanalysis.ai/models/gpt-5-chatgpt) | 2025-08-07 | Unclassified | Proprietary | 211.10 | [SVG](plots/models/gpt-5-chatgpt.svg) |
+| [GPT-5 mini (Minimal)](https://artificialanalysis.ai/models/gpt-5-mini-minimal) | 2025-08-07 | Unclassified | Proprietary | 202.33 | [SVG](plots/models/gpt-5-mini-minimal.svg) |
+| [GPT-5 (Minimal)](https://artificialanalysis.ai/models/gpt-5-minimal) | 2025-08-07 | Large | Proprietary | 194.45 | [SVG](plots/models/gpt-5-minimal.svg) |
+| [GPT-5 nano (Minimal)](https://artificialanalysis.ai/models/gpt-5-nano-minimal) | 2025-08-07 | Unclassified | Proprietary | 166.44 | [SVG](plots/models/gpt-5-nano-minimal.svg) |
 
 ##### Individual plots — GPT-5
 
@@ -4575,10 +4648,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.1 (High)](https://artificialanalysis.ai/models/gpt-5-1) | 2025-11-13 | Large | Proprietary | 274.87 | [SVG](plots/models/gpt-5-1.svg) |
-| [GPT-5.1 Codex (High)](https://artificialanalysis.ai/models/gpt-5-1-codex) | 2025-11-13 | Large | Proprietary | 269.79 | [SVG](plots/models/gpt-5-1-codex.svg) |
-| [GPT-5.1 Codex mini (High)](https://artificialanalysis.ai/models/gpt-5-1-codex-mini) | 2025-11-13 | Medium | Proprietary | 254.03 | [SVG](plots/models/gpt-5-1-codex-mini.svg) |
-| [GPT-5.1 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-1-non-reasoning) | 2025-11-13 | Large | Proprietary | 206.72 | [SVG](plots/models/gpt-5-1-non-reasoning.svg) |
+| [GPT-5.1 (High)](https://artificialanalysis.ai/models/gpt-5-1) | 2025-11-13 | Large | Proprietary | 274.86 | [SVG](plots/models/gpt-5-1.svg) |
+| [GPT-5.1 Codex (High)](https://artificialanalysis.ai/models/gpt-5-1-codex) | 2025-11-13 | Large | Proprietary | 269.77 | [SVG](plots/models/gpt-5-1-codex.svg) |
+| [GPT-5.1 Codex mini (High)](https://artificialanalysis.ai/models/gpt-5-1-codex-mini) | 2025-11-13 | Medium | Proprietary | 254.02 | [SVG](plots/models/gpt-5-1-codex-mini.svg) |
+| [GPT-5.1 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-1-non-reasoning) | 2025-11-13 | Large | Proprietary | 206.75 | [SVG](plots/models/gpt-5-1-non-reasoning.svg) |
 
 ##### Individual plots — GPT-5.1
 
@@ -4604,10 +4677,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.2 (Xhigh)](https://artificialanalysis.ai/models/gpt-5-2) | 2025-12-11 | Large | Proprietary | 294.41 | [SVG](plots/models/gpt-5-2.svg) |
-| [GPT-5.2 Codex (Xhigh)](https://artificialanalysis.ai/models/gpt-5-2-codex) | 2025-12-11 | Large | Proprietary | 289.25 | [SVG](plots/models/gpt-5-2-codex.svg) |
-| [GPT-5.2 (Medium)](https://artificialanalysis.ai/models/gpt-5-2-medium) | 2025-12-11 | Large | Proprietary | 277.11 | [SVG](plots/models/gpt-5-2-medium.svg) |
-| [GPT-5.2 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-2-non-reasoning) | 2025-12-11 | Large | Proprietary | 224.99 | [SVG](plots/models/gpt-5-2-non-reasoning.svg) |
+| [GPT-5.2 (Xhigh)](https://artificialanalysis.ai/models/gpt-5-2) | 2025-12-11 | Large | Proprietary | 294.37 | [SVG](plots/models/gpt-5-2.svg) |
+| [GPT-5.2 Codex (Xhigh)](https://artificialanalysis.ai/models/gpt-5-2-codex) | 2025-12-11 | Large | Proprietary | 289.22 | [SVG](plots/models/gpt-5-2-codex.svg) |
+| [GPT-5.2 (Medium)](https://artificialanalysis.ai/models/gpt-5-2-medium) | 2025-12-11 | Large | Proprietary | 277.08 | [SVG](plots/models/gpt-5-2-medium.svg) |
+| [GPT-5.2 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-2-non-reasoning) | 2025-12-11 | Large | Proprietary | 225.01 | [SVG](plots/models/gpt-5-2-non-reasoning.svg) |
 
 ##### Individual plots — GPT-5.2
 
@@ -4633,7 +4706,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.3 Codex (Xhigh)](https://artificialanalysis.ai/models/gpt-5-3-codex) | 2026-02-05 | Large | Proprietary | 300.71 | [SVG](plots/models/gpt-5-3-codex.svg) |
+| [GPT-5.3 Codex (Xhigh)](https://artificialanalysis.ai/models/gpt-5-3-codex) | 2026-02-05 | Large | Proprietary | 300.75 | [SVG](plots/models/gpt-5-3-codex.svg) |
 
 ##### Individual plots — GPT-5.3
 
@@ -4647,15 +4720,15 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.4 (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4) | 2026-03-05 | Large | Proprietary | 309.11 | [SVG](plots/models/gpt-5-4.svg) |
-| [GPT-5.4 mini (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4-mini) | 2026-03-17 | Large | Proprietary | 286.53 | [SVG](plots/models/gpt-5-4-mini.svg) |
-| [GPT-5.4 (Low)](https://artificialanalysis.ai/models/gpt-5-4-low) | 2026-03-05 | Large | Proprietary | 284.50 | [SVG](plots/models/gpt-5-4-low.svg) |
-| [GPT-5.4 nano (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4-nano) | 2026-03-17 | Medium | Proprietary | 269.12 | [SVG](plots/models/gpt-5-4-nano.svg) |
-| [GPT-5.4 mini (Medium)](https://artificialanalysis.ai/models/gpt-5-4-mini-medium) | 2026-03-17 | Large | Proprietary | 253.69 | [SVG](plots/models/gpt-5-4-mini-medium.svg) |
-| [GPT-5.4 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-4-nano-medium) | 2026-03-17 | Medium | Proprietary | 248.71 | [SVG](plots/models/gpt-5-4-nano-medium.svg) |
+| [GPT-5.4 (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4) | 2026-03-05 | Large | Proprietary | 309.15 | [SVG](plots/models/gpt-5-4.svg) |
+| [GPT-5.4 mini (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4-mini) | 2026-03-17 | Large | Proprietary | 286.52 | [SVG](plots/models/gpt-5-4-mini.svg) |
+| [GPT-5.4 (Low)](https://artificialanalysis.ai/models/gpt-5-4-low) | 2026-03-05 | Large | Proprietary | 284.47 | [SVG](plots/models/gpt-5-4-low.svg) |
+| [GPT-5.4 nano (Xhigh)](https://artificialanalysis.ai/models/gpt-5-4-nano) | 2026-03-17 | Medium | Proprietary | 269.08 | [SVG](plots/models/gpt-5-4-nano.svg) |
+| [GPT-5.4 mini (Medium)](https://artificialanalysis.ai/models/gpt-5-4-mini-medium) | 2026-03-17 | Large | Proprietary | 253.68 | [SVG](plots/models/gpt-5-4-mini-medium.svg) |
+| [GPT-5.4 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-4-nano-medium) | 2026-03-17 | Medium | Proprietary | 248.70 | [SVG](plots/models/gpt-5-4-nano-medium.svg) |
 | [GPT-5.4 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-4-non-reasoning) | 2026-03-05 | Large | Proprietary | 243.44 | [SVG](plots/models/gpt-5-4-non-reasoning.svg) |
-| [GPT-5.4 mini (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-4-mini-non-reasoning) | 2026-03-17 | Large | Proprietary | 207.12 | [SVG](plots/models/gpt-5-4-mini-non-reasoning.svg) |
-| [GPT-5.4 nano (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-4-nano-non-reasoning) | 2026-03-17 | Medium | Proprietary | 197.94 | [SVG](plots/models/gpt-5-4-nano-non-reasoning.svg) |
+| [GPT-5.4 mini (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-4-mini-non-reasoning) | 2026-03-17 | Large | Proprietary | 207.11 | [SVG](plots/models/gpt-5-4-mini-non-reasoning.svg) |
+| [GPT-5.4 nano (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-4-nano-non-reasoning) | 2026-03-17 | Medium | Proprietary | 197.99 | [SVG](plots/models/gpt-5-4-nano-non-reasoning.svg) |
 
 ##### Individual plots — GPT-5.4
 
@@ -4703,11 +4776,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | --- | --- | --- | --- | ---: | --- |
 | [GPT-5.5 (Xhigh)](https://artificialanalysis.ai/models/gpt-5-5) | 2026-04-23 | Large | Proprietary | 320.00 | [SVG](plots/models/gpt-5-5.svg) |
 | [GPT-5.5 (High)](https://artificialanalysis.ai/models/gpt-5-5-high) | 2026-04-23 | Large | Proprietary | 312.46 | [SVG](plots/models/gpt-5-5-high.svg) |
-| [GPT-5.5 (Medium)](https://artificialanalysis.ai/models/gpt-5-5-medium) | 2026-04-23 | Large | Proprietary | 307.24 | [SVG](plots/models/gpt-5-5-medium.svg) |
-| [GPT-5.5 (Low)](https://artificialanalysis.ai/models/gpt-5-5-low) | 2026-04-23 | Large | Proprietary | 290.27 | [SVG](plots/models/gpt-5-5-low.svg) |
-| [GPT-5.5 Instant (June 2026)](https://artificialanalysis.ai/models/gpt-5-5-instant-06-26) | 2026-06-25 | Large | Proprietary | 279.47 | [SVG](plots/models/gpt-5-5-instant-06-26.svg) |
-| [GPT-5.5 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-5-non-reasoning) | 2026-04-23 | Large | Proprietary | 270.71 | [SVG](plots/models/gpt-5-5-non-reasoning.svg) |
-| [GPT-5.5 Instant (May 2026)](https://artificialanalysis.ai/models/gpt-5-5-instant-05-26) | 2026-05-05 | Large | Proprietary | 265.92 | [SVG](plots/models/gpt-5-5-instant-05-26.svg) |
+| [GPT-5.5 (Medium)](https://artificialanalysis.ai/models/gpt-5-5-medium) | 2026-04-23 | Large | Proprietary | 307.23 | [SVG](plots/models/gpt-5-5-medium.svg) |
+| [GPT-5.5 (Low)](https://artificialanalysis.ai/models/gpt-5-5-low) | 2026-04-23 | Large | Proprietary | 290.28 | [SVG](plots/models/gpt-5-5-low.svg) |
+| [GPT-5.5 Instant (June 2026)](https://artificialanalysis.ai/models/gpt-5-5-instant-06-26) | 2026-06-25 | Large | Proprietary | 279.54 | [SVG](plots/models/gpt-5-5-instant-06-26.svg) |
+| [GPT-5.5 (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-5-non-reasoning) | 2026-04-23 | Large | Proprietary | 270.68 | [SVG](plots/models/gpt-5-5-non-reasoning.svg) |
+| [GPT-5.5 Instant (May 2026)](https://artificialanalysis.ai/models/gpt-5-5-instant-05-26) | 2026-05-05 | Large | Proprietary | 265.91 | [SVG](plots/models/gpt-5-5-instant-05-26.svg) |
 
 ##### Individual plots — GPT-5.5
 
@@ -4745,12 +4818,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.6 Luna (Max)](https://artificialanalysis.ai/models/gpt-5-6-luna) | 2026-07-09 | Medium | Proprietary | 311.19 | [SVG](plots/models/gpt-5-6-luna.svg) |
-| [GPT-5.6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-luna-xhigh) | 2026-07-09 | Medium | Proprietary | 303.16 | [SVG](plots/models/gpt-5-6-luna-xhigh.svg) |
-| [GPT-5.6 Luna (High)](https://artificialanalysis.ai/models/gpt-5-6-luna-high) | 2026-07-09 | Medium | Proprietary | 296.22 | [SVG](plots/models/gpt-5-6-luna-high.svg) |
-| [GPT-5.6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-5-6-luna-medium) | 2026-07-09 | Medium | Proprietary | 278.35 | [SVG](plots/models/gpt-5-6-luna-medium.svg) |
-| [GPT-5.6 Luna (Low)](https://artificialanalysis.ai/models/gpt-5-6-luna-low) | 2026-07-09 | Medium | Proprietary | 264.59 | [SVG](plots/models/gpt-5-6-luna-low.svg) |
-| [GPT-5.6 Luna (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-luna-non-reasoning) | 2026-07-09 | Medium | Proprietary | 233.28 | [SVG](plots/models/gpt-5-6-luna-non-reasoning.svg) |
+| [GPT-5.6 Luna (Max)](https://artificialanalysis.ai/models/gpt-5-6-luna) | 2026-07-09 | Medium | Proprietary | 311.05 | [SVG](plots/models/gpt-5-6-luna.svg) |
+| [GPT-5.6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-luna-xhigh) | 2026-07-09 | Medium | Proprietary | 303.12 | [SVG](plots/models/gpt-5-6-luna-xhigh.svg) |
+| [GPT-5.6 Luna (High)](https://artificialanalysis.ai/models/gpt-5-6-luna-high) | 2026-07-09 | Medium | Proprietary | 296.14 | [SVG](plots/models/gpt-5-6-luna-high.svg) |
+| [GPT-5.6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-5-6-luna-medium) | 2026-07-09 | Medium | Proprietary | 278.23 | [SVG](plots/models/gpt-5-6-luna-medium.svg) |
+| [GPT-5.6 Luna (Low)](https://artificialanalysis.ai/models/gpt-5-6-luna-low) | 2026-07-09 | Medium | Proprietary | 264.42 | [SVG](plots/models/gpt-5-6-luna-low.svg) |
+| [GPT-5.6 Luna (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-luna-non-reasoning) | 2026-07-09 | Medium | Proprietary | 233.10 | [SVG](plots/models/gpt-5-6-luna-non-reasoning.svg) |
 
 ##### Individual plots — GPT-5.6 · Medium
 
@@ -4784,18 +4857,18 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-5.6 Sol (Max)](https://artificialanalysis.ai/models/gpt-5-6-sol) | 2026-07-09 | Large | Proprietary | 331.83 | [SVG](plots/models/gpt-5-6-sol.svg) |
-| [GPT-5.6 Terra (Max)](https://artificialanalysis.ai/models/gpt-5-6-terra) | 2026-07-09 | Large | Proprietary | 323.94 | [SVG](plots/models/gpt-5-6-terra.svg) |
-| [GPT-5.6 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-sol-xhigh) | 2026-07-09 | Large | Proprietary | 323.33 | [SVG](plots/models/gpt-5-6-sol-xhigh.svg) |
-| [GPT-5.6 Sol (High)](https://artificialanalysis.ai/models/gpt-5-6-sol-high) | 2026-07-09 | Large | Proprietary | 319.97 | [SVG](plots/models/gpt-5-6-sol-high.svg) |
-| [GPT-5.6 Sol (Medium)](https://artificialanalysis.ai/models/gpt-5-6-sol-medium) | 2026-07-09 | Large | Proprietary | 315.86 | [SVG](plots/models/gpt-5-6-sol-medium.svg) |
-| [GPT-5.6 Terra (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-terra-xhigh) | 2026-07-09 | Large | Proprietary | 310.36 | [SVG](plots/models/gpt-5-6-terra-xhigh.svg) |
-| [GPT-5.6 Sol (Low)](https://artificialanalysis.ai/models/gpt-5-6-sol-low) | 2026-07-09 | Large | Proprietary | 302.62 | [SVG](plots/models/gpt-5-6-sol-low.svg) |
-| [GPT-5.6 Terra (High)](https://artificialanalysis.ai/models/gpt-5-6-terra-high) | 2026-07-09 | Large | Proprietary | 302.07 | [SVG](plots/models/gpt-5-6-terra-high.svg) |
-| [GPT-5.6 Terra (Medium)](https://artificialanalysis.ai/models/gpt-5-6-terra-medium) | 2026-07-09 | Large | Proprietary | 292.08 | [SVG](plots/models/gpt-5-6-terra-medium.svg) |
-| [GPT-5.6 Terra (Low)](https://artificialanalysis.ai/models/gpt-5-6-terra-low) | 2026-07-09 | Large | Proprietary | 283.22 | [SVG](plots/models/gpt-5-6-terra-low.svg) |
-| [GPT-5.6 Sol (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-sol-non-reasoning) | 2026-07-09 | Large | Proprietary | 280.75 | [SVG](plots/models/gpt-5-6-sol-non-reasoning.svg) |
-| [GPT-5.6 Terra (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-terra-non-reasoning) | 2026-07-09 | Large | Proprietary | 261.64 | [SVG](plots/models/gpt-5-6-terra-non-reasoning.svg) |
+| [GPT-5.6 Sol (Max)](https://artificialanalysis.ai/models/gpt-5-6-sol) | 2026-07-09 | Large | Proprietary | 331.68 | [SVG](plots/models/gpt-5-6-sol.svg) |
+| [GPT-5.6 Terra (Max)](https://artificialanalysis.ai/models/gpt-5-6-terra) | 2026-07-09 | Large | Proprietary | 323.74 | [SVG](plots/models/gpt-5-6-terra.svg) |
+| [GPT-5.6 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-sol-xhigh) | 2026-07-09 | Large | Proprietary | 323.24 | [SVG](plots/models/gpt-5-6-sol-xhigh.svg) |
+| [GPT-5.6 Sol (High)](https://artificialanalysis.ai/models/gpt-5-6-sol-high) | 2026-07-09 | Large | Proprietary | 319.85 | [SVG](plots/models/gpt-5-6-sol-high.svg) |
+| [GPT-5.6 Sol (Medium)](https://artificialanalysis.ai/models/gpt-5-6-sol-medium) | 2026-07-09 | Large | Proprietary | 315.83 | [SVG](plots/models/gpt-5-6-sol-medium.svg) |
+| [GPT-5.6 Terra (Xhigh)](https://artificialanalysis.ai/models/gpt-5-6-terra-xhigh) | 2026-07-09 | Large | Proprietary | 310.32 | [SVG](plots/models/gpt-5-6-terra-xhigh.svg) |
+| [GPT-5.6 Sol (Low)](https://artificialanalysis.ai/models/gpt-5-6-sol-low) | 2026-07-09 | Large | Proprietary | 302.58 | [SVG](plots/models/gpt-5-6-sol-low.svg) |
+| [GPT-5.6 Terra (High)](https://artificialanalysis.ai/models/gpt-5-6-terra-high) | 2026-07-09 | Large | Proprietary | 302.03 | [SVG](plots/models/gpt-5-6-terra-high.svg) |
+| [GPT-5.6 Terra (Medium)](https://artificialanalysis.ai/models/gpt-5-6-terra-medium) | 2026-07-09 | Large | Proprietary | 292.05 | [SVG](plots/models/gpt-5-6-terra-medium.svg) |
+| [GPT-5.6 Terra (Low)](https://artificialanalysis.ai/models/gpt-5-6-terra-low) | 2026-07-09 | Large | Proprietary | 283.21 | [SVG](plots/models/gpt-5-6-terra-low.svg) |
+| [GPT-5.6 Sol (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-sol-non-reasoning) | 2026-07-09 | Large | Proprietary | 280.63 | [SVG](plots/models/gpt-5-6-sol-non-reasoning.svg) |
+| [GPT-5.6 Terra (Non-reasoning)](https://artificialanalysis.ai/models/gpt-5-6-terra-non-reasoning) | 2026-07-09 | Large | Proprietary | 261.57 | [SVG](plots/models/gpt-5-6-terra-non-reasoning.svg) |
 
 ##### Individual plots — GPT-5.6 · Large
 
@@ -4853,12 +4926,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 2026-09-22 | Medium | Proprietary | 316.52 | [SVG](plots/models/gpt-6-luna.svg) |
-| [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 2026-09-22 | Medium | Proprietary | 309.52 | [SVG](plots/models/gpt-6-luna-xhigh.svg) |
-| [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 2026-09-22 | Medium | Proprietary | 305.57 | [SVG](plots/models/gpt-6-luna-high.svg) |
-| [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 2026-09-22 | Medium | Proprietary | 299.36 | [SVG](plots/models/gpt-6-luna-medium.svg) |
-| [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 2026-09-22 | Medium | Proprietary | 274.04 | [SVG](plots/models/gpt-6-luna-low.svg) |
-| [GPT-6 Luna (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-luna-non-reasoning) | 2026-09-22 | Medium | Proprietary | 246.28 | [SVG](plots/models/gpt-6-luna-non-reasoning.svg) |
+| [GPT-6 Luna (Max)](https://artificialanalysis.ai/models/gpt-6-luna) | 2026-09-22 | Medium | Proprietary | 316.43 | [SVG](plots/models/gpt-6-luna.svg) |
+| [GPT-6 Luna (Xhigh)](https://artificialanalysis.ai/models/gpt-6-luna-xhigh) | 2026-09-22 | Medium | Proprietary | 309.45 | [SVG](plots/models/gpt-6-luna-xhigh.svg) |
+| [GPT-6 Luna (High)](https://artificialanalysis.ai/models/gpt-6-luna-high) | 2026-09-22 | Medium | Proprietary | 305.54 | [SVG](plots/models/gpt-6-luna-high.svg) |
+| [GPT-6 Luna (Medium)](https://artificialanalysis.ai/models/gpt-6-luna-medium) | 2026-09-22 | Medium | Proprietary | 299.40 | [SVG](plots/models/gpt-6-luna-medium.svg) |
+| [GPT-6 Luna (Low)](https://artificialanalysis.ai/models/gpt-6-luna-low) | 2026-09-22 | Medium | Proprietary | 274.09 | [SVG](plots/models/gpt-6-luna-low.svg) |
+| [GPT-6 Luna (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-luna-non-reasoning) | 2026-09-22 | Medium | Proprietary | 246.18 | [SVG](plots/models/gpt-6-luna-non-reasoning.svg) |
 
 ##### Individual plots — GPT-6 · Medium
 
@@ -4892,17 +4965,17 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-6 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-astra) | 2026-09-03 | Large | Proprietary | 351.88 | [SVG](plots/models/gpt-6-astra.svg) |
-| [GPT-6 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-astra-xhigh) | 2026-09-03 | Large | Proprietary | 349.86 | [SVG](plots/models/gpt-6-astra-xhigh.svg) |
-| [GPT-6 Astra (High)](https://artificialanalysis.ai/models/gpt-6-astra-high) | 2026-09-03 | Large | Proprietary | 348.85 | [SVG](plots/models/gpt-6-astra-high.svg) |
-| [GPT-6 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-astra-medium) | 2026-09-03 | Large | Proprietary | 345.03 | [SVG](plots/models/gpt-6-astra-medium.svg) |
-| [GPT-6 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-sol) | 2026-09-22 | Large | Proprietary | 337.07 | [SVG](plots/models/gpt-6-sol.svg) |
-| [GPT-6 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-astra-low) | 2026-09-03 | Large | Proprietary | 336.64 | [SVG](plots/models/gpt-6-astra-low.svg) |
-| [GPT-6 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-sol-xhigh) | 2026-09-22 | Large | Proprietary | 327.76 | [SVG](plots/models/gpt-6-sol-xhigh.svg) |
-| [GPT-6 Sol (High)](https://artificialanalysis.ai/models/gpt-6-sol-high) | 2026-09-22 | Large | Proprietary | 324.61 | [SVG](plots/models/gpt-6-sol-high.svg) |
-| [GPT-6 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-sol-medium) | 2026-09-22 | Large | Proprietary | 317.94 | [SVG](plots/models/gpt-6-sol-medium.svg) |
-| [GPT-6 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-sol-low) | 2026-09-22 | Large | Proprietary | 307.42 | [SVG](plots/models/gpt-6-sol-low.svg) |
-| [GPT-6 Sol (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-sol-non-reasoning) | 2026-09-22 | Large | Proprietary | 295.19 | [SVG](plots/models/gpt-6-sol-non-reasoning.svg) |
+| [GPT-6 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-astra) | 2026-09-03 | Large | Proprietary | 351.36 | [SVG](plots/models/gpt-6-astra.svg) |
+| [GPT-6 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-astra-xhigh) | 2026-09-03 | Large | Proprietary | 349.14 | [SVG](plots/models/gpt-6-astra-xhigh.svg) |
+| [GPT-6 Astra (High)](https://artificialanalysis.ai/models/gpt-6-astra-high) | 2026-09-03 | Large | Proprietary | 348.17 | [SVG](plots/models/gpt-6-astra-high.svg) |
+| [GPT-6 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-astra-medium) | 2026-09-03 | Large | Proprietary | 344.43 | [SVG](plots/models/gpt-6-astra-medium.svg) |
+| [GPT-6 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-sol) | 2026-09-22 | Large | Proprietary | 336.69 | [SVG](plots/models/gpt-6-sol.svg) |
+| [GPT-6 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-astra-low) | 2026-09-03 | Large | Proprietary | 336.19 | [SVG](plots/models/gpt-6-astra-low.svg) |
+| [GPT-6 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-sol-xhigh) | 2026-09-22 | Large | Proprietary | 327.69 | [SVG](plots/models/gpt-6-sol-xhigh.svg) |
+| [GPT-6 Sol (High)](https://artificialanalysis.ai/models/gpt-6-sol-high) | 2026-09-22 | Large | Proprietary | 324.50 | [SVG](plots/models/gpt-6-sol-high.svg) |
+| [GPT-6 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-sol-medium) | 2026-09-22 | Large | Proprietary | 317.86 | [SVG](plots/models/gpt-6-sol-medium.svg) |
+| [GPT-6 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-sol-low) | 2026-09-22 | Large | Proprietary | 307.43 | [SVG](plots/models/gpt-6-sol-low.svg) |
+| [GPT-6 Sol (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-sol-non-reasoning) | 2026-09-22 | Large | Proprietary | 295.28 | [SVG](plots/models/gpt-6-sol-non-reasoning.svg) |
 
 ##### Individual plots — GPT-6 · Large
 
@@ -4956,17 +5029,17 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-6.1 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-1-sol) | 2026-09-29 | Large | Proprietary | 350.49 | [SVG](plots/models/gpt-6-1-sol.svg) |
-| [GPT-6.1 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh) | 2026-09-29 | Large | Proprietary | 347.17 | [SVG](plots/models/gpt-6-1-sol-xhigh.svg) |
-| [GPT-6.1 Terra (Max)](https://artificialanalysis.ai/models/gpt-6-1-terra) | 2026-10-26 | Large | Proprietary | 346.59 | [SVG](plots/models/gpt-6-1-terra.svg) |
-| [GPT-6.1 Sol (High)](https://artificialanalysis.ai/models/gpt-6-1-sol-high) | 2026-09-29 | Large | Proprietary | 344.43 | [SVG](plots/models/gpt-6-1-sol-high.svg) |
-| [GPT-6.1 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-1-sol-medium) | 2026-09-29 | Large | Proprietary | 339.55 | [SVG](plots/models/gpt-6-1-sol-medium.svg) |
-| [GPT-6.1 Terra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-terra-xhigh) | 2026-10-26 | Large | Proprietary | 339.06 | [SVG](plots/models/gpt-6-1-terra-xhigh.svg) |
-| [GPT-6.1 Terra (High)](https://artificialanalysis.ai/models/gpt-6-1-terra-high) | 2026-10-26 | Large | Proprietary | 334.83 | [SVG](plots/models/gpt-6-1-terra-high.svg) |
-| [GPT-6.1 Terra (Medium)](https://artificialanalysis.ai/models/gpt-6-1-terra-medium) | 2026-10-26 | Large | Proprietary | 329.57 | [SVG](plots/models/gpt-6-1-terra-medium.svg) |
-| [GPT-6.1 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-1-sol-low) | 2026-09-29 | Large | Proprietary | 328.03 | [SVG](plots/models/gpt-6-1-sol-low.svg) |
-| [GPT-6.1 Terra (Low)](https://artificialanalysis.ai/models/gpt-6-1-terra-low) | 2026-10-26 | Large | Proprietary | 317.56 | [SVG](plots/models/gpt-6-1-terra-low.svg) |
-| [GPT-6.1 Terra (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-1-terra-non-reasoning) | 2026-10-26 | Large | Proprietary | 316.37 | [SVG](plots/models/gpt-6-1-terra-non-reasoning.svg) |
+| [GPT-6.1 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-1-sol) | 2026-09-29 | Large | Proprietary | 349.85 | [SVG](plots/models/gpt-6-1-sol.svg) |
+| [GPT-6.1 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-sol-xhigh) | 2026-09-29 | Large | Proprietary | 346.46 | [SVG](plots/models/gpt-6-1-sol-xhigh.svg) |
+| [GPT-6.1 Terra (Max)](https://artificialanalysis.ai/models/gpt-6-1-terra) | 2026-10-26 | Large | Proprietary | 346.10 | [SVG](plots/models/gpt-6-1-terra.svg) |
+| [GPT-6.1 Sol (High)](https://artificialanalysis.ai/models/gpt-6-1-sol-high) | 2026-09-29 | Large | Proprietary | 343.83 | [SVG](plots/models/gpt-6-1-sol-high.svg) |
+| [GPT-6.1 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-1-sol-medium) | 2026-09-29 | Large | Proprietary | 339.01 | [SVG](plots/models/gpt-6-1-sol-medium.svg) |
+| [GPT-6.1 Terra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-1-terra-xhigh) | 2026-10-26 | Large | Proprietary | 338.80 | [SVG](plots/models/gpt-6-1-terra-xhigh.svg) |
+| [GPT-6.1 Terra (High)](https://artificialanalysis.ai/models/gpt-6-1-terra-high) | 2026-10-26 | Large | Proprietary | 334.54 | [SVG](plots/models/gpt-6-1-terra-high.svg) |
+| [GPT-6.1 Terra (Medium)](https://artificialanalysis.ai/models/gpt-6-1-terra-medium) | 2026-10-26 | Large | Proprietary | 329.31 | [SVG](plots/models/gpt-6-1-terra-medium.svg) |
+| [GPT-6.1 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-1-sol-low) | 2026-09-29 | Large | Proprietary | 327.83 | [SVG](plots/models/gpt-6-1-sol-low.svg) |
+| [GPT-6.1 Terra (Low)](https://artificialanalysis.ai/models/gpt-6-1-terra-low) | 2026-10-26 | Large | Proprietary | 317.45 | [SVG](plots/models/gpt-6-1-terra-low.svg) |
+| [GPT-6.1 Terra (Non-reasoning)](https://artificialanalysis.ai/models/gpt-6-1-terra-non-reasoning) | 2026-10-26 | Large | Proprietary | 316.23 | [SVG](plots/models/gpt-6-1-terra-non-reasoning.svg) |
 
 ##### Individual plots — GPT-6.1
 
@@ -5020,16 +5093,16 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-6.2 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-2-astra) | 2026-11-17 | Large | Proprietary | 363.37 | [SVG](plots/models/gpt-6-2-astra.svg) |
-| [GPT-6.2 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh) | 2026-11-17 | Large | Proprietary | 362.94 | [SVG](plots/models/gpt-6-2-astra-xhigh.svg) |
-| [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | 2026-11-17 | Large | Proprietary | 361.14 | [SVG](plots/models/gpt-6-2-astra-high.svg) |
-| [GPT-6.2 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-2-astra-medium) | 2026-11-17 | Large | Proprietary | 355.75 | [SVG](plots/models/gpt-6-2-astra-medium.svg) |
-| [GPT-6.2 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-2-sol) | 2026-11-17 | Large | Proprietary | 355.25 | [SVG](plots/models/gpt-6-2-sol.svg) |
-| [GPT-6.2 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-sol-xhigh) | 2026-11-17 | Large | Proprietary | 353.20 | [SVG](plots/models/gpt-6-2-sol-xhigh.svg) |
-| [GPT-6.2 Sol (High)](https://artificialanalysis.ai/models/gpt-6-2-sol-high) | 2026-11-17 | Large | Proprietary | 352.53 | [SVG](plots/models/gpt-6-2-sol-high.svg) |
-| [GPT-6.2 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-2-sol-medium) | 2026-11-17 | Large | Proprietary | 348.41 | [SVG](plots/models/gpt-6-2-sol-medium.svg) |
-| [GPT-6.2 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-2-astra-low) | 2026-11-17 | Large | Proprietary | 342.38 | [SVG](plots/models/gpt-6-2-astra-low.svg) |
-| [GPT-6.2 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-2-sol-low) | 2026-11-17 | Large | Proprietary | 334.45 | [SVG](plots/models/gpt-6-2-sol-low.svg) |
+| [GPT-6.2 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-2-astra) | 2026-11-17 | Large | Proprietary | 362.52 | [SVG](plots/models/gpt-6-2-astra.svg) |
+| [GPT-6.2 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh) | 2026-11-17 | Large | Proprietary | 361.82 | [SVG](plots/models/gpt-6-2-astra-xhigh.svg) |
+| [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | 2026-11-17 | Large | Proprietary | 359.92 | [SVG](plots/models/gpt-6-2-astra-high.svg) |
+| [GPT-6.2 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-2-astra-medium) | 2026-11-17 | Large | Proprietary | 354.82 | [SVG](plots/models/gpt-6-2-astra-medium.svg) |
+| [GPT-6.2 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-2-sol) | 2026-11-17 | Large | Proprietary | 354.61 | [SVG](plots/models/gpt-6-2-sol.svg) |
+| [GPT-6.2 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-sol-xhigh) | 2026-11-17 | Large | Proprietary | 352.41 | [SVG](plots/models/gpt-6-2-sol-xhigh.svg) |
+| [GPT-6.2 Sol (High)](https://artificialanalysis.ai/models/gpt-6-2-sol-high) | 2026-11-17 | Large | Proprietary | 351.83 | [SVG](plots/models/gpt-6-2-sol-high.svg) |
+| [GPT-6.2 Sol (Medium)](https://artificialanalysis.ai/models/gpt-6-2-sol-medium) | 2026-11-17 | Large | Proprietary | 347.80 | [SVG](plots/models/gpt-6-2-sol-medium.svg) |
+| [GPT-6.2 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-2-astra-low) | 2026-11-17 | Large | Proprietary | 341.84 | [SVG](plots/models/gpt-6-2-astra-low.svg) |
+| [GPT-6.2 Sol (Low)](https://artificialanalysis.ai/models/gpt-6-2-sol-low) | 2026-11-17 | Large | Proprietary | 334.00 | [SVG](plots/models/gpt-6-2-sol-low.svg) |
 
 ##### Individual plots — GPT-6.2
 
@@ -5079,12 +5152,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) | 2026-12-11 | Large | Proprietary | 370.12 | [SVG](plots/models/gpt-6-3-astra.svg) |
-| [GPT-6.3 Astra (Persistent)](https://artificialanalysis.ai/models/gpt-6-3-astra-persistent) | 2026-12-11 | Large | Proprietary | 367.42 | [SVG](plots/models/gpt-6-3-astra-persistent.svg) |
-| [GPT-6.3 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh) | 2026-12-11 | Large | Proprietary | 366.52 | [SVG](plots/models/gpt-6-3-astra-xhigh.svg) |
-| [GPT-6.3 Astra (High)](https://artificialanalysis.ai/models/gpt-6-3-astra-high) | 2026-12-11 | Large | Proprietary | 364.50 | [SVG](plots/models/gpt-6-3-astra-high.svg) |
-| [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | 2026-12-11 | Large | Proprietary | 357.82 | [SVG](plots/models/gpt-6-3-astra-medium.svg) |
-| [GPT-6.3 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-3-astra-low) | 2026-12-11 | Large | Proprietary | 339.90 | [SVG](plots/models/gpt-6-3-astra-low.svg) |
+| [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) | 2026-12-11 | Large | Proprietary | 368.91 | [SVG](plots/models/gpt-6-3-astra.svg) |
+| [GPT-6.3 Astra (Persistent)](https://artificialanalysis.ai/models/gpt-6-3-astra-persistent) | 2026-12-11 | Large | Proprietary | 366.37 | [SVG](plots/models/gpt-6-3-astra-persistent.svg) |
+| [GPT-6.3 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh) | 2026-12-11 | Large | Proprietary | 365.16 | [SVG](plots/models/gpt-6-3-astra-xhigh.svg) |
+| [GPT-6.3 Astra (High)](https://artificialanalysis.ai/models/gpt-6-3-astra-high) | 2026-12-11 | Large | Proprietary | 363.25 | [SVG](plots/models/gpt-6-3-astra-high.svg) |
+| [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | 2026-12-11 | Large | Proprietary | 356.84 | [SVG](plots/models/gpt-6-3-astra-medium.svg) |
+| [GPT-6.3 Astra (Low)](https://artificialanalysis.ai/models/gpt-6-3-astra-low) | 2026-12-11 | Large | Proprietary | 339.48 | [SVG](plots/models/gpt-6-3-astra-low.svg) |
 
 ##### Individual plots — GPT-6.3
 
@@ -5118,8 +5191,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [gpt-oss-120b (High)](https://artificialanalysis.ai/models/gpt-oss-120b) | 2025-08-05 | Medium | Open weights | 239.91 | [SVG](plots/models/gpt-oss-120b.svg) |
-| [gpt-oss-120b (Low)](https://artificialanalysis.ai/models/gpt-oss-120b-low) | 2025-08-05 | Medium | Open weights | 215.28 | [SVG](plots/models/gpt-oss-120b-low.svg) |
+| [gpt-oss-120b (High)](https://artificialanalysis.ai/models/gpt-oss-120b) | 2025-08-05 | Medium | Open weights | 239.96 | [SVG](plots/models/gpt-oss-120b.svg) |
+| [gpt-oss-120b (Low)](https://artificialanalysis.ai/models/gpt-oss-120b-low) | 2025-08-05 | Medium | Open weights | 215.29 | [SVG](plots/models/gpt-oss-120b-low.svg) |
 
 ##### Individual plots — gpt-oss-120b
 
@@ -5137,8 +5210,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [gpt-oss-20b (High)](https://artificialanalysis.ai/models/gpt-oss-20b) | 2025-08-05 | Small | Open weights | 217.85 | [SVG](plots/models/gpt-oss-20b.svg) |
-| [gpt-oss-20b (Low)](https://artificialanalysis.ai/models/gpt-oss-20b-low) | 2025-08-05 | Small | Open weights | 205.71 | [SVG](plots/models/gpt-oss-20b-low.svg) |
+| [gpt-oss-20b (High)](https://artificialanalysis.ai/models/gpt-oss-20b) | 2025-08-05 | Small | Open weights | 217.87 | [SVG](plots/models/gpt-oss-20b.svg) |
+| [gpt-oss-20b (Low)](https://artificialanalysis.ai/models/gpt-oss-20b-low) | 2025-08-05 | Small | Open weights | 205.75 | [SVG](plots/models/gpt-oss-20b-low.svg) |
 
 ##### Individual plots — gpt-oss-20b
 
@@ -5156,7 +5229,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [o1](https://artificialanalysis.ai/models/o1) | 2024-12-05 | Large | Proprietary | 227.87 | [SVG](plots/models/o1.svg) |
+| [o1](https://artificialanalysis.ai/models/o1) | 2024-12-05 | Large | Proprietary | 227.88 | [SVG](plots/models/o1.svg) |
 
 ##### Individual plots — o1
 
@@ -5170,7 +5243,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [o1-mini](https://artificialanalysis.ai/models/o1-mini) | 2024-09-12 | Unclassified | Proprietary | 200.19 | [SVG](plots/models/o1-mini.svg) |
+| [o1-mini](https://artificialanalysis.ai/models/o1-mini) | 2024-09-12 | Unclassified | Proprietary | 200.22 | [SVG](plots/models/o1-mini.svg) |
 
 ##### Individual plots — o1-mini
 
@@ -5198,7 +5271,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [o3](https://artificialanalysis.ai/models/o3) | 2025-04-16 | Unclassified | Proprietary | 257.82 | [SVG](plots/models/o3.svg) |
+| [o3](https://artificialanalysis.ai/models/o3) | 2025-04-16 | Unclassified | Proprietary | 257.80 | [SVG](plots/models/o3.svg) |
 
 ##### Individual plots — o3
 
@@ -5213,7 +5286,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [o3-mini (High)](https://artificialanalysis.ai/models/o3-mini-high) | 2025-01-31 | Unclassified | Proprietary | 220.00 | [SVG](plots/models/o3-mini-high.svg) |
-| [o3-mini](https://artificialanalysis.ai/models/o3-mini) | 2025-01-31 | Unclassified | Proprietary | 214.86 | [SVG](plots/models/o3-mini.svg) |
+| [o3-mini](https://artificialanalysis.ai/models/o3-mini) | 2025-01-31 | Unclassified | Proprietary | 214.89 | [SVG](plots/models/o3-mini.svg) |
 
 ##### Individual plots — o3-mini
 
@@ -5253,11 +5326,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [MiniCPM5-15B-A2.5B](https://artificialanalysis.ai/models/minicpm5-15b-a2-5b) | 2026-12-03 | Small | Open weights | 264.26 | [SVG](plots/models/minicpm5-15b-a2-5b.svg) |
-| [MiniCPM5-2B](https://artificialanalysis.ai/models/minicpm5-2b) | 2026-09-07 | Tiny | Open weights | 221.53 | [SVG](plots/models/minicpm5-2b.svg) |
-| [MiniCPM5-1B (Reasoning)](https://artificialanalysis.ai/models/minicpm5-1b) | 2026-05-25 | Tiny | Open weights | 168.83 | [SVG](plots/models/minicpm5-1b.svg) |
-| [MiniCPM5-1B (Non-reasoning)](https://artificialanalysis.ai/models/minicpm5-1b-non-reasoning) | 2026-05-25 | Tiny | Open weights | 164.12 | [SVG](plots/models/minicpm5-1b-non-reasoning.svg) |
-| [MiniCPM-V 4.6 1.3B](https://artificialanalysis.ai/models/minicpm-v4-6-1-3b) | 2026-05-11 | Tiny | Open weights | 157.03 | [SVG](plots/models/minicpm-v4-6-1-3b.svg) |
+| [MiniCPM5-15B-A2.5B](https://artificialanalysis.ai/models/minicpm5-15b-a2-5b) | 2026-12-03 | Small | Open weights | 264.38 | [SVG](plots/models/minicpm5-15b-a2-5b.svg) |
+| [MiniCPM5-2B](https://artificialanalysis.ai/models/minicpm5-2b) | 2026-09-07 | Tiny | Open weights | 221.46 | [SVG](plots/models/minicpm5-2b.svg) |
+| [MiniCPM5-1B (Reasoning)](https://artificialanalysis.ai/models/minicpm5-1b) | 2026-05-25 | Tiny | Open weights | 168.90 | [SVG](plots/models/minicpm5-1b.svg) |
+| [MiniCPM5-1B (Non-reasoning)](https://artificialanalysis.ai/models/minicpm5-1b-non-reasoning) | 2026-05-25 | Tiny | Open weights | 164.20 | [SVG](plots/models/minicpm5-1b-non-reasoning.svg) |
+| [MiniCPM-V 4.6 1.3B](https://artificialanalysis.ai/models/minicpm-v4-6-1-3b) | 2026-05-11 | Tiny | Open weights | 157.09 | [SVG](plots/models/minicpm-v4-6-1-3b.svg) |
 
 ##### Individual plots — All models
 
@@ -5295,7 +5368,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [OpenChat 3.5 (1210)](https://artificialanalysis.ai/models/openchat-35) | 2023-12-18 | Small | Open weights | 115.27 | [SVG](plots/models/openchat-35.svg) |
+| [OpenChat 3.5 (1210)](https://artificialanalysis.ai/models/openchat-35) | 2023-12-18 | Small | Open weights | 115.40 | [SVG](plots/models/openchat-35.svg) |
 
 ##### Individual plots — All models
 
@@ -5317,8 +5390,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Sonar](https://artificialanalysis.ai/models/sonar) | 2025-01-21 | Unclassified | Proprietary | 173.18 | [SVG](plots/models/sonar.svg) |
-| [Sonar Pro](https://artificialanalysis.ai/models/sonar-pro) | 2025-01-21 | Unclassified | Proprietary | 168.86 | [SVG](plots/models/sonar-pro.svg) |
+| [Sonar](https://artificialanalysis.ai/models/sonar) | 2025-01-21 | Unclassified | Proprietary | 173.24 | [SVG](plots/models/sonar.svg) |
+| [Sonar Pro](https://artificialanalysis.ai/models/sonar-pro) | 2025-01-21 | Unclassified | Proprietary | 168.93 | [SVG](plots/models/sonar-pro.svg) |
 
 ##### Individual plots — All models
 
@@ -5344,7 +5417,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [INTELLECT-3 (Based on GLM-4.5-Air)](https://artificialanalysis.ai/models/intellect-3) | 2025-11-27 | Medium | Open weights | 221.26 | [SVG](plots/models/intellect-3.svg) |
+| [INTELLECT-3 (Based on GLM-4.5-Air)](https://artificialanalysis.ai/models/intellect-3) | 2025-11-27 | Medium | Open weights | 221.28 | [SVG](plots/models/intellect-3.svg) |
 
 ##### Individual plots — All models
 
@@ -5366,8 +5439,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Beam 2.0 (Pre-RL Checkpoint)](https://artificialanalysis.ai/models/reflection-beam-2-0-pre-rl-checkpoint) | 2026-12-11 | Unclassified | Proprietary | 320.96 | [SVG](plots/models/reflection-beam-2-0-pre-rl-checkpoint.svg) |
-| [Beam 1.0](https://artificialanalysis.ai/models/reflection-beam) | 2026-10-16 | Large | Open weights | 295.52 | [SVG](plots/models/reflection-beam.svg) |
+| [Beam 2.0 (Pre-RL Checkpoint)](https://artificialanalysis.ai/models/reflection-beam-2-0-pre-rl-checkpoint) | 2026-12-11 | Unclassified | Proprietary | 320.72 | [SVG](plots/models/reflection-beam-2-0-pre-rl-checkpoint.svg) |
+| [Beam 1.0](https://artificialanalysis.ai/models/reflection-beam) | 2026-10-16 | Large | Open weights | 295.58 | [SVG](plots/models/reflection-beam.svg) |
 
 ##### Individual plots — All models
 
@@ -5393,7 +5466,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Reka Flash 3](https://artificialanalysis.ai/models/reka-flash-3) | 2025-03-10 | Small | Open weights | 182.72 | [SVG](plots/models/reka-flash-3.svg) |
+| [Reka Flash 3](https://artificialanalysis.ai/models/reka-flash-3) | 2025-03-10 | Small | Open weights | 182.77 | [SVG](plots/models/reka-flash-3.svg) |
 
 ##### Individual plots — All models
 
@@ -5415,8 +5488,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Agnes 2.5 Pro Theta](https://artificialanalysis.ai/models/agnes-2-5-pro-theta) | 2026-11-07 | Medium | Proprietary | 301.25 | [SVG](plots/models/agnes-2-5-pro-theta.svg) |
-| [Agnes 2.5 Pro Beta](https://artificialanalysis.ai/models/agnes-2-5-pro-beta) | 2026-08-26 | Unclassified | Proprietary | 294.44 | [SVG](plots/models/agnes-2-5-pro-beta.svg) |
+| [Agnes 2.5 Pro Theta](https://artificialanalysis.ai/models/agnes-2-5-pro-theta) | 2026-11-07 | Medium | Proprietary | 301.32 | [SVG](plots/models/agnes-2-5-pro-theta.svg) |
+| [Agnes 2.5 Pro Beta](https://artificialanalysis.ai/models/agnes-2-5-pro-beta) | 2026-08-26 | Unclassified | Proprietary | 294.41 | [SVG](plots/models/agnes-2-5-pro-beta.svg) |
 
 ##### Individual plots — All models
 
@@ -5442,9 +5515,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Sarvam 105B (High)](https://artificialanalysis.ai/models/sarvam-105b) | 2026-03-06 | Medium | Open weights | 191.72 | [SVG](plots/models/sarvam-105b.svg) |
-| [Sarvam 30B (High)](https://artificialanalysis.ai/models/sarvam-30b) | 2026-03-06 | Small | Open weights | 172.16 | [SVG](plots/models/sarvam-30b.svg) |
-| [Sarvam M (Reasoning, Based on Mistral Small 3.1)](https://artificialanalysis.ai/models/sarvam-m-reasoning) | 2025-05-23 | Small | Open weights | 163.10 | [SVG](plots/models/sarvam-m-reasoning.svg) |
+| [Sarvam 105B (High)](https://artificialanalysis.ai/models/sarvam-105b) | 2026-03-06 | Medium | Open weights | 191.77 | [SVG](plots/models/sarvam-105b.svg) |
+| [Sarvam 30B (High)](https://artificialanalysis.ai/models/sarvam-30b) | 2026-03-06 | Small | Open weights | 172.23 | [SVG](plots/models/sarvam-30b.svg) |
+| [Sarvam M (Reasoning, Based on Mistral Small 3.1)](https://artificialanalysis.ai/models/sarvam-m-reasoning) | 2025-05-23 | Small | Open weights | 163.17 | [SVG](plots/models/sarvam-m-reasoning.svg) |
 
 ##### Individual plots — All models
 
@@ -5475,7 +5548,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Apriel-v1.6-15B-Thinker](https://artificialanalysis.ai/models/apriel-v1-6-15b-thinker) | 2025-11-25 | Small | Open weights | 234.21 | [SVG](plots/models/apriel-v1-6-15b-thinker.svg) |
-| [Apriel-v1.5-15B-Thinker](https://artificialanalysis.ai/models/apriel-v1-5-15b-thinker) | 2025-09-30 | Small | Open weights | 221.59 | [SVG](plots/models/apriel-v1-5-15b-thinker.svg) |
+| [Apriel-v1.5-15B-Thinker](https://artificialanalysis.ai/models/apriel-v1-5-15b-thinker) | 2025-09-30 | Small | Open weights | 221.61 | [SVG](plots/models/apriel-v1-5-15b-thinker.svg) |
 
 ##### Individual plots — All models
 
@@ -5501,8 +5574,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Nex N3-Flash-Preview (max)](https://artificialanalysis.ai/models/nex-n3-flash-preview) | 2026-12-11 | Large | Proprietary | 315.39 | [SVG](plots/models/nex-n3-flash-preview.svg) |
-| [Nex-N2-Pro (Based on Qwen3.5-397B-A17B)](https://artificialanalysis.ai/models/nex-n2-pro) | 2026-06-02 | Large | Open weights | 283.06 | [SVG](plots/models/nex-n2-pro.svg) |
+| [Nex N3-Flash-Preview (max)](https://artificialanalysis.ai/models/nex-n3-flash-preview) | 2026-12-11 | Large | Proprietary | 315.24 | [SVG](plots/models/nex-n3-flash-preview.svg) |
+| [Nex-N2-Pro (Based on Qwen3.5-397B-A17B)](https://artificialanalysis.ai/models/nex-n2-pro) | 2026-06-02 | Large | Open weights | 283.02 | [SVG](plots/models/nex-n2-pro.svg) |
 
 ##### Individual plots — All models
 
@@ -5528,7 +5601,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [A.X-K2](https://artificialanalysis.ai/models/a-x-k2) | 2026-08-12 | Large | Open weights | 260.78 | [SVG](plots/models/a-x-k2.svg) |
+| [A.X-K2](https://artificialanalysis.ai/models/a-x-k2) | 2026-08-12 | Large | Open weights | 260.83 | [SVG](plots/models/a-x-k2.svg) |
 
 ##### Individual plots — All models
 
@@ -5550,7 +5623,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 2 (Dec '24)](https://artificialanalysis.ai/models/grok-2-1212) | 2024-12-12 | Large | Open weights | 162.34 | [SVG](plots/models/grok-2-1212.svg) |
+| [Grok 2 (Dec '24)](https://artificialanalysis.ai/models/grok-2-1212) | 2024-12-12 | Large | Open weights | 162.42 | [SVG](plots/models/grok-2-1212.svg) |
 
 ##### Individual plots — Grok 2
 
@@ -5565,7 +5638,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Grok 3 mini Reasoning (High)](https://artificialanalysis.ai/models/grok-3-mini-reasoning) | 2025-02-19 | Small | Proprietary | 235.96 | [SVG](plots/models/grok-3-mini-reasoning.svg) |
-| [Grok 3](https://artificialanalysis.ai/models/grok-3) | 2025-02-19 | Large | Proprietary | 195.19 | [SVG](plots/models/grok-3.svg) |
+| [Grok 3](https://artificialanalysis.ai/models/grok-3) | 2025-02-19 | Large | Proprietary | 195.24 | [SVG](plots/models/grok-3.svg) |
 
 ##### Individual plots — Grok 3
 
@@ -5583,9 +5656,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4](https://artificialanalysis.ai/models/grok-4) | 2025-07-10 | Large | Proprietary | 261.86 | [SVG](plots/models/grok-4.svg) |
-| [Grok 4 Fast (Reasoning)](https://artificialanalysis.ai/models/grok-4-fast-reasoning) | 2025-09-19 | Medium | Proprietary | 248.58 | [SVG](plots/models/grok-4-fast-reasoning.svg) |
-| [Grok 4 Fast (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-fast) | 2025-09-19 | Medium | Proprietary | 190.45 | [SVG](plots/models/grok-4-fast.svg) |
+| [Grok 4](https://artificialanalysis.ai/models/grok-4) | 2025-07-10 | Large | Proprietary | 261.85 | [SVG](plots/models/grok-4.svg) |
+| [Grok 4 Fast (Reasoning)](https://artificialanalysis.ai/models/grok-4-fast-reasoning) | 2025-09-19 | Medium | Proprietary | 248.57 | [SVG](plots/models/grok-4-fast-reasoning.svg) |
+| [Grok 4 Fast (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-fast) | 2025-09-19 | Medium | Proprietary | 190.49 | [SVG](plots/models/grok-4-fast.svg) |
 
 ##### Individual plots — Grok 4
 
@@ -5607,8 +5680,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.1 Fast (Reasoning)](https://artificialanalysis.ai/models/grok-4-1-fast-reasoning) | 2025-11-19 | Unclassified | Proprietary | 255.07 | [SVG](plots/models/grok-4-1-fast-reasoning.svg) |
-| [Grok 4.1 Fast (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-1-fast) | 2025-11-19 | Unclassified | Proprietary | 197.07 | [SVG](plots/models/grok-4-1-fast.svg) |
+| [Grok 4.1 Fast (Reasoning)](https://artificialanalysis.ai/models/grok-4-1-fast-reasoning) | 2025-11-19 | Unclassified | Proprietary | 255.06 | [SVG](plots/models/grok-4-1-fast-reasoning.svg) |
+| [Grok 4.1 Fast (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-1-fast) | 2025-11-19 | Unclassified | Proprietary | 197.12 | [SVG](plots/models/grok-4-1-fast.svg) |
 
 ##### Individual plots — Grok 4.1
 
@@ -5626,10 +5699,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.20 0309 v2 (Reasoning)](https://artificialanalysis.ai/models/grok-4-20) | 2026-04-07 | Large | Proprietary | 281.25 | [SVG](plots/models/grok-4-20.svg) |
-| [Grok 4.20 0309 (Reasoning)](https://artificialanalysis.ai/models/grok-4-20-0309) | 2026-03-10 | Large | Proprietary | 276.11 | [SVG](plots/models/grok-4-20-0309.svg) |
-| [Grok 4.20 0309 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-20-0309-non-reasoning) | 2026-03-10 | Large | Proprietary | 227.39 | [SVG](plots/models/grok-4-20-0309-non-reasoning.svg) |
-| [Grok 4.20 0309 v2 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-20-non-reasoning) | 2026-04-07 | Large | Proprietary | 224.88 | [SVG](plots/models/grok-4-20-non-reasoning.svg) |
+| [Grok 4.20 0309 v2 (Reasoning)](https://artificialanalysis.ai/models/grok-4-20) | 2026-04-07 | Large | Proprietary | 281.23 | [SVG](plots/models/grok-4-20.svg) |
+| [Grok 4.20 0309 (Reasoning)](https://artificialanalysis.ai/models/grok-4-20-0309) | 2026-03-10 | Large | Proprietary | 276.09 | [SVG](plots/models/grok-4-20-0309.svg) |
+| [Grok 4.20 0309 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-20-0309-non-reasoning) | 2026-03-10 | Large | Proprietary | 227.41 | [SVG](plots/models/grok-4-20-0309-non-reasoning.svg) |
+| [Grok 4.20 0309 v2 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-20-non-reasoning) | 2026-04-07 | Large | Proprietary | 224.90 | [SVG](plots/models/grok-4-20-non-reasoning.svg) |
 
 ##### Individual plots — Grok 4.20
 
@@ -5655,10 +5728,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.3 (Medium)](https://artificialanalysis.ai/models/grok-4-3-medium) | 2026-04-30 | Large | Proprietary | 276.83 | [SVG](plots/models/grok-4-3-medium.svg) |
-| [Grok 4.3 (High)](https://artificialanalysis.ai/models/grok-4-3) | 2026-04-30 | Large | Proprietary | 270.34 | [SVG](plots/models/grok-4-3.svg) |
-| [Grok 4.3 (Low)](https://artificialanalysis.ai/models/grok-4-3-low) | 2026-04-30 | Large | Proprietary | 265.14 | [SVG](plots/models/grok-4-3-low.svg) |
-| [Grok 4.3 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-3-non-reasoning) | 2026-04-30 | Large | Proprietary | 228.17 | [SVG](plots/models/grok-4-3-non-reasoning.svg) |
+| [Grok 4.3 (Medium)](https://artificialanalysis.ai/models/grok-4-3-medium) | 2026-04-30 | Large | Proprietary | 276.81 | [SVG](plots/models/grok-4-3-medium.svg) |
+| [Grok 4.3 (High)](https://artificialanalysis.ai/models/grok-4-3) | 2026-04-30 | Large | Proprietary | 270.32 | [SVG](plots/models/grok-4-3.svg) |
+| [Grok 4.3 (Low)](https://artificialanalysis.ai/models/grok-4-3-low) | 2026-04-30 | Large | Proprietary | 265.13 | [SVG](plots/models/grok-4-3-low.svg) |
+| [Grok 4.3 (Non-reasoning)](https://artificialanalysis.ai/models/grok-4-3-non-reasoning) | 2026-04-30 | Large | Proprietary | 228.05 | [SVG](plots/models/grok-4-3-non-reasoning.svg) |
 
 ##### Individual plots — Grok 4.3
 
@@ -5684,7 +5757,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.5 (High)](https://artificialanalysis.ai/models/grok-4-5) | 2026-07-08 | Large | Proprietary | 311.23 | [SVG](plots/models/grok-4-5.svg) |
+| [Grok 4.5 (High)](https://artificialanalysis.ai/models/grok-4-5) | 2026-07-08 | Large | Proprietary | 311.17 | [SVG](plots/models/grok-4-5.svg) |
 
 ##### Individual plots — Grok 4.5
 
@@ -5698,10 +5771,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.6 (High)](https://artificialanalysis.ai/models/grok-4-6) | 2026-08-12 | Large | Proprietary | 320.66 | [SVG](plots/models/grok-4-6.svg) |
-| [Grok 4.6 (Xhigh)](https://artificialanalysis.ai/models/grok-4-6-xhigh) | 2026-08-12 | Large | Proprietary | 318.08 | [SVG](plots/models/grok-4-6-xhigh.svg) |
-| [Grok 4.6 (Medium)](https://artificialanalysis.ai/models/grok-4-6-medium) | 2026-08-12 | Large | Proprietary | 317.86 | [SVG](plots/models/grok-4-6-medium.svg) |
-| [Grok 4.6 (Low)](https://artificialanalysis.ai/models/grok-4-6-low) | 2026-08-12 | Large | Proprietary | 302.56 | [SVG](plots/models/grok-4-6-low.svg) |
+| [Grok 4.6 (High)](https://artificialanalysis.ai/models/grok-4-6) | 2026-08-12 | Large | Proprietary | 320.56 | [SVG](plots/models/grok-4-6.svg) |
+| [Grok 4.6 (Xhigh)](https://artificialanalysis.ai/models/grok-4-6-xhigh) | 2026-08-12 | Large | Proprietary | 317.89 | [SVG](plots/models/grok-4-6-xhigh.svg) |
+| [Grok 4.6 (Medium)](https://artificialanalysis.ai/models/grok-4-6-medium) | 2026-08-12 | Large | Proprietary | 317.74 | [SVG](plots/models/grok-4-6-medium.svg) |
+| [Grok 4.6 (Low)](https://artificialanalysis.ai/models/grok-4-6-low) | 2026-08-12 | Large | Proprietary | 302.47 | [SVG](plots/models/grok-4-6-low.svg) |
 
 ##### Individual plots — Grok 4.6
 
@@ -5727,9 +5800,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok 4.7 (High)](https://artificialanalysis.ai/models/grok-4-7-high) | 2026-09-21 | Large | Proprietary | 320.81 | [SVG](plots/models/grok-4-7-high.svg) |
-| [Grok 4.7 (Xhigh)](https://artificialanalysis.ai/models/grok-4-7) | 2026-09-21 | Large | Proprietary | 320.66 | [SVG](plots/models/grok-4-7.svg) |
-| [Grok 4.7 (Low)](https://artificialanalysis.ai/models/grok-4-7-low) | 2026-09-21 | Large | Proprietary | 315.56 | [SVG](plots/models/grok-4-7-low.svg) |
+| [Grok 4.7 (High)](https://artificialanalysis.ai/models/grok-4-7-high) | 2026-09-21 | Large | Proprietary | 320.66 | [SVG](plots/models/grok-4-7-high.svg) |
+| [Grok 4.7 (Xhigh)](https://artificialanalysis.ai/models/grok-4-7) | 2026-09-21 | Large | Proprietary | 320.55 | [SVG](plots/models/grok-4-7.svg) |
+| [Grok 4.7 (Low)](https://artificialanalysis.ai/models/grok-4-7-low) | 2026-09-21 | Large | Proprietary | 315.39 | [SVG](plots/models/grok-4-7-low.svg) |
 
 ##### Individual plots — Grok 4.7
 
@@ -5751,7 +5824,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok Beta](https://artificialanalysis.ai/models/grok-beta) | 2024-08-13 | Unclassified | Proprietary | 156.95 | [SVG](plots/models/grok-beta.svg) |
+| [Grok Beta](https://artificialanalysis.ai/models/grok-beta) | 2024-08-13 | Unclassified | Proprietary | 157.03 | [SVG](plots/models/grok-beta.svg) |
 
 ##### Individual plots — Grok Beta
 
@@ -5765,7 +5838,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok Build 0.1 0616](https://artificialanalysis.ai/models/grok-build-0-1-06-16) | 2026-06-16 | Unclassified | Proprietary | 279.50 | [SVG](plots/models/grok-build-0-1-06-16.svg) |
+| [Grok Build 0.1 0616](https://artificialanalysis.ai/models/grok-build-0-1-06-16) | 2026-06-16 | Unclassified | Proprietary | 279.46 | [SVG](plots/models/grok-build-0-1-06-16.svg) |
 
 ##### Individual plots — Grok Build
 
@@ -5779,7 +5852,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Grok Code Fast 1](https://artificialanalysis.ai/models/grok-code-fast-1) | 2025-08-28 | Unclassified | Proprietary | 218.04 | [SVG](plots/models/grok-code-fast-1.svg) |
+| [Grok Code Fast 1](https://artificialanalysis.ai/models/grok-code-fast-1) | 2025-08-28 | Unclassified | Proprietary | 218.06 | [SVG](plots/models/grok-code-fast-1.svg) |
 
 ##### Individual plots — Grok Code
 
@@ -5801,12 +5874,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Step 5](https://artificialanalysis.ai/models/step-5) | 2026-11-30 | Large | Proprietary | 329.51 | [SVG](plots/models/step-5.svg) |
-| [Step 5 Preview](https://artificialanalysis.ai/models/step-5-preview) | 2026-09-18 | Large | Open weights | 316.28 | [SVG](plots/models/step-5-preview.svg) |
-| [Step 3.7 Flash](https://artificialanalysis.ai/models/step-3-7-flash) | 2026-05-29 | Large | Open weights | 263.57 | [SVG](plots/models/step-3-7-flash.svg) |
-| [Step 3.5 Flash 2603](https://artificialanalysis.ai/models/step-3-5-flash) | 2026-04-02 | Medium | Proprietary | 259.82 | [SVG](plots/models/step-3-5-flash.svg) |
-| [Step 3.5 Flash](https://artificialanalysis.ai/models/step-3-5-flash-0202) | 2026-02-02 | Large | Open weights | 256.15 | [SVG](plots/models/step-3-5-flash-0202.svg) |
-| [Step3 VL 10B](https://artificialanalysis.ai/models/step-3-vl-10b) | 2026-01-20 | Small | Open weights | 186.46 | [SVG](plots/models/step-3-vl-10b.svg) |
+| [Step 5](https://artificialanalysis.ai/models/step-5) | 2026-11-30 | Large | Proprietary | 329.18 | [SVG](plots/models/step-5.svg) |
+| [Step 5 Preview](https://artificialanalysis.ai/models/step-5-preview) | 2026-09-18 | Large | Open weights | 316.18 | [SVG](plots/models/step-5-preview.svg) |
+| [Step 3.7 Flash](https://artificialanalysis.ai/models/step-3-7-flash) | 2026-05-29 | Large | Open weights | 263.55 | [SVG](plots/models/step-3-7-flash.svg) |
+| [Step 3.5 Flash 2603](https://artificialanalysis.ai/models/step-3-5-flash) | 2026-04-02 | Medium | Proprietary | 259.81 | [SVG](plots/models/step-3-5-flash.svg) |
+| [Step 3.5 Flash](https://artificialanalysis.ai/models/step-3-5-flash-0202) | 2026-02-02 | Large | Open weights | 256.14 | [SVG](plots/models/step-3-5-flash-0202.svg) |
+| [Step3 VL 10B](https://artificialanalysis.ai/models/step-3-vl-10b) | 2026-01-20 | Small | Open weights | 186.52 | [SVG](plots/models/step-3-vl-10b.svg) |
 
 ##### Individual plots — All models
 
@@ -5848,7 +5921,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [SubQ Savant 1.5](https://artificialanalysis.ai/models/subq-savant-1-5) | 2026-12-21 | Medium | Proprietary | 332.72 | [SVG](plots/models/subq-savant-1-5.svg) |
+| [SubQ Savant 1.5](https://artificialanalysis.ai/models/subq-savant-1-5) | 2026-12-21 | Medium | Proprietary | 332.23 | [SVG](plots/models/subq-savant-1-5.svg) |
 
 ##### Individual plots — All models
 
@@ -5870,8 +5943,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Apertus 70B Instruct](https://artificialanalysis.ai/models/apertus-70b-instruct) | 2025-09-02 | Medium | Open weights | 120.44 | [SVG](plots/models/apertus-70b-instruct.svg) |
-| [Apertus 8B Instruct](https://artificialanalysis.ai/models/apertus-8b-instruct) | 2025-09-02 | Small | Open weights | 110.13 | [SVG](plots/models/apertus-8b-instruct.svg) |
+| [Apertus 70B Instruct](https://artificialanalysis.ai/models/apertus-70b-instruct) | 2025-09-02 | Medium | Open weights | 120.56 | [SVG](plots/models/apertus-70b-instruct.svg) |
+| [Apertus 8B Instruct](https://artificialanalysis.ai/models/apertus-8b-instruct) | 2025-09-02 | Small | Open weights | 110.26 | [SVG](plots/models/apertus-8b-instruct.svg) |
 
 ##### Individual plots — All models
 
@@ -5897,11 +5970,11 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Tencent Hy4](https://artificialanalysis.ai/models/tencent-hy4) | 2026-11-03 | Large | Open weights | 326.22 | [SVG](plots/models/tencent-hy4.svg) |
-| [Tencent Hy4 Flash](https://artificialanalysis.ai/models/tencent-hy4-flash) | 2026-11-16 | Large | Open weights | 310.65 | [SVG](plots/models/tencent-hy4-flash.svg) |
+| [Tencent Hy4](https://artificialanalysis.ai/models/tencent-hy4) | 2026-11-03 | Large | Open weights | 325.90 | [SVG](plots/models/tencent-hy4.svg) |
+| [Tencent Hy4 Flash](https://artificialanalysis.ai/models/tencent-hy4-flash) | 2026-11-16 | Large | Open weights | 310.44 | [SVG](plots/models/tencent-hy4-flash.svg) |
 | [Hy3](https://artificialanalysis.ai/models/hy3) | 2026-07-06 | Large | Open weights | 283.50 | [SVG](plots/models/hy3.svg) |
-| [Hy3-preview (Reasoning)](https://artificialanalysis.ai/models/hy3-preview) | 2026-04-23 | Large | Open weights | 266.73 | [SVG](plots/models/hy3-preview.svg) |
-| [Hy3-preview (Non-reasoning)](https://artificialanalysis.ai/models/hy3-non-reasoning) | 2026-04-23 | Large | Open weights | 233.61 | [SVG](plots/models/hy3-non-reasoning.svg) |
+| [Hy3-preview (Reasoning)](https://artificialanalysis.ai/models/hy3-preview) | 2026-04-23 | Large | Open weights | 266.71 | [SVG](plots/models/hy3-preview.svg) |
+| [Hy3-preview (Non-reasoning)](https://artificialanalysis.ai/models/hy3-non-reasoning) | 2026-04-23 | Large | Open weights | 233.62 | [SVG](plots/models/hy3-non-reasoning.svg) |
 
 ##### Individual plots — All models
 
@@ -5939,12 +6012,12 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Inkling 2 Small](https://artificialanalysis.ai/models/inkling-2-small) | 2026-11-05 | Large | Open weights | 317.03 | [SVG](plots/models/inkling-2-small.svg) |
-| [Inkling 2 Mini](https://artificialanalysis.ai/models/inkling-2-mini) | 2026-11-20 | Small | Open weights | 299.50 | [SVG](plots/models/inkling-2-mini.svg) |
-| [Inkling Small](https://artificialanalysis.ai/models/inkling-small) | 2026-07-30 | Large | Open weights | 282.14 | [SVG](plots/models/inkling-small.svg) |
-| [Inkling (Xhigh)](https://artificialanalysis.ai/models/inkling) | 2026-07-15 | Large | Open weights | 281.53 | [SVG](plots/models/inkling.svg) |
-| [Inkling (High)](https://artificialanalysis.ai/models/inkling-high) | 2026-07-15 | Large | Open weights | 268.82 | [SVG](plots/models/inkling-high.svg) |
-| [Inkling Small (High)](https://artificialanalysis.ai/models/inkling-small-high) | 2026-07-30 | Large | Open weights | 266.42 | [SVG](plots/models/inkling-small-high.svg) |
+| [Inkling 2 Small](https://artificialanalysis.ai/models/inkling-2-small) | 2026-11-05 | Large | Open weights | 316.85 | [SVG](plots/models/inkling-2-small.svg) |
+| [Inkling 2 Mini](https://artificialanalysis.ai/models/inkling-2-mini) | 2026-11-20 | Small | Open weights | 299.46 | [SVG](plots/models/inkling-2-mini.svg) |
+| [Inkling Small](https://artificialanalysis.ai/models/inkling-small) | 2026-07-30 | Large | Open weights | 282.23 | [SVG](plots/models/inkling-small.svg) |
+| [Inkling (Xhigh)](https://artificialanalysis.ai/models/inkling) | 2026-07-15 | Large | Open weights | 281.58 | [SVG](plots/models/inkling.svg) |
+| [Inkling (High)](https://artificialanalysis.ai/models/inkling-high) | 2026-07-15 | Large | Open weights | 269.03 | [SVG](plots/models/inkling-high.svg) |
+| [Inkling Small (High)](https://artificialanalysis.ai/models/inkling-small-high) | 2026-07-30 | Large | Open weights | 266.63 | [SVG](plots/models/inkling-small-high.svg) |
 
 ##### Individual plots — All models
 
@@ -5986,7 +6059,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Falcon-H1R-7B](https://artificialanalysis.ai/models/falcon-h1r-7b) | 2026-01-04 | Small | Open weights | 205.00 | [SVG](plots/models/falcon-h1r-7b.svg) |
+| [Falcon-H1R-7B](https://artificialanalysis.ai/models/falcon-h1r-7b) | 2026-01-04 | Small | Open weights | 205.03 | [SVG](plots/models/falcon-h1r-7b.svg) |
 
 ##### Individual plots — All models
 
@@ -6008,8 +6081,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Tri-21B-think Preview](https://artificialanalysis.ai/models/tri-21b-think-preview) | 2026-02-10 | Small | Open weights | 197.74 | [SVG](plots/models/tri-21b-think-preview.svg) |
-| [Tri-21B-Think](https://artificialanalysis.ai/models/tri-21b-think-v0-5) | 2026-02-10 | Small | Open weights | 195.00 | [SVG](plots/models/tri-21b-think-v0-5.svg) |
+| [Tri-21B-think Preview](https://artificialanalysis.ai/models/tri-21b-think-preview) | 2026-02-10 | Small | Open weights | 197.78 | [SVG](plots/models/tri-21b-think-preview.svg) |
+| [Tri-21B-Think](https://artificialanalysis.ai/models/tri-21b-think-v0-5) | 2026-02-10 | Small | Open weights | 195.05 | [SVG](plots/models/tri-21b-think-v0-5.svg) |
 
 ##### Individual plots — All models
 
@@ -6035,17 +6108,17 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Solar Mini 4.5](https://artificialanalysis.ai/models/solar-mini-4-5) | 2026-12-08 | Small | Proprietary | 305.02 | [SVG](plots/models/solar-mini-4-5.svg) |
+| [Solar Mini 4.5](https://artificialanalysis.ai/models/solar-mini-4-5) | 2026-12-08 | Small | Proprietary | 304.93 | [SVG](plots/models/solar-mini-4-5.svg) |
 | [Solar Pro 4](https://artificialanalysis.ai/models/solar-pro4) | 2026-08-06 | Medium | Proprietary | 277.70 | [SVG](plots/models/solar-pro4.svg) |
-| [Solar Mini 4](https://artificialanalysis.ai/models/solar-mini4) | 2026-09-22 | Small | Proprietary | 275.95 | [SVG](plots/models/solar-mini4.svg) |
-| [Solar Open2 250B](https://artificialanalysis.ai/models/solar-open2-250b) | 2026-08-12 | Large | Open weights | 270.80 | [SVG](plots/models/solar-open2-250b.svg) |
-| [Solar Pro 3](https://artificialanalysis.ai/models/solar-pro-3) | 2026-04-06 | Medium | Proprietary | 215.13 | [SVG](plots/models/solar-pro-3.svg) |
-| [Solar Open 100B (Reasoning)](https://artificialanalysis.ai/models/solar-open-100b-reasoning) | 2025-12-17 | Medium | Open weights | 208.43 | [SVG](plots/models/solar-open-100b-reasoning.svg) |
-| [Solar Pro 2 (Reasoning)](https://artificialanalysis.ai/models/solar-pro-2-reasoning) | 2025-07-09 | Unclassified | Proprietary | 199.28 | [SVG](plots/models/solar-pro-2-reasoning.svg) |
-| [Solar Pro 2 (Preview) (Reasoning)](https://artificialanalysis.ai/models/solar-pro-2-preview-reasoning) | 2025-05-20 | Small | Proprietary | 192.09 | [SVG](plots/models/solar-pro-2-preview-reasoning.svg) |
-| [Solar Pro 2 (Non-reasoning)](https://artificialanalysis.ai/models/solar-pro-2) | 2025-07-09 | Unclassified | Proprietary | 177.48 | [SVG](plots/models/solar-pro-2.svg) |
-| [Solar Pro 2 (Preview) (Non-reasoning)](https://artificialanalysis.ai/models/solar-pro-2-preview) | 2025-05-20 | Small | Proprietary | 172.24 | [SVG](plots/models/solar-pro-2-preview.svg) |
-| [Solar Mini](https://artificialanalysis.ai/models/solar-mini) | 2024-01-25 | Small | Open weights | 120.09 | [SVG](plots/models/solar-mini.svg) |
+| [Solar Mini 4](https://artificialanalysis.ai/models/solar-mini4) | 2026-09-22 | Small | Proprietary | 275.92 | [SVG](plots/models/solar-mini4.svg) |
+| [Solar Open2 250B](https://artificialanalysis.ai/models/solar-open2-250b) | 2026-08-12 | Large | Open weights | 270.74 | [SVG](plots/models/solar-open2-250b.svg) |
+| [Solar Pro 3](https://artificialanalysis.ai/models/solar-pro-3) | 2026-04-06 | Medium | Proprietary | 215.19 | [SVG](plots/models/solar-pro-3.svg) |
+| [Solar Open 100B (Reasoning)](https://artificialanalysis.ai/models/solar-open-100b-reasoning) | 2025-12-17 | Medium | Open weights | 208.46 | [SVG](plots/models/solar-open-100b-reasoning.svg) |
+| [Solar Pro 2 (Reasoning)](https://artificialanalysis.ai/models/solar-pro-2-reasoning) | 2025-07-09 | Unclassified | Proprietary | 199.32 | [SVG](plots/models/solar-pro-2-reasoning.svg) |
+| [Solar Pro 2 (Preview) (Reasoning)](https://artificialanalysis.ai/models/solar-pro-2-preview-reasoning) | 2025-05-20 | Small | Proprietary | 192.13 | [SVG](plots/models/solar-pro-2-preview-reasoning.svg) |
+| [Solar Pro 2 (Non-reasoning)](https://artificialanalysis.ai/models/solar-pro-2) | 2025-07-09 | Unclassified | Proprietary | 177.54 | [SVG](plots/models/solar-pro-2.svg) |
+| [Solar Pro 2 (Preview) (Non-reasoning)](https://artificialanalysis.ai/models/solar-pro-2-preview) | 2025-05-20 | Small | Proprietary | 172.30 | [SVG](plots/models/solar-pro-2-preview.svg) |
+| [Solar Mini](https://artificialanalysis.ai/models/solar-mini) | 2024-01-25 | Small | Open weights | 120.21 | [SVG](plots/models/solar-mini.svg) |
 
 ##### Individual plots — All models
 
@@ -6107,17 +6180,17 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | 2026-09-21 | Large | Open weights | 318.66 | [SVG](plots/models/mimo-v2-6-pro.svg) |
-| [MiMo-V2.6-Flash](https://artificialanalysis.ai/models/mimo-v2-6-flash) | 2026-09-21 | Large | Open weights | 308.46 | [SVG](plots/models/mimo-v2-6-flash.svg) |
-| [MiMo-V2.5-Pro (Reasoning)](https://artificialanalysis.ai/models/mimo-v2-5-pro) | 2026-04-22 | Large | Open weights | 280.36 | [SVG](plots/models/mimo-v2-5-pro.svg) |
-| [MiMo-V2-Pro](https://artificialanalysis.ai/models/mimo-v2-pro) | 2026-03-18 | Unclassified | Proprietary | 278.26 | [SVG](plots/models/mimo-v2-pro.svg) |
-| [MiMo-V2.5](https://artificialanalysis.ai/models/mimo-v2-5-0424) | 2026-04-22 | Large | Open weights | 273.97 | [SVG](plots/models/mimo-v2-5-0424.svg) |
-| [MiMo-V2-Omni-0327](https://artificialanalysis.ai/models/mimo-v2-omni-0327) | 2026-03-27 | Unclassified | Proprietary | 268.44 | [SVG](plots/models/mimo-v2-omni-0327.svg) |
-| [MiMo-V2-Flash (Reasoning)](https://artificialanalysis.ai/models/mimo-v2-flash-reasoning) | 2025-12-16 | Large | Open weights | 264.28 | [SVG](plots/models/mimo-v2-flash-reasoning.svg) |
-| [MiMo-V2-Omni](https://artificialanalysis.ai/models/mimo-v2-omni) | 2026-03-19 | Unclassified | Proprietary | 263.46 | [SVG](plots/models/mimo-v2-omni.svg) |
-| [MiMo-V2-Flash (Feb 2026)](https://artificialanalysis.ai/models/mimo-v2-0206) | 2025-12-16 | Large | Open weights | 262.06 | [SVG](plots/models/mimo-v2-0206.svg) |
+| [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | 2026-09-21 | Large | Open weights | 318.41 | [SVG](plots/models/mimo-v2-6-pro.svg) |
+| [MiMo-V2.6-Flash](https://artificialanalysis.ai/models/mimo-v2-6-flash) | 2026-09-21 | Large | Open weights | 308.35 | [SVG](plots/models/mimo-v2-6-flash.svg) |
+| [MiMo-V2.5-Pro (Reasoning)](https://artificialanalysis.ai/models/mimo-v2-5-pro) | 2026-04-22 | Large | Open weights | 280.35 | [SVG](plots/models/mimo-v2-5-pro.svg) |
+| [MiMo-V2-Pro](https://artificialanalysis.ai/models/mimo-v2-pro) | 2026-03-18 | Unclassified | Proprietary | 278.24 | [SVG](plots/models/mimo-v2-pro.svg) |
+| [MiMo-V2.5](https://artificialanalysis.ai/models/mimo-v2-5-0424) | 2026-04-22 | Large | Open weights | 273.95 | [SVG](plots/models/mimo-v2-5-0424.svg) |
+| [MiMo-V2-Omni-0327](https://artificialanalysis.ai/models/mimo-v2-omni-0327) | 2026-03-27 | Unclassified | Proprietary | 268.42 | [SVG](plots/models/mimo-v2-omni-0327.svg) |
+| [MiMo-V2-Flash (Reasoning)](https://artificialanalysis.ai/models/mimo-v2-flash-reasoning) | 2025-12-16 | Large | Open weights | 264.27 | [SVG](plots/models/mimo-v2-flash-reasoning.svg) |
+| [MiMo-V2-Omni](https://artificialanalysis.ai/models/mimo-v2-omni) | 2026-03-19 | Unclassified | Proprietary | 263.45 | [SVG](plots/models/mimo-v2-omni.svg) |
+| [MiMo-V2-Flash (Feb 2026)](https://artificialanalysis.ai/models/mimo-v2-0206) | 2025-12-16 | Large | Open weights | 262.05 | [SVG](plots/models/mimo-v2-0206.svg) |
 | [MiMo-V2.5-Pro (Non-reasoning)](https://artificialanalysis.ai/models/mimo-v2-5-pro-non-reasoning) | 2026-04-22 | Large | Open weights | 240.89 | [SVG](plots/models/mimo-v2-5-pro-non-reasoning.svg) |
-| [MiMo-V2-Flash (Non-reasoning)](https://artificialanalysis.ai/models/mimo-v2-flash) | 2025-12-16 | Large | Open weights | 223.37 | [SVG](plots/models/mimo-v2-flash.svg) |
+| [MiMo-V2-Flash (Non-reasoning)](https://artificialanalysis.ai/models/mimo-v2-flash) | 2025-12-16 | Large | Open weights | 223.34 | [SVG](plots/models/mimo-v2-flash.svg) |
 
 ##### Individual plots — All models
 
@@ -6179,10 +6252,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-4.6V (Reasoning)](https://artificialanalysis.ai/models/glm-4-6v-reasoning) | 2025-12-08 | Medium | Open weights | 198.64 | [SVG](plots/models/glm-4-6v-reasoning.svg) |
-| [GLM-4.5V (Reasoning)](https://artificialanalysis.ai/models/glm-4-5v-reasoning) | 2025-08-11 | Medium | Open weights | 195.13 | [SVG](plots/models/glm-4-5v-reasoning.svg) |
-| [GLM-4.6V (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-6v) | 2025-12-08 | Medium | Open weights | 178.19 | [SVG](plots/models/glm-4-6v.svg) |
-| [GLM-4.5V (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-5v) | 2025-08-11 | Medium | Open weights | 167.72 | [SVG](plots/models/glm-4-5v.svg) |
+| [GLM-4.6V (Reasoning)](https://artificialanalysis.ai/models/glm-4-6v-reasoning) | 2025-12-08 | Medium | Open weights | 198.68 | [SVG](plots/models/glm-4-6v-reasoning.svg) |
+| [GLM-4.5V (Reasoning)](https://artificialanalysis.ai/models/glm-4-5v-reasoning) | 2025-08-11 | Medium | Open weights | 195.18 | [SVG](plots/models/glm-4-5v-reasoning.svg) |
+| [GLM-4.6V (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-6v) | 2025-12-08 | Medium | Open weights | 178.25 | [SVG](plots/models/glm-4-6v.svg) |
+| [GLM-4.5V (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-5v) | 2025-08-11 | Medium | Open weights | 167.79 | [SVG](plots/models/glm-4-5v.svg) |
 
 ##### Individual plots — GLM 4
 
@@ -6208,8 +6281,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-4.5 (Reasoning)](https://artificialanalysis.ai/models/glm-4.5) | 2025-07-28 | Large | Open weights | 227.66 | [SVG](plots/models/glm-4.5.svg) |
-| [GLM-4.5-Air](https://artificialanalysis.ai/models/glm-4-5-air) | 2025-07-28 | Medium | Open weights | 215.27 | [SVG](plots/models/glm-4-5-air.svg) |
+| [GLM-4.5 (Reasoning)](https://artificialanalysis.ai/models/glm-4.5) | 2025-07-28 | Large | Open weights | 227.67 | [SVG](plots/models/glm-4.5.svg) |
+| [GLM-4.5-Air](https://artificialanalysis.ai/models/glm-4-5-air) | 2025-07-28 | Medium | Open weights | 215.30 | [SVG](plots/models/glm-4-5-air.svg) |
 
 ##### Individual plots — GLM 4.5
 
@@ -6227,8 +6300,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-4.6 (Reasoning)](https://artificialanalysis.ai/models/glm-4-6-reasoning) | 2025-09-30 | Large | Open weights | 242.63 | [SVG](plots/models/glm-4-6-reasoning.svg) |
-| [GLM-4.6 (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-6) | 2025-09-30 | Large | Open weights | 208.75 | [SVG](plots/models/glm-4-6.svg) |
+| [GLM-4.6 (Reasoning)](https://artificialanalysis.ai/models/glm-4-6-reasoning) | 2025-09-30 | Large | Open weights | 242.59 | [SVG](plots/models/glm-4-6-reasoning.svg) |
+| [GLM-4.6 (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-6) | 2025-09-30 | Large | Open weights | 208.77 | [SVG](plots/models/glm-4-6.svg) |
 
 ##### Individual plots — GLM 4.6
 
@@ -6246,10 +6319,10 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-4.7 (Reasoning)](https://artificialanalysis.ai/models/glm-4-7) | 2025-12-22 | Large | Open weights | 267.07 | [SVG](plots/models/glm-4-7.svg) |
-| [GLM-4.7-Flash (Reasoning)](https://artificialanalysis.ai/models/glm-4-7-flash) | 2026-01-19 | Small | Open weights | 227.61 | [SVG](plots/models/glm-4-7-flash.svg) |
-| [GLM-4.7 (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-7-non-reasoning) | 2025-12-22 | Large | Open weights | 220.03 | [SVG](plots/models/glm-4-7-non-reasoning.svg) |
-| [GLM-4.7-Flash (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-7-flash-non-reasoning) | 2026-01-19 | Small | Open weights | 194.36 | [SVG](plots/models/glm-4-7-flash-non-reasoning.svg) |
+| [GLM-4.7 (Reasoning)](https://artificialanalysis.ai/models/glm-4-7) | 2025-12-22 | Large | Open weights | 267.01 | [SVG](plots/models/glm-4-7.svg) |
+| [GLM-4.7-Flash (Reasoning)](https://artificialanalysis.ai/models/glm-4-7-flash) | 2026-01-19 | Small | Open weights | 227.62 | [SVG](plots/models/glm-4-7-flash.svg) |
+| [GLM-4.7 (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-7-non-reasoning) | 2025-12-22 | Large | Open weights | 220.05 | [SVG](plots/models/glm-4-7-non-reasoning.svg) |
+| [GLM-4.7-Flash (Non-reasoning)](https://artificialanalysis.ai/models/glm-4-7-flash-non-reasoning) | 2026-01-19 | Small | Open weights | 194.40 | [SVG](plots/models/glm-4-7-flash-non-reasoning.svg) |
 
 ##### Individual plots — GLM 4.7
 
@@ -6275,9 +6348,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5 (Reasoning)](https://artificialanalysis.ai/models/glm-5) | 2026-02-11 | Large | Open weights | 279.99 | [SVG](plots/models/glm-5.svg) |
-| [GLM-5-Turbo](https://artificialanalysis.ai/models/glm-5-turbo) | 2026-03-15 | Unclassified | Proprietary | 276.49 | [SVG](plots/models/glm-5-turbo.svg) |
-| [GLM-5 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-non-reasoning) | 2026-02-11 | Large | Open weights | 245.89 | [SVG](plots/models/glm-5-non-reasoning.svg) |
+| [GLM-5 (Reasoning)](https://artificialanalysis.ai/models/glm-5) | 2026-02-11 | Large | Open weights | 279.97 | [SVG](plots/models/glm-5.svg) |
+| [GLM-5-Turbo](https://artificialanalysis.ai/models/glm-5-turbo) | 2026-03-15 | Unclassified | Proprietary | 276.47 | [SVG](plots/models/glm-5-turbo.svg) |
+| [GLM-5 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-non-reasoning) | 2026-02-11 | Large | Open weights | 245.88 | [SVG](plots/models/glm-5-non-reasoning.svg) |
 
 ##### Individual plots — GLM 5
 
@@ -6299,8 +6372,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5.1 (Reasoning)](https://artificialanalysis.ai/models/glm-5-1) | 2026-04-07 | Large | Open weights | 284.73 | [SVG](plots/models/glm-5-1.svg) |
-| [GLM-5.1 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-1-non-reasoning) | 2026-04-07 | Large | Open weights | 262.90 | [SVG](plots/models/glm-5-1-non-reasoning.svg) |
+| [GLM-5.1 (Reasoning)](https://artificialanalysis.ai/models/glm-5-1) | 2026-04-07 | Large | Open weights | 284.71 | [SVG](plots/models/glm-5-1.svg) |
+| [GLM-5.1 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-1-non-reasoning) | 2026-04-07 | Large | Open weights | 262.89 | [SVG](plots/models/glm-5-1-non-reasoning.svg) |
 
 ##### Individual plots — GLM 5.1
 
@@ -6318,8 +6391,8 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5.2 (Max)](https://artificialanalysis.ai/models/glm-5-2) | 2026-06-16 | Large | Open weights | 300.63 | [SVG](plots/models/glm-5-2.svg) |
-| [GLM-5.2 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-2-non-reasoning) | 2026-06-16 | Large | Open weights | 247.74 | [SVG](plots/models/glm-5-2-non-reasoning.svg) |
+| [GLM-5.2 (Max)](https://artificialanalysis.ai/models/glm-5-2) | 2026-06-16 | Large | Open weights | 300.59 | [SVG](plots/models/glm-5-2.svg) |
+| [GLM-5.2 (Non-reasoning)](https://artificialanalysis.ai/models/glm-5-2-non-reasoning) | 2026-06-16 | Large | Open weights | 247.48 | [SVG](plots/models/glm-5-2-non-reasoning.svg) |
 
 ##### Individual plots — GLM 5.2
 
@@ -6337,9 +6410,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5.3 (Max)](https://artificialanalysis.ai/models/glm-5-3) | 2026-08-18 | Large | Open weights | 319.99 | [SVG](plots/models/glm-5-3.svg) |
-| [GLM-5.3-Flash (Max)](https://artificialanalysis.ai/models/glm-5-3-flash) | 2026-08-26 | Large | Open weights | 314.61 | [SVG](plots/models/glm-5-3-flash.svg) |
-| [GLM-5.3 (Low)](https://artificialanalysis.ai/models/glm-5-3-low) | 2026-08-18 | Large | Open weights | 307.83 | [SVG](plots/models/glm-5-3-low.svg) |
+| [GLM-5.3 (Max)](https://artificialanalysis.ai/models/glm-5-3) | 2026-08-18 | Large | Open weights | 319.85 | [SVG](plots/models/glm-5-3.svg) |
+| [GLM-5.3-Flash (Max)](https://artificialanalysis.ai/models/glm-5-3-flash) | 2026-08-26 | Large | Open weights | 314.51 | [SVG](plots/models/glm-5-3-flash.svg) |
+| [GLM-5.3 (Low)](https://artificialanalysis.ai/models/glm-5-3-low) | 2026-08-18 | Large | Open weights | 307.73 | [SVG](plots/models/glm-5-3-low.svg) |
 
 ##### Individual plots — GLM 5.3
 
@@ -6361,9 +6434,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5.4 (Max)](https://artificialanalysis.ai/models/glm-5-4) | 2026-12-02 | Large | Proprietary | 329.31 | [SVG](plots/models/glm-5-4.svg) |
-| [GLM-5.4 (High)](https://artificialanalysis.ai/models/glm-5-4-high) | 2026-12-02 | Large | Proprietary | 324.47 | [SVG](plots/models/glm-5-4-high.svg) |
-| [GLM-5.4 (Low)](https://artificialanalysis.ai/models/glm-5-4-low) | 2026-12-02 | Large | Proprietary | 318.78 | [SVG](plots/models/glm-5-4-low.svg) |
+| [GLM-5.4 (Max)](https://artificialanalysis.ai/models/glm-5-4) | 2026-12-02 | Large | Proprietary | 328.82 | [SVG](plots/models/glm-5-4.svg) |
+| [GLM-5.4 (High)](https://artificialanalysis.ai/models/glm-5-4-high) | 2026-12-02 | Large | Proprietary | 324.08 | [SVG](plots/models/glm-5-4-high.svg) |
+| [GLM-5.4 (Low)](https://artificialanalysis.ai/models/glm-5-4-low) | 2026-12-02 | Large | Proprietary | 318.55 | [SVG](plots/models/glm-5-4-low.svg) |
 
 ##### Individual plots — GLM 5.4
 
@@ -6385,7 +6458,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM 5V Turbo (Reasoning)](https://artificialanalysis.ai/models/glm-5v-turbo) | 2026-04-01 | Unclassified | Proprietary | 264.14 | [SVG](plots/models/glm-5v-turbo.svg) |
+| [GLM 5V Turbo (Reasoning)](https://artificialanalysis.ai/models/glm-5v-turbo) | 2026-04-01 | Unclassified | Proprietary | 264.12 | [SVG](plots/models/glm-5v-turbo.svg) |
 
 ##### Individual plots — GLM 5V
 

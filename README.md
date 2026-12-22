@@ -5,7 +5,7 @@ A daily, independently maintained log of [Artificial Analysis Progress Index v1]
 ![Selected model Progress Index histories](assets/progress_index.svg)
 
 <!-- SCORE_RANGE:START -->
-**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 777 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
+**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 788 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
 <!-- SCORE_RANGE:END -->
 
 The headline plot tracks the fixed set of 15 model variants listed by stable Artificial Analysis model ID in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart. If a tracked model temporarily has no current score, its historical series remains and its last observation is labeled.
@@ -15,52 +15,52 @@ The **[full model catalog](MODELS.md)** contains individual plots for every scor
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-21T22:07:29Z** · **777** scored model variants · **15** headline models · Index **v1**
+Collected **2026-12-22T20:27:35Z** · **788** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 
 | Model | Creator | Size | Weights | Released | Score | Status |
 | --- | --- | --- | --- | --- | ---: | --- |
-| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | Large | Proprietary | 2026-11-09 | 366.24 | Current |
-| [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | Large | Open weights | 2026-10-23 | 337.33 | Current |
-| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | Meta | Small | Proprietary | 2026-12-08 | 332.66 | Current |
-| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | Medium | Proprietary | 2026-10-07 | 326.55 | Current |
-| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | DeepSeek | Large | Open weights | 2026-09-10 | 318.16 | Current |
-| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | Medium | Open weights | 2026-11-23 | 307.57 | Current |
-| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | Small | Open weights | 2026-12-04 | 304.74 | Current |
-| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | Nanbeige | Tiny | Open weights | 2026-12-10 | 280.87 | Current |
-| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | Google | Large | Proprietary | 2025-06-05 | 244.99 | Current |
-| [o1](https://artificialanalysis.ai/models/o1) | OpenAI | Large | Proprietary | 2024-12-05 | 227.87 | Current |
-| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | OpenAI | Small | Proprietary | 2025-08-07 | 221.54 | Current |
-| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | DeepSeek | Large | Open weights | 2025-01-20 | 209.02 | Current |
-| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | Anthropic | Large | Proprietary | 2024-10-22 | 170.27 | Current |
-| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | OpenAI | Unclassified | Proprietary | 2023-03-14 | 141.79 | Current |
-| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | Google | Tiny | Open weights | 2025-03-12 | 133.41 | Current |
+| [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | Large | Proprietary | 2026-11-09 | 366.40 | Current |
+| [Kimi K3.1 Pro (Max)](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | Large | Open weights | 2026-10-23 | 336.82 | Current |
+| [Muse Ember 1.1 (Max)](https://artificialanalysis.ai/models/muse-ember-1-1) | Meta | Small | Proprietary | 2026-12-08 | 332.23 | Current |
+| [Claude Haiku 5.5 (Max)](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | Medium | Proprietary | 2026-10-07 | 326.50 | Current |
+| [DeepSeek V4.1 Flash (Max)](https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910) | DeepSeek | Large | Open weights | 2026-09-10 | 318.08 | Current |
+| [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | Medium | Open weights | 2026-11-23 | 307.42 | Current |
+| [Qwen4 35B A3B (Xhigh)](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | Small | Open weights | 2026-12-04 | 304.68 | Current |
+| [Nanbeige4.3-3B](https://artificialanalysis.ai/models/nanbeige4-3-3b) | Nanbeige | Tiny | Open weights | 2026-12-10 | 280.94 | Current |
+| [Gemini 2.5 Pro](https://artificialanalysis.ai/models/gemini-2-5-pro) | Google | Large | Proprietary | 2025-06-05 | 244.96 | Current |
+| [o1](https://artificialanalysis.ai/models/o1) | OpenAI | Large | Proprietary | 2024-12-05 | 227.88 | Current |
+| [GPT-5 nano (Medium)](https://artificialanalysis.ai/models/gpt-5-nano-medium) | OpenAI | Small | Proprietary | 2025-08-07 | 221.56 | Current |
+| [DeepSeek R1 (Jan '25)](https://artificialanalysis.ai/models/deepseek-r1-0120) | DeepSeek | Large | Open weights | 2025-01-20 | 209.03 | Current |
+| [Claude 3.5 Sonnet (Oct '24)](https://artificialanalysis.ai/models/claude-35-sonnet) | Anthropic | Large | Proprietary | 2024-10-22 | 170.33 | Current |
+| [GPT-4](https://artificialanalysis.ai/models/gpt-4) | OpenAI | Unclassified | Proprietary | 2023-03-14 | 141.88 | Current |
+| [Gemma 3 4B Instruct](https://artificialanalysis.ai/models/gemma-3-4b) | Google | Tiny | Open weights | 2025-03-12 | 133.52 | Current |
 
 #### Overall top 20
 
 | Rank | Model | Creator | Released | Score |
 | ---: | --- | --- | --- | ---: |
-| 1 | [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) | OpenAI | 2026-12-11 | 370.12 |
-| 2 | [GPT-6.3 Astra (Persistent)](https://artificialanalysis.ai/models/gpt-6-3-astra-persistent) | OpenAI | 2026-12-11 | 367.42 |
-| 3 | [GPT-6.3 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh) | OpenAI | 2026-12-11 | 366.52 |
-| 4 | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | 2026-11-09 | 366.24 |
-| 5 | [GPT-6.3 Astra (High)](https://artificialanalysis.ai/models/gpt-6-3-astra-high) | OpenAI | 2026-12-11 | 364.50 |
-| 6 | [GPT-6.2 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-2-astra) | OpenAI | 2026-11-17 | 363.37 |
-| 7 | [GPT-6.2 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh) | OpenAI | 2026-11-17 | 362.94 |
-| 8 | [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | Anthropic | 2026-11-09 | 362.14 |
-| 9 | [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | OpenAI | 2026-11-17 | 361.14 |
-| 10 | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | Anthropic | 2026-11-09 | 360.66 |
-| 11 | [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | Google | 2026-11-18 | 359.48 |
-| 12 | [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | OpenAI | 2026-12-11 | 357.82 |
-| 13 | [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | Google | 2026-11-18 | 357.22 |
-| 14 | [GPT-6.2 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-2-astra-medium) | OpenAI | 2026-11-17 | 355.75 |
-| 15 | [GPT-6.2 Sol (Max)](https://artificialanalysis.ai/models/gpt-6-2-sol) | OpenAI | 2026-11-17 | 355.25 |
-| 16 | [Claude Opus 5.5 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5-xhigh) | Anthropic | 2026-09-22 | 354.36 |
-| 17 | [Gemini 4 Carbon (High)](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | 2026-10-28 | 353.89 |
-| 18 | [Claude Opus 5.5 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-5) | Anthropic | 2026-09-22 | 353.84 |
-| 19 | [GPT-6.2 Sol (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-sol-xhigh) | OpenAI | 2026-11-17 | 353.20 |
-| 20 | [Gemini 4 Carbon (Medium)](https://artificialanalysis.ai/models/gemini-4-carbon-medium) | Google | 2026-10-28 | 352.99 |
+| 1 | [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) | OpenAI | 2026-12-11 | 368.91 |
+| 2 | [Claude Opus 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6) | Anthropic | 2026-12-21 | 366.77 |
+| 3 | [Claude Fable 5.2 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | 2026-11-09 | 366.40 |
+| 4 | [GPT-6.3 Astra (Persistent)](https://artificialanalysis.ai/models/gpt-6-3-astra-persistent) | OpenAI | 2026-12-11 | 366.37 |
+| 5 | [GPT-6.3 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh) | OpenAI | 2026-12-11 | 365.16 |
+| 6 | [Claude Opus 5.6 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-xhigh) | Anthropic | 2026-12-21 | 363.72 |
+| 7 | [GPT-6.3 Astra (High)](https://artificialanalysis.ai/models/gpt-6-3-astra-high) | OpenAI | 2026-12-11 | 363.25 |
+| 8 | [GPT-6.2 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-2-astra) | OpenAI | 2026-11-17 | 362.52 |
+| 9 | [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | Anthropic | 2026-11-09 | 362.21 |
+| 10 | [Claude Opus 5.6 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-high) | Anthropic | 2026-12-21 | 361.90 |
+| 11 | [GPT-6.2 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh) | OpenAI | 2026-11-17 | 361.82 |
+| 12 | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | Anthropic | 2026-11-09 | 360.57 |
+| 13 | [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | OpenAI | 2026-11-17 | 359.92 |
+| 14 | [Claude Opus 5.6 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-medium) | Anthropic | 2026-12-21 | 359.44 |
+| 15 | [Claude Opus 5.6 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-low) | Anthropic | 2026-12-21 | 359.14 |
+| 16 | [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | Google | 2026-11-18 | 358.92 |
+| 17 | [Claude Sonnet 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6) | Anthropic | 2026-12-21 | 358.47 |
+| 18 | [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | OpenAI | 2026-12-11 | 356.84 |
+| 19 | [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | Google | 2026-11-18 | 356.59 |
+| 20 | [Claude Sonnet 5.6 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-xhigh) | Anthropic | 2026-12-21 | 355.86 |
 
 <!-- TRACKER:END -->
 
