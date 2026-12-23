@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-22**. The catalog contains **788 model variants** across **61 creators**.
+Generated from the repository history through **2026-12-23**. The catalog contains **788 model variants** across **61 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -3046,7 +3046,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
 | [Kimi K3.1 Pro (Max)](https://artificialanalysis.ai/models/kimi-k3-1-pro) | 2026-10-23 | Large | Open weights | 336.82 | [SVG](plots/models/kimi-k3-1-pro.svg) |
-| [Kimi K3.2 Flash](https://artificialanalysis.ai/models/kimi-k3-2-flash) | 2026-12-21 | Medium | Proprietary | 334.73 | [SVG](plots/models/kimi-k3-2-flash.svg) |
+| [Kimi K3.2 Flash (Max)](https://artificialanalysis.ai/models/kimi-k3-2-flash) | 2026-12-21 | Medium | Proprietary | 335.87 | [SVG](plots/models/kimi-k3-2-flash.svg) |
 | [Kimi K3 (Max)](https://artificialanalysis.ai/models/kimi-k3) | 2026-07-16 | Large | Open weights | 319.73 | [SVG](plots/models/kimi-k3.svg) |
 | [Kimi K3 (Low)](https://artificialanalysis.ai/models/kimi-k3-low) | 2026-07-16 | Large | Open weights | 296.77 | [SVG](plots/models/kimi-k3-low.svg) |
 | [Kimi K2.7 Code](https://artificialanalysis.ai/models/kimi-k2-7-code) | 2026-06-12 | Large | Open weights | 286.45 | [SVG](plots/models/kimi-k2-7-code.svg) |
@@ -3105,9 +3105,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Kimi K3.1 Pro (Max) Progress Index history](plots/models/kimi-k3-1-pro.svg)
 
-###### Kimi K3.2 Flash
+###### Kimi K3.2 Flash (Max)
 
-![Kimi K3.2 Flash Progress Index history](plots/models/kimi-k3-2-flash.svg)
+![Kimi K3.2 Flash (Max) Progress Index history](plots/models/kimi-k3-2-flash.svg)
 
 ###### Kimi Linear 48B A3B Instruct
 
@@ -6434,9 +6434,9 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [GLM-5.4 (Max)](https://artificialanalysis.ai/models/glm-5-4) | 2026-12-02 | Large | Proprietary | 328.82 | [SVG](plots/models/glm-5-4.svg) |
-| [GLM-5.4 (High)](https://artificialanalysis.ai/models/glm-5-4-high) | 2026-12-02 | Large | Proprietary | 324.08 | [SVG](plots/models/glm-5-4-high.svg) |
-| [GLM-5.4 (Low)](https://artificialanalysis.ai/models/glm-5-4-low) | 2026-12-02 | Large | Proprietary | 318.55 | [SVG](plots/models/glm-5-4-low.svg) |
+| [GLM-5.4 (Max)](https://artificialanalysis.ai/models/glm-5-4) | 2026-12-02 | Large | Open weights | 328.82 | [SVG](plots/models/glm-5-4.svg) |
+| [GLM-5.4 (High)](https://artificialanalysis.ai/models/glm-5-4-high) | 2026-12-02 | Large | Open weights | 324.08 | [SVG](plots/models/glm-5-4-high.svg) |
+| [GLM-5.4 (Low)](https://artificialanalysis.ai/models/glm-5-4-low) | 2026-12-02 | Large | Open weights | 318.55 | [SVG](plots/models/glm-5-4-low.svg) |
 
 ##### Individual plots — GLM 5.4
 
