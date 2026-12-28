@@ -2,10 +2,10 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-27",
-  "observed_at_utc": "2026-12-27T18:55:28Z",
+  "observation_date": "2026-12-28",
+  "observed_at_utc": "2026-12-28T23:51:28Z",
   "index_version": "v1",
-  "catalog_model_count": 828,
+  "catalog_model_count": 829,
   "model_count": 788,
   "models": [
     {
@@ -1741,7 +1741,7 @@
       "size_class": "large",
       "is_open_weights": true,
       "progress_index_score": 319.85751173633,
-      "deprecated": false,
+      "deprecated": true,
       "model_url": "https://artificialanalysis.ai/models/ling-3-2-flash"
     },
     {
@@ -4028,7 +4028,7 @@
     },
     {
       "model_id": "73c96f99-0de3-4668-a4bd-b106a0fe18f2",
-      "model_slug": "deepseek-v4-1-flash-non-reasoning",
+      "model_slug": "deepseek-v4-1-flash-0910-non-reasoning",
       "model_name": "DeepSeek V4.1 Flash (Non-reasoning)",
       "creator_id": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "creator_slug": "deepseek",
@@ -4038,7 +4038,7 @@
       "is_open_weights": true,
       "progress_index_score": 272.176282904501,
       "deprecated": true,
-      "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-non-reasoning"
+      "model_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-0910-non-reasoning"
     },
     {
       "model_id": "0e66bae9-41f1-42fc-9276-ce8cb6f72919",
