@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-29**. The catalog contains **794 model variants** across **61 creators**.
+Generated from the repository history through **2026-12-30**. The catalog contains **795 model variants** across **62 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -26,6 +26,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [ByteDance Seed](#creator-bytedance-seed) | 2 | 1 |
 | [Celeris](#creator-celeris) | 1 | 1 |
 | [China Mobile](#creator-china-mobile) | 5 | 1 |
+| [China Telecom AI](#creator-china-telecom-ai) | 1 | 1 |
 | [Cohere](#creator-cohere) | 6 | 1 |
 | [Databricks](#creator-databricks) | 1 | 1 |
 | [Deep Cogito](#creator-deepcogito) | 1 | 1 |
@@ -1741,6 +1742,28 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 ###### JT-MINI
 
 ![JT-MINI Progress Index history](plots/models/jt-mini.svg)
+
+</details>
+
+<a id="creator-china-telecom-ai"></a>
+<details>
+<summary><strong>China Telecom AI</strong> — 1 models · 1 group plot</summary>
+
+### China Telecom AI
+
+#### All models
+
+![China Telecom AI All models](plots/creators/china-telecom-ai/all.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Xing4.1-flash](https://artificialanalysis.ai/models/xing4-1-flash) | 2026-12-30 | Large | Open weights | 326.21 | [SVG](plots/models/xing4-1-flash.svg) |
+
+##### Individual plots — All models
+
+###### Xing4.1-flash
+
+![Xing4.1-flash Progress Index history](plots/models/xing4-1-flash.svg)
 
 </details>
 

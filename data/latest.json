@@ -2,11 +2,11 @@
   "schema_version": 2,
   "source_page": "https://artificialanalysis.ai/models/nanbeige4-1-3b",
   "source_manifest": "https://artificialanalysis.ai/data/8bcfe416eb9bf19e.txt",
-  "observation_date": "2026-12-29",
-  "observed_at_utc": "2026-12-29T21:16:51Z",
+  "observation_date": "2026-12-30",
+  "observed_at_utc": "2026-12-30T23:35:11Z",
   "index_version": "v1",
-  "catalog_model_count": 834,
-  "model_count": 794,
+  "catalog_model_count": 835,
+  "model_count": 795,
   "models": [
     {
       "model_id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
@@ -1505,6 +1505,20 @@
       "progress_index_score": 326.696464511836,
       "deprecated": false,
       "model_url": "https://artificialanalysis.ai/models/amazon-ergo"
+    },
+    {
+      "model_id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
+      "model_slug": "xing4-1-flash",
+      "model_name": "Xing4.1-flash",
+      "creator_id": "2c29051a-3c42-457e-96d9-34ced13e6717",
+      "creator_slug": "china-telecom-ai",
+      "creator_name": "China Telecom AI",
+      "release_date": "2026-12-30",
+      "size_class": "large",
+      "is_open_weights": true,
+      "progress_index_score": 326.212923341412,
+      "deprecated": false,
+      "model_url": "https://artificialanalysis.ai/models/xing4-1-flash"
     },
     {
       "model_id": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
