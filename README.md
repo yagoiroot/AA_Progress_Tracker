@@ -15,7 +15,7 @@ The **[full model catalog](MODELS.md)** contains individual plots for every scor
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-30T23:35:11Z** · **795** scored model variants · **15** headline models · Index **v1**
+Collected **2026-12-31T20:57:13Z** · **795** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 

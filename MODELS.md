@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-30**. The catalog contains **795 model variants** across **62 creators**.
+Generated from the repository history through **2026-12-31**. The catalog contains **795 model variants** across **62 creators**.
 
 [Back to the main tracker](README.md)
 
