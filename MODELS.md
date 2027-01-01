@@ -1,6 +1,6 @@
 # Artificial Analysis Progress Index Model Catalog
 
-Generated from the repository history through **2026-12-31**. The catalog contains **795 model variants** across **62 creators**.
+Generated from the repository history through **2027-01-01**. The catalog contains **796 model variants** across **62 creators**.
 
 [Back to the main tracker](README.md)
 
@@ -65,7 +65,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 | [ServiceNow](#creator-servicenow) | 2 | 1 |
 | [Shanghai Innovation Institute](#creator-sii) | 2 | 1 |
 | [SK Telecom](#creator-sk-telecom) | 1 | 1 |
-| [SpaceXAI](#creator-xai) | 27 | 12 |
+| [SpaceX](#creator-xai) | 28 | 13 |
 | [StepFun](#creator-stepfun) | 6 | 1 |
 | [Subquadratic](#creator-subquadratic) | 1 | 1 |
 | [Swiss AI Initiative](#creator-swiss-ai-initiative) | 2 | 1 |
@@ -1757,13 +1757,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
-| [Xing4.1-flash](https://artificialanalysis.ai/models/xing4-1-flash) | 2026-12-30 | Large | Open weights | 326.21 | [SVG](plots/models/xing4-1-flash.svg) |
+| [Xing4.1-Flash](https://artificialanalysis.ai/models/xing4-1-flash) | 2026-12-30 | Large | Open weights | 326.21 | [SVG](plots/models/xing4-1-flash.svg) |
 
 ##### Individual plots — All models
 
-###### Xing4.1-flash
+###### Xing4.1-Flash
 
-![Xing4.1-flash Progress Index history](plots/models/xing4-1-flash.svg)
+![Xing4.1-Flash Progress Index history](plots/models/xing4-1-flash.svg)
 
 </details>
 
@@ -5855,13 +5855,13 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 <a id="creator-xai"></a>
 <details>
-<summary><strong>SpaceXAI</strong> — 27 models · 12 group plots</summary>
+<summary><strong>SpaceX</strong> — 28 models · 13 group plots</summary>
 
-### SpaceXAI
+### SpaceX
 
 #### Grok 2
 
-![SpaceXAI Grok 2](plots/creators/xai/grok-2.svg)
+![SpaceX Grok 2](plots/creators/xai/grok-2.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5875,7 +5875,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 3
 
-![SpaceXAI Grok 3](plots/creators/xai/grok-3.svg)
+![SpaceX Grok 3](plots/creators/xai/grok-3.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5894,7 +5894,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4
 
-![SpaceXAI Grok 4](plots/creators/xai/grok-4.svg)
+![SpaceX Grok 4](plots/creators/xai/grok-4.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5918,7 +5918,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.1
 
-![SpaceXAI Grok 4.1](plots/creators/xai/grok-4.1.svg)
+![SpaceX Grok 4.1](plots/creators/xai/grok-4.1.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5937,7 +5937,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.20
 
-![SpaceXAI Grok 4.20](plots/creators/xai/grok-4.20.svg)
+![SpaceX Grok 4.20](plots/creators/xai/grok-4.20.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5966,7 +5966,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.3
 
-![SpaceXAI Grok 4.3](plots/creators/xai/grok-4.3.svg)
+![SpaceX Grok 4.3](plots/creators/xai/grok-4.3.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -5995,7 +5995,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.5
 
-![SpaceXAI Grok 4.5](plots/creators/xai/grok-4.5.svg)
+![SpaceX Grok 4.5](plots/creators/xai/grok-4.5.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6009,7 +6009,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.6
 
-![SpaceXAI Grok 4.6](plots/creators/xai/grok-4.6.svg)
+![SpaceX Grok 4.6](plots/creators/xai/grok-4.6.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6038,7 +6038,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok 4.7
 
-![SpaceXAI Grok 4.7](plots/creators/xai/grok-4.7.svg)
+![SpaceX Grok 4.7](plots/creators/xai/grok-4.7.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6060,9 +6060,23 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 ![Grok 4.7 (Xhigh) Progress Index history](plots/models/grok-4-7.svg)
 
+#### Grok 5
+
+![SpaceX Grok 5](plots/creators/xai/grok-5.svg)
+
+| Model | Released | Size | Weights | Latest score | Individual plot |
+| --- | --- | --- | --- | ---: | --- |
+| [Grok 5 (Max)](https://artificialanalysis.ai/models/grok-5) | 2026-12-31 | Large | Proprietary | 361.06 | [SVG](plots/models/grok-5.svg) |
+
+##### Individual plots — Grok 5
+
+###### Grok 5 (Max)
+
+![Grok 5 (Max) Progress Index history](plots/models/grok-5.svg)
+
 #### Grok Beta
 
-![SpaceXAI Grok Beta](plots/creators/xai/grok-beta.svg)
+![SpaceX Grok Beta](plots/creators/xai/grok-beta.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6076,7 +6090,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok Build
 
-![SpaceXAI Grok Build](plots/creators/xai/grok-build.svg)
+![SpaceX Grok Build](plots/creators/xai/grok-build.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |
@@ -6090,7 +6104,7 @@ Expand a creator below to see its grouped and individual plots. The tables also 
 
 #### Grok Code
 
-![SpaceXAI Grok Code](plots/creators/xai/grok-code.svg)
+![SpaceX Grok Code](plots/creators/xai/grok-code.svg)
 
 | Model | Released | Size | Weights | Latest score | Individual plot |
 | --- | --- | --- | --- | ---: | --- |

@@ -5,7 +5,7 @@ A daily, independently maintained log of [Artificial Analysis Progress Index v1]
 ![Selected model Progress Index histories](assets/progress_index.svg)
 
 <!-- SCORE_RANGE:START -->
-**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 795 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
+**Largest recorded score range:** [GPT-6.3 Astra (Max)](https://artificialanalysis.ai/models/gpt-6-3-astra) — **3.65 points** across 796 logged model variants. Minimum **366.47** on 2026-12-12; maximum **370.12** on 2026-12-20.
 <!-- SCORE_RANGE:END -->
 
 The headline plot tracks the fixed set of 15 model variants listed by stable Artificial Analysis model ID in [`tracked_models.json`](tracked_models.json). Colors distinguish models; proprietary series use solid lines and circles, while open-weights series use dashed lines and squares. Every daily observation is retained in this chart. If a tracked model temporarily has no current score, its historical series remains and its last observation is labeled.
@@ -15,7 +15,7 @@ The **[full model catalog](MODELS.md)** contains individual plots for every scor
 ## Latest snapshot
 
 <!-- TRACKER:START -->
-Collected **2026-12-31T20:57:13Z** · **795** scored model variants · **15** headline models · Index **v1**
+Collected **2027-01-01T21:22:34Z** · **796** scored model variants · **15** headline models · Index **v1**
 
 #### Tracked headline models
 
@@ -52,15 +52,15 @@ Collected **2026-12-31T20:57:13Z** · **795** scored model variants · **15** he
 | 9 | [Claude Fable 5.2 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-xhigh) | Anthropic | 2026-11-09 | 362.46 |
 | 10 | [Claude Opus 5.6 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-high) | Anthropic | 2026-12-21 | 362.14 |
 | 11 | [GPT-6.2 Astra (Xhigh)](https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh) | OpenAI | 2026-11-17 | 361.87 |
-| 12 | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | Anthropic | 2026-11-09 | 360.69 |
-| 13 | [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | OpenAI | 2026-11-17 | 359.95 |
-| 14 | [Claude Sonnet 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6) | Anthropic | 2026-12-21 | 359.87 |
-| 15 | [Claude Opus 5.6 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-medium) | Anthropic | 2026-12-21 | 359.63 |
-| 16 | [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | Google | 2026-11-18 | 359.53 |
-| 17 | [Claude Opus 5.6 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-low) | Anthropic | 2026-12-21 | 359.34 |
-| 18 | [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | OpenAI | 2026-12-11 | 357.01 |
-| 19 | [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | Google | 2026-11-18 | 356.67 |
-| 20 | [Claude Sonnet 5.6 (Xhigh, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6-xhigh) | Anthropic | 2026-12-21 | 356.01 |
+| 12 | [Grok 5 (Max)](https://artificialanalysis.ai/models/grok-5) | SpaceX | 2026-12-31 | 361.06 |
+| 13 | [Claude Fable 5.2 (High, Default Fallback)](https://artificialanalysis.ai/models/claude-fable-5-2-high) | Anthropic | 2026-11-09 | 360.69 |
+| 14 | [GPT-6.2 Astra (High)](https://artificialanalysis.ai/models/gpt-6-2-astra-high) | OpenAI | 2026-11-17 | 359.95 |
+| 15 | [Claude Sonnet 5.6 (Max, Default Fallback)](https://artificialanalysis.ai/models/claude-sonnet-5-6) | Anthropic | 2026-12-21 | 359.87 |
+| 16 | [Claude Opus 5.6 (Medium, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-medium) | Anthropic | 2026-12-21 | 359.63 |
+| 17 | [Gemini 4 Neon (Xhigh)](https://artificialanalysis.ai/models/gemini-4-neon) | Google | 2026-11-18 | 359.53 |
+| 18 | [Claude Opus 5.6 (Low, Default Fallback)](https://artificialanalysis.ai/models/claude-opus-5-6-low) | Anthropic | 2026-12-21 | 359.34 |
+| 19 | [GPT-6.3 Astra (Medium)](https://artificialanalysis.ai/models/gpt-6-3-astra-medium) | OpenAI | 2026-12-11 | 357.01 |
+| 20 | [Gemini 4 Neon (High)](https://artificialanalysis.ai/models/gemini-4-neon-high) | Google | 2026-11-18 | 356.67 |
 
 <!-- TRACKER:END -->
 
